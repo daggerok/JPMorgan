@@ -2,7 +2,7 @@
  "ticker": "LGDS",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 100,
+ "totalRows": 101,
  "headers": [
   "Date",
   "NAV",
@@ -609,6 +609,12 @@
    "NAV": "44.61878879",
    "Market Price": "44.63",
    "Premium/Discount": "0.0251"
+  },
+  {
+   "Date": "Dec 01 2026",
+   "NAV": "45.39021177",
+   "Market Price": "45.39",
+   "Premium/Discount": "-0.0005"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "JPRF",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 100,
+ "totalRows": 101,
  "headers": [
   "Date",
   "NAV",
@@ -609,6 +609,12 @@
    "NAV": "48.19710218",
    "Market Price": "48.15",
    "Premium/Discount": "-0.0977"
+  },
+  {
+   "Date": "Dec 01 2026",
+   "NAV": "47.99760482",
+   "Market Price": "47.98",
+   "Premium/Discount": "-0.0367"
   }
  ]
 }
