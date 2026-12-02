@@ -56,10 +56,10 @@
   "dividendYieldBasis": "official-trailing-12m",
   "dividendYieldKind": "12-month rolling dividend yield (daily, official JPMorgan product-data), as of Nov 30 2026",
   "distributionRate": null,
-  "secYield": 0.98,
-  "secYieldText": "0.98%",
-  "secYieldKind": "30-day SEC yield (daily, official JPMorgan product-data), as of Nov 27 2026",
-  "unsubsidizedSecYield": 0.98
+  "secYield": 0.97,
+  "secYieldText": "0.97%",
+  "secYieldKind": "30-day SEC yield (daily, official JPMorgan product-data), as of Nov 30 2026",
+  "unsubsidizedSecYield": 0.97
  },
  "returns": {
   "derivedFrom": "official JPMorgan NAV total returns (fund explorer / product-data JSON); qtd derived from the daily NAV history with published distributions reinvested",
@@ -187,8 +187,8 @@
   "dividendYield": 0.91,
   "dividendYieldText": "0.91%",
   "dividendYieldBasis": "official-trailing-12m",
-  "secYield": 0.98,
-  "secYieldText": "0.98%",
+  "secYield": 0.97,
+  "secYieldText": "0.97%",
   "returnsBasis": "official JPMorgan NAV total returns (fund explorer / product-data JSON)",
   "performanceAsOf": "2026-10-31"
  }
