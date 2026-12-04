@@ -51,10 +51,10 @@
   "source": "am.jpmorgan.com product-data net assets"
  },
  "yields": {
-  "dividendYield": 6.58,
-  "dividendYieldText": "6.58%",
-  "dividendYieldBasis": "official-trailing-12m",
-  "dividendYieldKind": "12-month rolling dividend yield (month-end, official JPMorgan product-data), as of Oct 31 2026",
+  "dividendYield": 5.86,
+  "dividendYieldText": "5.86%",
+  "dividendYieldBasis": "indicated",
+  "dividendYieldKind": "indicated (latest distribution x payments per year / market price)",
   "distributionRate": null,
   "secYield": 0.84,
   "secYieldText": "0.84%",
@@ -64,10 +64,10 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Oct 31 2026",
+   "asOfDate": "Nov 30 2026",
    "priceReturnsAsOf": "Dec 03 2026",
-   "mo1": 0.01,
-   "mo1Text": "0.01%",
+   "mo1": -3.29,
+   "mo1Text": "-3.29%",
    "qtd": -3.04,
    "qtdText": "-3.04%",
    "ytd": null,
@@ -142,8 +142,8 @@
   ],
   "pageSize": 250,
   "totalRows": 116,
-  "asOfDate": "2026-12-02",
-  "asOf": "Dec 02 2026",
+  "asOfDate": "2026-12-03",
+  "asOf": "Dec 03 2026",
   "source": "am.jpmorgan.com product-data dailyHoldingsAll (the \"Download holdings\" workbook rows with CUSIP/SEDOL identifiers)"
  },
  "history": {
@@ -165,9 +165,9 @@
   "cagr5y": null,
   "cagr10y": null,
   "siAnn": null,
-  "dividendYield": 6.58,
-  "dividendYieldText": "6.58%",
-  "dividendYieldBasis": "official-trailing-12m",
+  "dividendYield": 5.86,
+  "dividendYieldText": "5.86%",
+  "dividendYieldBasis": "indicated",
   "secYield": 0.84,
   "secYieldText": "0.84%",
   "returnsBasis": "derived from the daily NAV history with published distributions reinvested (or Yahoo adjusted closes), not official NAV returns",

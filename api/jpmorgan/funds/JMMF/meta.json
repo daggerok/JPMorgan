@@ -64,14 +64,14 @@
  "returns": {
   "derivedFrom": "official JPMorgan NAV total returns (fund explorer / product-data JSON); qtd derived from the daily NAV history with published distributions reinvested",
   "monthEnd": {
-   "asOfDate": "Oct 31 2026",
+   "asOfDate": "Nov 30 2026",
    "priceReturnsAsOf": "Dec 03 2026",
-   "mo1": 0.35,
-   "mo1Text": "0.35%",
+   "mo1": 0.29,
+   "mo1Text": "0.29%",
    "qtd": 0.67,
    "qtdText": "0.67%",
-   "ytd": 3,
-   "ytdText": "3.00%",
+   "ytd": 3.31,
+   "ytdText": "3.31%",
    "yr1": null,
    "yr1Text": "—",
    "yr3": null,
@@ -157,9 +157,9 @@
    "holdings/001.json"
   ],
   "pageSize": 250,
-  "totalRows": 56,
-  "asOfDate": "2026-12-02",
-  "asOf": "Dec 02 2026",
+  "totalRows": 57,
+  "asOfDate": "2026-12-03",
+  "asOf": "Dec 03 2026",
   "source": "am.jpmorgan.com product-data dailyHoldingsAll (the \"Download holdings\" workbook rows with CUSIP/SEDOL identifiers)"
  },
  "history": {
@@ -172,7 +172,7 @@
   "source": "am.jpmorgan.com historicalData (daily NAV, market price and premium/discount since inception)"
  },
  "metrics": {
-  "ytd": 3,
+  "ytd": 3.31,
   "tr1y": null,
   "tr3y": null,
   "tr5y": null,
@@ -187,6 +187,6 @@
   "secYield": 3.9,
   "secYieldText": "3.90%",
   "returnsBasis": "official JPMorgan NAV total returns (fund explorer / product-data JSON)",
-  "performanceAsOf": "2026-10-31"
+  "performanceAsOf": "2026-11-30"
  }
 }

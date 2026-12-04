@@ -2,7 +2,7 @@
  "ticker": "JADE",
  "page": 1,
  "pageSize": 250,
- "totalRows": 138,
+ "totalRows": 139,
  "headers": [
   "Name",
   "Ticker",
@@ -10,1079 +10,1319 @@
   "Weight",
   "Market Value",
   "Shares Held",
-  "Asset Category"
+  "Asset Category",
+  "Coupon",
+  "Maturity"
  ],
  "rows": [
   {
    "Name": "TAIWAN SEMICONDUCTOR",
    "Ticker": "-",
    "Identifier": "6889106",
-   "Weight": "13.99",
-   "Market Value": "3935867.04",
+   "Weight": "14.01",
+   "Market Value": "3962937.73",
    "Shares Held": "56032",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "SAMSUNG ELECTRONICS CO",
    "Ticker": "-",
    "Identifier": "6771720",
-   "Weight": "8",
-   "Market Value": "2249688.25",
+   "Weight": "8.27",
+   "Market Value": "2339197.45",
    "Shares Held": "15148",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "SK HYNIX INC COMMON STOCK",
    "Ticker": "-",
    "Identifier": "6450267",
-   "Weight": "3.75",
-   "Market Value": "1056005.99",
+   "Weight": "3.9",
+   "Market Value": "1104015.57",
    "Shares Held": "1077",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "TENCENT HOLDINGS LTD",
    "Ticker": "-",
    "Identifier": "BMMV2K8",
-   "Weight": "2.52",
-   "Market Value": "709300.72",
+   "Weight": "2.47",
+   "Market Value": "697975.57",
    "Shares Held": "16106",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "HDFC BANK LTD ADR USD",
    "Ticker": "HDB",
    "Identifier": "40415F101",
-   "Weight": "1.74",
-   "Market Value": "488375.04",
-   "Shares Held": "17148",
-   "Asset Category": "ADR"
+   "Weight": "1.85",
+   "Market Value": "522787.27",
+   "Shares Held": "18691",
+   "Asset Category": "ADR",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "EMAAR PROPERTIES PJSC",
    "Ticker": "-",
    "Identifier": "B01RM25",
-   "Weight": "1.73",
-   "Market Value": "488060",
+   "Weight": "1.74",
+   "Market Value": "491554.35",
    "Shares Held": "127295",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "GRUPO FINANCIERO BANORTE",
    "Ticker": "-",
    "Identifier": "2421041",
-   "Weight": "1.7",
-   "Market Value": "479662",
+   "Weight": "1.62",
+   "Market Value": "458357.59",
    "Shares Held": "44426",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "CREDICORP LTD COMMON",
    "Ticker": "BAP",
    "Identifier": "G2519Y108",
-   "Weight": "1.62",
-   "Market Value": "455532",
+   "Weight": "1.58",
+   "Market Value": "448182.24",
    "Shares Held": "1276",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "ZIJIN MINING GROUP CO LTD",
-   "Ticker": "-",
-   "Identifier": "6725299",
-   "Weight": "1.47",
-   "Market Value": "412913.91",
-   "Shares Held": "128192",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "DOMESTIC COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "CASH",
    "Ticker": "-",
    "Identifier": "CASH",
-   "Weight": "1.4",
-   "Market Value": "394500.9",
-   "Shares Held": "394500",
-   "Asset Category": "CURRENCIES"
+   "Weight": "1.47",
+   "Market Value": "415325.86",
+   "Shares Held": "415325",
+   "Asset Category": "CURRENCIES",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "ZIJIN MINING GROUP CO LTD",
+   "Ticker": "-",
+   "Identifier": "6725299",
+   "Weight": "1.45",
+   "Market Value": "411290.89",
+   "Shares Held": "128192",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "MIDEA GROUP CO LTD COMMON",
    "Ticker": "-",
    "Identifier": "BD5CPP1",
-   "Weight": "1.38",
-   "Market Value": "387059.78",
+   "Weight": "1.35",
+   "Market Value": "381107.77",
    "Shares Held": "28100",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "H WORLD GROUP LTD ADR USD",
    "Ticker": "HTHT",
    "Identifier": "44332N106",
-   "Weight": "1.34",
-   "Market Value": "375880.05",
+   "Weight": "1.31",
+   "Market Value": "369548.55",
    "Shares Held": "7035",
-   "Asset Category": "ADR"
-  },
-  {
-   "Name": "BAJAJ FINANCE LTD COMMON",
-   "Ticker": "-",
-   "Identifier": "BTFGH15",
-   "Weight": "1.28",
-   "Market Value": "359265.73",
-   "Shares Held": "30571",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "ADR",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "AIA GROUP LTD COMMON",
    "Ticker": "-",
    "Identifier": "B4TX8S1",
-   "Weight": "1.26",
-   "Market Value": "355491.53",
+   "Weight": "1.28",
+   "Market Value": "361440.48",
    "Shares Held": "37470",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "BAJAJ FINANCE LTD COMMON",
+   "Ticker": "-",
+   "Identifier": "BTFGH15",
+   "Weight": "1.27",
+   "Market Value": "359490.77",
+   "Shares Held": "30571",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "MEDIATEK INC COMMON STOCK",
    "Ticker": "-",
    "Identifier": "6372480",
-   "Weight": "1.19",
-   "Market Value": "333791",
+   "Weight": "1.2",
+   "Market Value": "340698.85",
    "Shares Held": "2791",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "KIA CORP COMMON STOCK KRW",
    "Ticker": "-",
    "Identifier": "6490928",
    "Weight": "1.17",
-   "Market Value": "327988.64",
+   "Market Value": "332022.32",
    "Shares Held": "4411",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "NATIONAL BANK OF GREECE",
-   "Ticker": "-",
-   "Identifier": "BG087C6",
-   "Weight": "1.04",
-   "Market Value": "293314.64",
-   "Shares Held": "15783",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "PETROLEO BRASILEIRO SA -",
-   "Ticker": "-",
-   "Identifier": "2684532",
-   "Weight": "1.04",
-   "Market Value": "291943.18",
-   "Shares Held": "39018",
-   "Asset Category": "FOREIGN PREFERRED STOCK"
-  },
-  {
-   "Name": "STATE BANK OF INDIA",
-   "Ticker": "-",
-   "Identifier": "BSQCB24",
-   "Weight": "1",
-   "Market Value": "280338.28",
-   "Shares Held": "22867",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "SAMSUNG ELECTRONICS CO",
    "Ticker": "-",
    "Identifier": "6773812",
-   "Weight": "0.99",
-   "Market Value": "278814.16",
+   "Weight": "1.04",
+   "Market Value": "292828.88",
    "Shares Held": "2311",
-   "Asset Category": "FOREIGN PREFERRED STOCK"
-  },
-  {
-   "Name": "LENOVO GROUP LTD COMMON",
-   "Ticker": "-",
-   "Identifier": "6218089",
-   "Weight": "0.98",
-   "Market Value": "275800.82",
-   "Shares Held": "113966",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "NETEASE INC COMMON STOCK",
-   "Ticker": "-",
-   "Identifier": "BM93SF4",
-   "Weight": "0.98",
-   "Market Value": "274944.17",
-   "Shares Held": "13209",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "FUYAO GLASS INDUSTRY",
-   "Ticker": "-",
-   "Identifier": "BWGCFG4",
-   "Weight": "0.94",
-   "Market Value": "265776.65",
-   "Shares Held": "40662",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN PREFERRED STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "LITE-ON TECHNOLOGY CORP",
    "Ticker": "-",
    "Identifier": "6519481",
-   "Weight": "0.94",
-   "Market Value": "263145.26",
+   "Weight": "1.03",
+   "Market Value": "290161.35",
    "Shares Held": "41199",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "NATIONAL BANK OF GREECE",
+   "Ticker": "-",
+   "Identifier": "BG087C6",
+   "Weight": "1.02",
+   "Market Value": "288237.32",
+   "Shares Held": "15783",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "PETROLEO BRASILEIRO SA -",
+   "Ticker": "-",
+   "Identifier": "2684532",
+   "Weight": "1.01",
+   "Market Value": "284202.68",
+   "Shares Held": "39018",
+   "Asset Category": "FOREIGN PREFERRED STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "LENOVO GROUP LTD COMMON",
+   "Ticker": "-",
+   "Identifier": "6218089",
+   "Weight": "0.99",
+   "Market Value": "280702.07",
+   "Shares Held": "113966",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "STATE BANK OF INDIA",
+   "Ticker": "-",
+   "Identifier": "BSQCB24",
+   "Weight": "0.97",
+   "Market Value": "274691.63",
+   "Shares Held": "22867",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "NETEASE INC COMMON STOCK",
+   "Ticker": "-",
+   "Identifier": "BM93SF4",
+   "Weight": "0.97",
+   "Market Value": "273493.33",
+   "Shares Held": "13209",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "FUYAO GLASS INDUSTRY",
+   "Ticker": "-",
+   "Identifier": "BWGCFG4",
+   "Weight": "0.92",
+   "Market Value": "259523.38",
+   "Shares Held": "40662",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "NU HOLDINGS LTD/CAYMAN",
    "Ticker": "NU",
    "Identifier": "G6683N103",
-   "Weight": "0.92",
-   "Market Value": "257900",
+   "Weight": "0.89",
+   "Market Value": "250885.12",
    "Shares Held": "20632",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "BAJAJ AUTO LTD COMMON",
-   "Ticker": "-",
-   "Identifier": "B2QKXW0",
-   "Weight": "0.88",
-   "Market Value": "246726.49",
-   "Shares Held": "2219",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "CHOLAMANDALAM INVESTMENT",
-   "Ticker": "-",
-   "Identifier": "BJ9K2H4",
-   "Weight": "0.86",
-   "Market Value": "240584.02",
-   "Shares Held": "12486",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "BANCO BILBAO VIZCAYA",
-   "Ticker": "-",
-   "Identifier": "5501906",
-   "Weight": "0.84",
-   "Market Value": "237614.17",
-   "Shares Held": "9794",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "BHARTI AIRTEL LTD COMMON",
-   "Ticker": "-",
-   "Identifier": "6442327",
-   "Weight": "0.84",
-   "Market Value": "237159.34",
-   "Shares Held": "10703",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "ITAU UNIBANCO HOLDING SA",
-   "Ticker": "-",
-   "Identifier": "B037HR3",
-   "Weight": "0.84",
-   "Market Value": "235649.43",
-   "Shares Held": "31914",
-   "Asset Category": "FOREIGN PREFERRED STOCK"
+   "Asset Category": "DOMESTIC COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "HANWHA AEROSPACE CO LTD",
    "Ticker": "-",
    "Identifier": "6772671",
-   "Weight": "0.8",
-   "Market Value": "225642.16",
+   "Weight": "0.87",
+   "Market Value": "244719.37",
    "Shares Held": "429",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "BAJAJ AUTO LTD COMMON",
+   "Ticker": "-",
+   "Identifier": "B2QKXW0",
+   "Weight": "0.86",
+   "Market Value": "243016.17",
+   "Shares Held": "2219",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "CHOLAMANDALAM INVESTMENT",
+   "Ticker": "-",
+   "Identifier": "BJ9K2H4",
+   "Weight": "0.84",
+   "Market Value": "238889.58",
+   "Shares Held": "12486",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "BANCO BILBAO VIZCAYA",
+   "Ticker": "-",
+   "Identifier": "5501906",
+   "Weight": "0.83",
+   "Market Value": "234624.96",
+   "Shares Held": "9794",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "ITAU UNIBANCO HOLDING SA",
+   "Ticker": "-",
+   "Identifier": "B037HR3",
+   "Weight": "0.81",
+   "Market Value": "227673.71",
+   "Shares Held": "31914",
+   "Asset Category": "FOREIGN PREFERRED STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "SHINHAN FINANCIAL GROUP",
    "Ticker": "-",
    "Identifier": "6397502",
    "Weight": "0.8",
-   "Market Value": "224387.82",
+   "Market Value": "225253.09",
    "Shares Held": "3393",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "LOTES CO LTD COMMON STOCK",
    "Ticker": "-",
    "Identifier": "B1GJFG8",
-   "Weight": "0.77",
-   "Market Value": "215652.82",
+   "Weight": "0.78",
+   "Market Value": "221193.7",
    "Shares Held": "4175",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
-   "Name": "PICC PROPERTY & CASUALTY",
+   "Name": "BHARTI AIRTEL LTD COMMON",
    "Ticker": "-",
-   "Identifier": "6706250",
+   "Identifier": "6442327",
    "Weight": "0.76",
-   "Market Value": "212452.23",
-   "Shares Held": "95834",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "BANCO BTG PACTUAL SA UNIT",
-   "Ticker": "-",
-   "Identifier": "BZBZVC7",
-   "Weight": "0.74",
-   "Market Value": "207791.91",
-   "Shares Held": "19676",
-   "Asset Category": "INVESTMENT TRUSTS"
+   "Market Value": "213664.15",
+   "Shares Held": "9665",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "PETROCHINA CO LTD COMMON",
    "Ticker": "-",
    "Identifier": "6226576",
    "Weight": "0.74",
-   "Market Value": "207439.72",
+   "Market Value": "209035.67",
    "Shares Held": "169459",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "PICC PROPERTY & CASUALTY",
+   "Ticker": "-",
+   "Identifier": "6706250",
+   "Weight": "0.74",
+   "Market Value": "208396.34",
+   "Shares Held": "95834",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "HANA FINANCIAL GROUP INC",
    "Ticker": "-",
    "Identifier": "B0RNRF5",
-   "Weight": "0.72",
-   "Market Value": "203337.76",
+   "Weight": "0.73",
+   "Market Value": "206401.17",
    "Shares Held": "2229",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "ADVANTECH CO LTD COMMON",
+   "Ticker": "-",
+   "Identifier": "6202673",
+   "Weight": "0.73",
+   "Market Value": "206051.01",
+   "Shares Held": "10603",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "ASE TECHNOLOGY HOLDING CO",
+   "Ticker": "-",
+   "Identifier": "BFXZDY1",
+   "Weight": "0.72",
+   "Market Value": "204439.07",
+   "Shares Held": "11421",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "ANGLOGOLD ASHANTI PLC ZAR",
+   "Ticker": "-",
+   "Identifier": "BRF6FX9",
+   "Weight": "0.72",
+   "Market Value": "204331.18",
+   "Shares Held": "2484",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "ACCTON TECHNOLOGY CORP",
+   "Ticker": "-",
+   "Identifier": "6005214",
+   "Weight": "0.72",
+   "Market Value": "202872.33",
+   "Shares Held": "3857",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "TECHTRONIC INDUSTRIES CO",
    "Ticker": "-",
    "Identifier": "B0190C7",
    "Weight": "0.72",
-   "Market Value": "202213.16",
+   "Market Value": "202716.27",
    "Shares Held": "10804",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "BANCO BTG PACTUAL SA UNIT",
+   "Ticker": "-",
+   "Identifier": "BZBZVC7",
+   "Weight": "0.71",
+   "Market Value": "200887.76",
+   "Shares Held": "19676",
+   "Asset Category": "INVESTMENT TRUSTS",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "KWEICHOW MOUTAI CO LTD",
    "Ticker": "-",
    "Identifier": "BP3R2F1",
    "Weight": "0.71",
-   "Market Value": "200147.38",
+   "Market Value": "200668.14",
    "Shares Held": "900",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "LIFE INSURANCE CORP OF",
    "Ticker": "-",
    "Identifier": "BK81WW0",
-   "Weight": "0.71",
-   "Market Value": "199874.01",
+   "Weight": "0.7",
+   "Market Value": "197511.92",
    "Shares Held": "45428",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "ANGLOGOLD ASHANTI PLC ZAR",
-   "Ticker": "-",
-   "Identifier": "BRF6FX9",
-   "Weight": "0.71",
-   "Market Value": "198668.14",
-   "Shares Held": "2484",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "ANTA SPORTS PRODUCTS LTD",
    "Ticker": "-",
    "Identifier": "B1YVKN8",
-   "Weight": "0.71",
-   "Market Value": "198432.98",
+   "Weight": "0.68",
+   "Market Value": "193427.67",
    "Shares Held": "18882",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "ADVANTECH CO LTD COMMON",
-   "Ticker": "-",
-   "Identifier": "6202673",
-   "Weight": "0.7",
-   "Market Value": "197820.94",
-   "Shares Held": "10603",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "CHINA CONSTRUCTION BANK",
    "Ticker": "-",
    "Identifier": "B0LMTQ3",
-   "Weight": "0.7",
-   "Market Value": "197490.45",
+   "Weight": "0.68",
+   "Market Value": "193100.28",
    "Shares Held": "153000",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "MILLICOM INTERNATIONAL",
-   "Ticker": "TIGO",
-   "Identifier": "L6388F110",
-   "Weight": "0.7",
-   "Market Value": "196976.5",
-   "Shares Held": "2359",
-   "Asset Category": "DOMESTIC COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "APR CORP/KOREA COMMON",
    "Ticker": "-",
    "Identifier": "BNNJP32",
-   "Weight": "0.7",
-   "Market Value": "196533.77",
+   "Weight": "0.67",
+   "Market Value": "189846.18",
    "Shares Held": "794",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
-   "Name": "ASE TECHNOLOGY HOLDING CO",
-   "Ticker": "-",
-   "Identifier": "BFXZDY1",
-   "Weight": "0.69",
-   "Market Value": "195016.78",
-   "Shares Held": "11421",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "ALIBABA GROUP HOLDING LTD",
-   "Ticker": "BABA",
-   "Identifier": "01609W102",
+   "Name": "MILLICOM INTERNATIONAL",
+   "Ticker": "TIGO",
+   "Identifier": "L6388F110",
    "Weight": "0.67",
-   "Market Value": "187421.76",
-   "Shares Held": "2124",
-   "Asset Category": "ADR"
-  },
-  {
-   "Name": "ACCTON TECHNOLOGY CORP",
-   "Ticker": "-",
-   "Identifier": "6005214",
-   "Weight": "0.67",
-   "Market Value": "187394.77",
-   "Shares Held": "3857",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Market Value": "189238.98",
+   "Shares Held": "2359",
+   "Asset Category": "DOMESTIC COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "HDFC ASSET MANAGEMENT CO",
    "Ticker": "-",
    "Identifier": "BG0R3M5",
-   "Weight": "0.67",
-   "Market Value": "187148.38",
+   "Weight": "0.66",
+   "Market Value": "186963.84",
    "Shares Held": "6635",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "ALIBABA GROUP HOLDING LTD",
+   "Ticker": "BABA",
+   "Identifier": "01609W102",
+   "Weight": "0.66",
+   "Market Value": "185340.24",
+   "Shares Held": "2124",
+   "Asset Category": "ADR",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "EMBRAER SA ADR USD",
    "Ticker": "EMBJ",
    "Identifier": "29082A107",
-   "Weight": "0.64",
-   "Market Value": "180643.12",
+   "Weight": "0.63",
+   "Market Value": "179091.36",
    "Shares Held": "9128",
-   "Asset Category": "ADR"
+   "Asset Category": "ADR",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "POWER GRID CORP OF INDIA",
    "Ticker": "-",
    "Identifier": "B233HS6",
-   "Weight": "0.64",
-   "Market Value": "178968.66",
+   "Weight": "0.63",
+   "Market Value": "177883.41",
    "Shares Held": "62357",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "SAMSUNG FIRE & MARINE",
    "Ticker": "-",
    "Identifier": "6155250",
-   "Weight": "0.62",
-   "Market Value": "173255.02",
+   "Weight": "0.61",
+   "Market Value": "172900.64",
    "Shares Held": "402",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "OTP BANK NYRT COMMON",
-   "Ticker": "-",
-   "Identifier": "7320154",
-   "Weight": "0.6",
-   "Market Value": "168995.94",
-   "Shares Held": "1449",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "FIRSTRAND LTD COMMON",
-   "Ticker": "-",
-   "Identifier": "6606996",
-   "Weight": "0.6",
-   "Market Value": "167873.62",
-   "Shares Held": "32411",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "QUANTA COMPUTER INC",
    "Ticker": "-",
    "Identifier": "6141011",
-   "Weight": "0.59",
-   "Market Value": "165966.8",
+   "Weight": "0.6",
+   "Market Value": "168902.25",
    "Shares Held": "19931",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "CONTEMPORARY AMPEREX",
-   "Ticker": "-",
-   "Identifier": "BHQPSY7",
-   "Weight": "0.59",
-   "Market Value": "164794.55",
-   "Shares Held": "5146",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "ASELSAN ELEKTRONIK SANAYI",
-   "Ticker": "-",
-   "Identifier": "B03MP41",
-   "Weight": "0.57",
-   "Market Value": "160996.51",
-   "Shares Held": "24522",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "TATA CONSULTANCY SERVICES",
-   "Ticker": "-",
-   "Identifier": "B01NPJ1",
-   "Weight": "0.57",
-   "Market Value": "159106.64",
-   "Shares Held": "5810",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "CAPITEC LIMITED COMMON",
-   "Ticker": "-",
-   "Identifier": "6440859",
-   "Weight": "0.56",
-   "Market Value": "158402.16",
-   "Shares Held": "603",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "ASIA VITAL COMPONENTS CO",
    "Ticker": "-",
    "Identifier": "6544892",
-   "Weight": "0.56",
-   "Market Value": "156187.95",
+   "Weight": "0.6",
+   "Market Value": "168825.32",
    "Shares Held": "1807",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "FIRSTRAND LTD COMMON",
+   "Ticker": "-",
+   "Identifier": "6606996",
+   "Weight": "0.59",
+   "Market Value": "166256.75",
+   "Shares Held": "32411",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "OTP BANK NYRT COMMON",
+   "Ticker": "-",
+   "Identifier": "7320154",
+   "Weight": "0.58",
+   "Market Value": "164370.14",
+   "Shares Held": "1449",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "CONTEMPORARY AMPEREX",
+   "Ticker": "-",
+   "Identifier": "BHQPSY7",
+   "Weight": "0.58",
+   "Market Value": "163541.5",
+   "Shares Held": "5146",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "ASELSAN ELEKTRONIK SANAYI",
+   "Ticker": "-",
+   "Identifier": "B03MP41",
+   "Weight": "0.56",
+   "Market Value": "158692.32",
+   "Shares Held": "24522",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "TATA CONSULTANCY SERVICES",
+   "Ticker": "-",
+   "Identifier": "B01NPJ1",
+   "Weight": "0.55",
+   "Market Value": "155980.42",
+   "Shares Held": "5810",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "CAPITEC LIMITED COMMON",
+   "Ticker": "-",
+   "Identifier": "6440859",
+   "Weight": "0.55",
+   "Market Value": "155627.97",
+   "Shares Held": "603",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "VISTA ENERGY SAB DE CV",
    "Ticker": "VIST",
    "Identifier": "92837L109",
-   "Weight": "0.55",
-   "Market Value": "156046.44",
+   "Weight": "0.53",
+   "Market Value": "149334.45",
    "Shares Held": "2931",
-   "Asset Category": "ADR"
+   "Asset Category": "ADR",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "ELITE MATERIAL CO LTD",
+   "Ticker": "-",
+   "Identifier": "6316121",
+   "Weight": "0.52",
+   "Market Value": "147491.35",
+   "Shares Held": "1052",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "POWSZECHNY ZAKLAD",
    "Ticker": "-",
    "Identifier": "B63DG21",
-   "Weight": "0.53",
-   "Market Value": "148865.04",
-   "Shares Held": "8649",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "B3 SA - BRASIL BOLSA",
-   "Ticker": "-",
-   "Identifier": "BG36ZK1",
    "Weight": "0.51",
-   "Market Value": "144683.92",
-   "Shares Held": "49502",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Market Value": "145013.26",
+   "Shares Held": "8649",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "YUTONG BUS CO LTD COMMON",
    "Ticker": "-",
    "Identifier": "BP3R5T6",
    "Weight": "0.51",
-   "Market Value": "144365.69",
+   "Market Value": "144987.8",
    "Shares Held": "31100",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "VALE SA COMMON STOCK BRL",
    "Ticker": "-",
    "Identifier": "2196286",
    "Weight": "0.5",
-   "Market Value": "142069.46",
+   "Market Value": "141889.37",
    "Shares Held": "13883",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "B3 SA - BRASIL BOLSA",
+   "Ticker": "-",
+   "Identifier": "BG36ZK1",
+   "Weight": "0.49",
+   "Market Value": "139599.65",
+   "Shares Held": "49502",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "HONG KONG EXCHANGES &",
    "Ticker": "-",
    "Identifier": "6267359",
-   "Weight": "0.49",
-   "Market Value": "138290.04",
+   "Weight": "0.48",
+   "Market Value": "135910.11",
    "Shares Held": "2927",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "PING AN INSURANCE GROUP",
-   "Ticker": "-",
-   "Identifier": "B01FLR7",
-   "Weight": "0.48",
-   "Market Value": "136346.62",
-   "Shares Held": "20056",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "ELITE MATERIAL CO LTD",
-   "Ticker": "-",
-   "Identifier": "6316121",
-   "Weight": "0.48",
-   "Market Value": "134028.87",
-   "Shares Held": "1052",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "FABRINET COMMON STOCK USD",
    "Ticker": "FN",
    "Identifier": "G3323L100",
-   "Weight": "0.47",
-   "Market Value": "131475.96",
+   "Weight": "0.48",
+   "Market Value": "134980.34",
    "Shares Held": "374",
-   "Asset Category": "DOMESTIC COMMON STOCK"
+   "Asset Category": "DOMESTIC COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
-   "Name": "SHOPRITE HOLDINGS LTD",
+   "Name": "PING AN INSURANCE GROUP",
    "Ticker": "-",
-   "Identifier": "6801575",
-   "Weight": "0.45",
-   "Market Value": "127863.88",
-   "Shares Held": "6379",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Identifier": "B01FLR7",
+   "Weight": "0.47",
+   "Market Value": "133486.95",
+   "Shares Held": "20056",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "THE SAUDI NATIONAL BANK",
    "Ticker": "-",
    "Identifier": "BSHYYN1",
    "Weight": "0.45",
-   "Market Value": "127840.18",
+   "Market Value": "128265.82",
    "Shares Held": "12807",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "PIRAEUS BANK SA COMMON",
-   "Ticker": "-",
-   "Identifier": "BVLKBV3",
-   "Weight": "0.45",
-   "Market Value": "127134.14",
-   "Shares Held": "11665",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "NTPC LTD COMMON STOCK INR",
    "Ticker": "-",
    "Identifier": "B037HF1",
    "Weight": "0.45",
-   "Market Value": "127089.5",
+   "Market Value": "127298.82",
    "Shares Held": "36245",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "SHOPRITE HOLDINGS LTD",
+   "Ticker": "-",
+   "Identifier": "6801575",
+   "Weight": "0.45",
+   "Market Value": "126153.15",
+   "Shares Held": "6379",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "TINGYI CAYMAN ISLANDS",
    "Ticker": "-",
    "Identifier": "6903556",
-   "Weight": "0.44",
-   "Market Value": "123615.28",
+   "Weight": "0.43",
+   "Market Value": "122961.31",
    "Shares Held": "72000",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "PIRAEUS BANK SA COMMON",
+   "Ticker": "-",
+   "Identifier": "BVLKBV3",
+   "Weight": "0.43",
+   "Market Value": "122825.79",
+   "Shares Held": "11665",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "LONCIN MOTOR CO LTD",
    "Ticker": "-",
    "Identifier": "BP3RD25",
-   "Weight": "0.44",
-   "Market Value": "123142.08",
+   "Weight": "0.43",
+   "Market Value": "122736.23",
    "Shares Held": "50900",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "PORTO SEGURO SA COMMON",
-   "Ticker": "-",
-   "Identifier": "B0498T7",
-   "Weight": "0.42",
-   "Market Value": "118159.29",
-   "Shares Held": "15037",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "YUM CHINA HOLDINGS INC",
-   "Ticker": "YUMC",
-   "Identifier": "98850P109",
-   "Weight": "0.42",
-   "Market Value": "117549.39",
-   "Shares Held": "2261",
-   "Asset Category": "DOMESTIC COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "COPA HOLDINGS SA COMMON",
    "Ticker": "CPA",
    "Identifier": "P31076105",
    "Weight": "0.41",
-   "Market Value": "116170.8",
+   "Market Value": "116579.52",
    "Shares Held": "786",
-   "Asset Category": "DOMESTIC COMMON STOCK"
+   "Asset Category": "DOMESTIC COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "YUM CHINA HOLDINGS INC",
+   "Ticker": "YUMC",
+   "Identifier": "98850P109",
+   "Weight": "0.41",
+   "Market Value": "114655.31",
+   "Shares Held": "2261",
+   "Asset Category": "DOMESTIC COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "PORTO SEGURO SA COMMON",
+   "Ticker": "-",
+   "Identifier": "B0498T7",
+   "Weight": "0.4",
+   "Market Value": "113585.37",
+   "Shares Held": "15037",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "NEDBANK GROUP LTD COMMON",
    "Ticker": "-",
    "Identifier": "6628008",
-   "Weight": "0.41",
-   "Market Value": "115363.68",
+   "Weight": "0.4",
+   "Market Value": "113385.16",
    "Shares Held": "7364",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "BANK CENTRAL ASIA TBK PT",
    "Ticker": "-",
    "Identifier": "B01C1P6",
-   "Weight": "0.41",
-   "Market Value": "115245.06",
+   "Weight": "0.39",
+   "Market Value": "111046.85",
    "Shares Held": "343100",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "REALTEK SEMICONDUCTOR",
    "Ticker": "-",
    "Identifier": "6051422",
-   "Weight": "0.4",
-   "Market Value": "113649.24",
+   "Weight": "0.39",
+   "Market Value": "110658.8",
    "Shares Held": "5121",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "JIANGSU HENGLI HYDRAULIC",
    "Ticker": "-",
    "Identifier": "BP3RFJ6",
    "Weight": "0.38",
-   "Market Value": "107864.35",
+   "Market Value": "107375.81",
    "Shares Held": "7400",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
-   "Name": "SHRIRAM FINANCE LTD",
+   "Name": "DELTA ELECTRONICS INC",
    "Ticker": "-",
-   "Identifier": "BS4DBX0",
+   "Identifier": "6260734",
    "Weight": "0.37",
-   "Market Value": "103988",
-   "Shares Held": "10398",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Market Value": "104283.13",
+   "Shares Held": "2767",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "GOLD FIELDS LTD COMMON",
    "Ticker": "-",
    "Identifier": "6280215",
    "Weight": "0.37",
-   "Market Value": "103585.92",
+   "Market Value": "103666.63",
    "Shares Held": "2830",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "SHRIRAM FINANCE LTD",
+   "Ticker": "-",
+   "Identifier": "BS4DBX0",
+   "Weight": "0.36",
+   "Market Value": "102591.1",
+   "Shares Held": "10398",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "LODHA DEVELOPERS LTD",
    "Ticker": "-",
    "Identifier": "BM9G370",
    "Weight": "0.36",
-   "Market Value": "101079.97",
+   "Market Value": "100471.19",
    "Shares Held": "7491",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
-   "Name": "MERCADOLIBRE INC COMMON",
-   "Ticker": "MELI",
-   "Identifier": "58733R102",
+   "Name": "AURA MINERALS INC COMMON",
+   "Ticker": "AUGO",
+   "Identifier": "G06973112",
    "Weight": "0.35",
-   "Market Value": "99062.6",
-   "Shares Held": "65",
-   "Asset Category": "DOMESTIC COMMON STOCK"
+   "Market Value": "98444.32",
+   "Shares Held": "1378",
+   "Asset Category": "DOMESTIC COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "ABU DHABI ISLAMIC BANK",
    "Ticker": "-",
    "Identifier": "6001728",
-   "Weight": "0.35",
-   "Market Value": "97277.88",
+   "Weight": "0.34",
+   "Market Value": "97410.95",
    "Shares Held": "14434",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "MERCADOLIBRE INC COMMON",
+   "Ticker": "MELI",
+   "Identifier": "58733R102",
+   "Weight": "0.34",
+   "Market Value": "97271.85",
+   "Shares Held": "65",
+   "Asset Category": "DOMESTIC COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "NAC KAZATOMPROM JSC GDR",
    "Ticker": "-",
    "Identifier": "BGXQL36",
    "Weight": "0.34",
-   "Market Value": "95424.38",
+   "Market Value": "95628.64",
    "Shares Held": "1703",
-   "Asset Category": "GDR"
-  },
-  {
-   "Name": "AURA MINERALS INC COMMON",
-   "Ticker": "AUGO",
-   "Identifier": "G06973112",
-   "Weight": "0.34",
-   "Market Value": "95130.23",
-   "Shares Held": "1378",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "DELTA ELECTRONICS INC",
-   "Ticker": "-",
-   "Identifier": "6260734",
-   "Weight": "0.34",
-   "Market Value": "94950.04",
-   "Shares Held": "2767",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "GDR",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "SOUTHERN COPPER CORP",
    "Ticker": "SCCO",
    "Identifier": "84265V105",
-   "Weight": "0.31",
-   "Market Value": "88269.18",
+   "Weight": "0.32",
+   "Market Value": "89259.52",
    "Shares Held": "586",
-   "Asset Category": "DOMESTIC COMMON STOCK"
+   "Asset Category": "DOMESTIC COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "KING SLIDE WORKS CO LTD",
+   "Ticker": "-",
+   "Identifier": "B01H720",
+   "Weight": "0.31",
+   "Market Value": "87457.62",
+   "Shares Held": "374",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "CIA PARANAENSE DE ENERGIA",
    "Ticker": "-",
    "Identifier": "2192831",
-   "Weight": "0.31",
-   "Market Value": "87208.83",
+   "Weight": "0.3",
+   "Market Value": "85222.72",
    "Shares Held": "30916",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "PETROLEO BRASILEIRO SA -",
    "Ticker": "PBR.A",
    "Identifier": "71654V101",
-   "Weight": "0.31",
-   "Market Value": "86982.18",
+   "Weight": "0.3",
+   "Market Value": "85059.6",
    "Shares Held": "5826",
-   "Asset Category": "ADR"
+   "Asset Category": "ADR",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "ATOUR LIFESTYLE HOLDINGS",
    "Ticker": "ATAT",
    "Identifier": "04965M106",
-   "Weight": "0.31",
-   "Market Value": "86553",
+   "Weight": "0.3",
+   "Market Value": "84853.8",
    "Shares Held": "2124",
-   "Asset Category": "ADR"
+   "Asset Category": "ADR",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "MONOLITHIC POWER SYSTEMS",
+   "Ticker": "MPWR",
+   "Identifier": "609839105",
+   "Weight": "0.3",
+   "Market Value": "84569.22",
+   "Shares Held": "58",
+   "Asset Category": "DOMESTIC COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "POLYCAB INDIA LTD COMMON",
    "Ticker": "-",
    "Identifier": "BHKDY38",
-   "Weight": "0.3",
-   "Market Value": "83248.25",
+   "Weight": "0.29",
+   "Market Value": "82630.86",
    "Shares Held": "1022",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "MONTAGE TECHNOLOGY CO LTD",
    "Ticker": "-",
    "Identifier": "BK71F77",
-   "Weight": "0.3",
-   "Market Value": "83039.84",
+   "Weight": "0.29",
+   "Market Value": "81920.27",
    "Shares Held": "3551",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "GRUPO MEXICO SAB DE CV",
    "Ticker": "-",
    "Identifier": "2643674",
    "Weight": "0.29",
-   "Market Value": "82346.26",
+   "Market Value": "81841.56",
    "Shares Held": "7974",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
-   "Name": "KING SLIDE WORKS CO LTD",
+   "Name": "VALTERRA PLATINUM LTD",
    "Ticker": "-",
-   "Identifier": "B01H720",
+   "Identifier": "6761000",
    "Weight": "0.29",
-   "Market Value": "81628.1",
-   "Shares Held": "374",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "MONOLITHIC POWER SYSTEMS",
-   "Ticker": "MPWR",
-   "Identifier": "609839105",
-   "Weight": "0.28",
-   "Market Value": "79552.8",
-   "Shares Held": "58",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "WEG SA COMMON STOCK BRL 0",
-   "Ticker": "-",
-   "Identifier": "2945422",
-   "Weight": "0.28",
-   "Market Value": "79328.09",
-   "Shares Held": "9086",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Market Value": "81692.08",
+   "Shares Held": "1183",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "BHARAT ELECTRONICS LTD",
    "Ticker": "-",
    "Identifier": "BF1THH6",
    "Weight": "0.28",
-   "Market Value": "79136.99",
+   "Market Value": "80175.85",
    "Shares Held": "17551",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
-   "Name": "VALTERRA PLATINUM LTD",
+   "Name": "WEG SA COMMON STOCK BRL 0",
    "Ticker": "-",
-   "Identifier": "6761000",
+   "Identifier": "2945422",
    "Weight": "0.28",
-   "Market Value": "79090.62",
-   "Shares Held": "1183",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "XCMG CONSTRUCTION",
-   "Ticker": "-",
-   "Identifier": "BD5CM27",
-   "Weight": "0.26",
-   "Market Value": "74286.84",
-   "Shares Held": "79800",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Market Value": "78408.12",
+   "Shares Held": "9086",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "KIWOOM SECURITIES CO LTD",
    "Ticker": "-",
    "Identifier": "B00VS64",
    "Weight": "0.26",
-   "Market Value": "73025.4",
+   "Market Value": "74926.65",
    "Shares Held": "409",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "MAX HEALTHCARE INSTITUTE",
    "Ticker": "-",
    "Identifier": "BMB2291",
-   "Weight": "0.25",
-   "Market Value": "70861.73",
+   "Weight": "0.26",
+   "Market Value": "74726.94",
    "Shares Held": "6261",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "MPI CORP COMMON STOCK TWD",
+   "Ticker": "-",
+   "Identifier": "6574457",
+   "Weight": "0.26",
+   "Market Value": "74199.82",
+   "Shares Held": "481",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "XCMG CONSTRUCTION",
+   "Ticker": "-",
+   "Identifier": "BD5CM27",
+   "Weight": "0.26",
+   "Market Value": "74093.05",
+   "Shares Held": "79800",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "HONGFA TECHNOLOGY CO LTD",
    "Ticker": "-",
    "Identifier": "BYQDM93",
    "Weight": "0.25",
-   "Market Value": "69850.64",
+   "Market Value": "69820.07",
    "Shares Held": "13600",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "SCB X PCL NVDR THB 10",
    "Ticker": "-",
    "Identifier": "BPH0728",
    "Weight": "0.24",
-   "Market Value": "68044.81",
+   "Market Value": "68737.67",
    "Shares Held": "15000",
-   "Asset Category": "GDR"
+   "Asset Category": "GDR",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
-   "Name": "MPI CORP COMMON STOCK TWD",
+   "Name": "HON PRECISION INC COMMON",
    "Ticker": "-",
-   "Identifier": "6574457",
+   "Identifier": "BSMS289",
    "Weight": "0.24",
-   "Market Value": "67287.1",
-   "Shares Held": "481",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Market Value": "66838.72",
+   "Shares Held": "609",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "SIEYUAN ELECTRIC CO LTD",
    "Ticker": "-",
    "Identifier": "BD5C7M2",
-   "Weight": "0.24",
-   "Market Value": "66414.31",
+   "Weight": "0.23",
+   "Market Value": "65751.88",
    "Shares Held": "3958",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "AXIA ENERGIA SA COMMON",
    "Ticker": "-",
    "Identifier": "BV9B624",
    "Weight": "0.23",
-   "Market Value": "65370.21",
+   "Market Value": "63816.4",
    "Shares Held": "7374",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "ALIBABA GROUP HOLDING LTD",
    "Ticker": "-",
    "Identifier": "BK6YZP5",
-   "Weight": "0.23",
-   "Market Value": "63850.09",
-   "Shares Held": "5786",
-   "Asset Category": "FOREIGN COMMON STOCK"
-  },
-  {
-   "Name": "HON PRECISION INC COMMON",
-   "Ticker": "-",
-   "Identifier": "BSMS289",
    "Weight": "0.22",
-   "Market Value": "62915.44",
-   "Shares Held": "609",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Market Value": "63135.16",
+   "Shares Held": "5786",
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "HDFC BANK LTD COMMON",
    "Ticker": "-",
    "Identifier": "BK1N461",
    "Weight": "0.21",
-   "Market Value": "59929.39",
+   "Market Value": "59548.71",
    "Shares Held": "6428",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "ABSA GROUP LTD",
    "Ticker": "-",
    "Identifier": "BFX05H3",
    "Weight": "0.21",
-   "Market Value": "59013.56",
+   "Market Value": "58888.78",
    "Shares Held": "4697",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "ZHONGJI INNOLIGHT CO LTD",
    "Ticker": "-",
    "Identifier": "BFFJRM7",
    "Weight": "0.19",
-   "Market Value": "54415.93",
+   "Market Value": "53405",
    "Shares Held": "730",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "SAUDI ARABIAN OIL CO",
    "Ticker": "-",
    "Identifier": "BJTM270",
    "Weight": "0.18",
-   "Market Value": "52018.64",
+   "Market Value": "51960.4",
    "Shares Held": "7258",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "HAIER SMART HOME CO LTD",
    "Ticker": "-",
    "Identifier": "BLD4QD0",
    "Weight": "0.18",
-   "Market Value": "51176.33",
+   "Market Value": "50762.31",
    "Shares Held": "18722",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "HAIER SMART HOME CO LTD",
    "Ticker": "-",
    "Identifier": "BP3R3G9",
    "Weight": "0.17",
-   "Market Value": "46583.35",
+   "Market Value": "46864.08",
    "Shares Held": "14300",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "JPMORGAN PRIME MONEY",
@@ -1091,34 +1331,42 @@
    "Weight": "0.16",
    "Market Value": "45460.54",
    "Shares Held": "45465",
-   "Asset Category": "MONEY MARKET"
+   "Asset Category": "MONEY MARKET",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "YPF SA ADR USD",
    "Ticker": "YPF",
    "Identifier": "984245100",
-   "Weight": "0.11",
-   "Market Value": "30639.76",
+   "Weight": "0.1",
+   "Market Value": "29167.04",
    "Shares Held": "898",
-   "Asset Category": "ADR"
+   "Asset Category": "ADR",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "BB SEGURIDADE",
    "Ticker": "-",
    "Identifier": "B9N3SQ0",
    "Weight": "0.09",
-   "Market Value": "25063.02",
+   "Market Value": "24159.02",
    "Shares Held": "3821",
-   "Asset Category": "FOREIGN COMMON STOCK"
+   "Asset Category": "FOREIGN COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "INDIAN RUPEE",
    "Ticker": "-",
    "Identifier": "INR",
-   "Weight": "0.07",
-   "Market Value": "20700.89",
-   "Shares Held": "1924923",
-   "Asset Category": "CURRENCIES"
+   "Weight": "0.08",
+   "Market Value": "22601.34",
+   "Shares Held": "2101359",
+   "Asset Category": "CURRENCIES",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "UAB DIRHAM",
@@ -1127,88 +1375,119 @@
    "Weight": "0.05",
    "Market Value": "14333.18",
    "Shares Held": "52646",
-   "Asset Category": "CURRENCIES"
+   "Asset Category": "CURRENCIES",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "HONG KONG DOLLAR",
    "Ticker": "-",
    "Identifier": "HKD",
    "Weight": "0.02",
-   "Market Value": "4349.85",
+   "Market Value": "4350.65",
    "Shares Held": "34080",
-   "Asset Category": "CURRENCIES"
+   "Asset Category": "CURRENCIES",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "AXIA ENERGIA SA",
    "Ticker": "-",
    "Identifier": "BVPBRT2",
    "Weight": "0.01",
-   "Market Value": "2971.69",
-   "Shares Held": "333",
-   "Asset Category": "FOREIGN PREFERRED STOCK"
+   "Market Value": "2887.57",
+   "Shares Held": "334",
+   "Asset Category": "FOREIGN PREFERRED STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
-   "Name": "AXIA ENERGIA SA NON-CUM",
+   "Name": "AXIA ENERGIA SA",
    "Ticker": "-",
    "Identifier": "BWBZ4K5",
    "Weight": "0.01",
-   "Market Value": "2946.72",
+   "Market Value": "2873.21",
    "Shares Held": "332",
-   "Asset Category": "FOREIGN PREFERRED STOCK"
+   "Asset Category": "FOREIGN PREFERRED STOCK",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "CHINESE RENMINBI (YUAN)",
    "Ticker": "-",
    "Identifier": "CNY",
    "Weight": "0.01",
-   "Market Value": "1898.11",
+   "Market Value": "1898.92",
    "Shares Held": "12647",
-   "Asset Category": "CURRENCIES"
+   "Asset Category": "CURRENCIES",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "SOUTH AFRICAN RAND",
    "Ticker": "-",
    "Identifier": "ZAR",
    "Weight": "0",
-   "Market Value": "918.22",
+   "Market Value": "916.83",
    "Shares Held": "15940",
-   "Asset Category": "CURRENCIES"
+   "Asset Category": "CURRENCIES",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "SAUDI ARABIAN RYAL",
    "Ticker": "-",
    "Identifier": "SAR",
    "Weight": "0",
-   "Market Value": "656.15",
+   "Market Value": "656.09",
    "Shares Held": "2462",
-   "Asset Category": "CURRENCIES"
+   "Asset Category": "CURRENCIES",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "MEXICAN PESOS - NEW",
    "Ticker": "-",
    "Identifier": "MXN",
    "Weight": "0",
-   "Market Value": "302.24",
+   "Market Value": "299.47",
    "Shares Held": "5902",
-   "Asset Category": "CURRENCIES"
+   "Asset Category": "CURRENCIES",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "NEW TURKISH LIRA",
    "Ticker": "-",
    "Identifier": "TRY",
    "Weight": "0",
-   "Market Value": "175.34",
+   "Market Value": "175.19",
    "Shares Held": "8913",
-   "Asset Category": "CURRENCIES"
+   "Asset Category": "CURRENCIES",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "BRAZILIAN REAL",
    "Ticker": "-",
    "Identifier": "BRL",
    "Weight": "0",
-   "Market Value": "0.06",
+   "Market Value": "0.05",
    "Shares Held": "0",
-   "Asset Category": "CURRENCIES"
+   "Asset Category": "CURRENCIES",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "ACCTION TECHNOLOGY",
+   "Ticker": "-",
+   "Identifier": "AV68EF9",
+   "Weight": "0",
+   "Market Value": "0",
+   "Shares Held": "51",
+   "Asset Category": "RIGHTS",
+   "Coupon": "",
+   "Maturity": "Jan 15 2027"
   },
   {
    "Name": "HUNGARIAN FORINT",
@@ -1217,7 +1496,9 @@
    "Weight": "0",
    "Market Value": "0",
    "Shares Held": "0",
-   "Asset Category": "CURRENCIES"
+   "Asset Category": "CURRENCIES",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "INDONESIAN RUPIAH",
@@ -1226,7 +1507,9 @@
    "Weight": "0",
    "Market Value": "0",
    "Shares Held": "-2",
-   "Asset Category": "CURRENCIES"
+   "Asset Category": "CURRENCIES",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "NEW TAIWAN DOLLAR",
@@ -1235,25 +1518,31 @@
    "Weight": "0",
    "Market Value": "-0.24",
    "Shares Held": "-7",
-   "Asset Category": "CURRENCIES"
+   "Asset Category": "CURRENCIES",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "EURO",
    "Ticker": "-",
    "Identifier": "EUR",
    "Weight": "0",
-   "Market Value": "-0.33",
+   "Market Value": "-0.32",
    "Shares Held": "0",
-   "Asset Category": "CURRENCIES"
+   "Asset Category": "CURRENCIES",
+   "Coupon": "",
+   "Maturity": ""
   },
   {
    "Name": "SOUTH KOREA WON",
    "Ticker": "-",
    "Identifier": "KRW",
    "Weight": "0",
-   "Market Value": "-7.01",
+   "Market Value": "-7.04",
    "Shares Held": "-9301",
-   "Asset Category": "CURRENCIES"
+   "Asset Category": "CURRENCIES",
+   "Coupon": "",
+   "Maturity": ""
   }
  ]
 }

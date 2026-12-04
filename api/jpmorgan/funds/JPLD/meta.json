@@ -8,7 +8,7 @@
   "productData": "https://am.jpmorgan.com/FundsMarketingHandler/product-data?cusip=46654Q773&country=us&role=adv&language=en&userLoggedIn=false",
   "historicalData": "https://am.jpmorgan.com/FundsMarketingHandler/historicalData?cusip=46654Q773&country=us&role=adv&language=en&userLoggedIn=false",
   "holdingsDownload": "https://am.jpmorgan.com/FundsMarketingHandler/excel?type=dailyETFHoldings&cusip=46654Q773&country=us&role=adv&locale=en-US",
-  "pricesDownload": "https://am.jpmorgan.com/FundsMarketingHandler/excel?type=historicalNav&cusip=46654Q773&country=us&role=adv&locale=en-US&fromDate=1993-02-02&toDate=2026-12-02",
+  "pricesDownload": "https://am.jpmorgan.com/FundsMarketingHandler/excel?type=historicalNav&cusip=46654Q773&country=us&role=adv&locale=en-US&fromDate=1993-02-02&toDate=2026-12-03",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/JPLD",
   "holdingsSource": "am.jpmorgan.com product-data dailyHoldingsAll (the \"Download holdings\" workbook rows with CUSIP/SEDOL identifiers)",
   "historySource": "am.jpmorgan.com historicalData (daily NAV, market price and premium/discount since inception)",
@@ -31,55 +31,55 @@
   "net": 0.24
  },
  "nav": {
-  "display": "$51.22",
-  "value": 51.22203723,
-  "asOfDate": "Dec 02 2026"
+  "display": "$51.23",
+  "value": 51.22822238,
+  "asOfDate": "Dec 03 2026"
  },
  "marketPrice": {
-  "display": "$51.27",
-  "value": 51.27,
-  "asOfDate": "Dec 02 2026"
+  "display": "$51.28",
+  "value": 51.28,
+  "asOfDate": "Dec 03 2026"
  },
  "premiumDiscount": {
-  "display": "0.09%",
-  "value": 0.0936
+  "display": "0.10%",
+  "value": 0.1011
  },
  "aum": {
-  "display": "$4,480.55 M",
-  "value": 4480553970.66,
-  "asOfDate": "Dec 02 2026",
+  "display": "$4,481.10 M",
+  "value": 4481095004.67,
+  "asOfDate": "Dec 03 2026",
   "source": "am.jpmorgan.com product-data net assets"
  },
  "yields": {
-  "dividendYield": 4.4,
-  "dividendYieldText": "4.40%",
+  "dividendYield": 4.39,
+  "dividendYieldText": "4.39%",
   "dividendYieldBasis": "official-trailing-12m",
-  "dividendYieldKind": "12-month rolling dividend yield (daily, official JPMorgan product-data), as of Dec 02 2026",
+  "dividendYieldKind": "12-month rolling dividend yield (daily, official JPMorgan product-data), as of Dec 03 2026",
   "distributionRate": null,
-  "secYield": 4.82,
-  "secYieldText": "4.82%",
-  "secYieldKind": "30-day SEC yield (daily, official JPMorgan product-data), as of Dec 02 2026",
-  "unsubsidizedSecYield": 4.76
+  "secYield": 4.84,
+  "secYieldText": "4.84%",
+  "secYieldKind": "30-day SEC yield (daily, official JPMorgan product-data), as of Dec 03 2026",
+  "unsubsidizedSecYield": 4.78
  },
  "returns": {
   "derivedFrom": "official JPMorgan NAV total returns (fund explorer / product-data JSON); qtd derived from the daily NAV history with published distributions reinvested",
   "monthEnd": {
-   "asOfDate": "Oct 31 2026",
+   "asOfDate": "Nov 30 2026",
    "priceReturnsAsOf": "Dec 03 2026",
-   "mo1": 0.95,
-   "mo1Text": "0.95%",
+   "mo1": 0.16,
+   "mo1Text": "0.16%",
    "qtd": 0.71,
    "qtdText": "0.71%",
-   "ytd": 1.9,
-   "ytdText": "1.90%",
-   "yr1": 2.82,
-   "yr1Text": "2.82%",
-   "yr3": 5.69,
-   "yr3Text": "5.69%",
-   "yr5": 3.48,
-   "yr5Text": "3.48%",
-   "yr10": 2.83,
-   "yr10Text": "2.83%",
+   "ytd": 2.07,
+   "ytdText": "2.07%",
+   "yr1": 2.5,
+   "yr1Text": "2.50%",
+   "yr3": 5.25,
+   "yr3Text": "5.25%",
+   "yr5": 3.54,
+   "yr5Text": "3.54%",
+   "yr10": 2.86,
+   "yr10Text": "2.86%",
    "sinceInception": 3.62,
    "sinceInceptionText": "3.62%"
   },
@@ -160,9 +160,9 @@
    "holdings/004.json"
   ],
   "pageSize": 250,
-  "totalRows": 825,
-  "asOfDate": "2026-12-02",
-  "asOf": "Dec 02 2026",
+  "totalRows": 826,
+  "asOfDate": "2026-12-03",
+  "asOf": "Dec 03 2026",
   "source": "am.jpmorgan.com product-data dailyHoldingsAll (the \"Download holdings\" workbook rows with CUSIP/SEDOL identifiers)"
  },
  "history": {
@@ -175,21 +175,21 @@
   "source": "am.jpmorgan.com historicalData (daily NAV, market price and premium/discount since inception)"
  },
  "metrics": {
-  "ytd": 1.9,
-  "tr1y": 2.82,
-  "tr3y": 18.05,
-  "tr5y": 18.67,
-  "tr10y": 32.15,
-  "cagr3y": 5.69,
-  "cagr5y": 3.48,
-  "cagr10y": 2.83,
+  "ytd": 2.07,
+  "tr1y": 2.5,
+  "tr3y": 16.59,
+  "tr5y": 18.99,
+  "tr10y": 32.61,
+  "cagr3y": 5.25,
+  "cagr5y": 3.54,
+  "cagr10y": 2.86,
   "siAnn": 3.62,
-  "dividendYield": 4.4,
-  "dividendYieldText": "4.40%",
+  "dividendYield": 4.39,
+  "dividendYieldText": "4.39%",
   "dividendYieldBasis": "official-trailing-12m",
-  "secYield": 4.82,
-  "secYieldText": "4.82%",
+  "secYield": 4.84,
+  "secYieldText": "4.84%",
   "returnsBasis": "official JPMorgan NAV total returns (fund explorer / product-data JSON)",
-  "performanceAsOf": "2026-10-31"
+  "performanceAsOf": "2026-11-30"
  }
 }
