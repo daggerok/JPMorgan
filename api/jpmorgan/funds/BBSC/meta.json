@@ -58,18 +58,18 @@
   "distributionRate": null,
   "secYield": 1.19,
   "secYieldText": "1.19%",
-  "secYieldKind": "30-day SEC yield (daily, official JPMorgan product-data), as of Dec 01 2026",
+  "secYieldKind": "30-day SEC yield (daily, official JPMorgan product-data), as of Dec 02 2026",
   "unsubsidizedSecYield": 1.19
  },
  "returns": {
   "derivedFrom": "official JPMorgan NAV total returns (fund explorer / product-data JSON); qtd derived from the daily NAV history with published distributions reinvested",
   "monthEnd": {
    "asOfDate": "Oct 31 2026",
-   "priceReturnsAsOf": "Dec 02 2026",
+   "priceReturnsAsOf": "Dec 03 2026",
    "mo1": 1.2,
    "mo1Text": "1.20%",
-   "qtd": 0.25,
-   "qtdText": "0.25%",
+   "qtd": 0.41,
+   "qtdText": "0.41%",
    "ytd": 16.25,
    "ytdText": "16.25%",
    "yr1": 15.59,
@@ -171,8 +171,8 @@
    "history/002.json"
   ],
   "pageSize": 1000,
-  "totalRows": 1518,
-  "asOf": "Dec 02 2026",
+  "totalRows": 1519,
+  "asOf": "Dec 03 2026",
   "source": "am.jpmorgan.com historicalData (daily NAV, market price and premium/discount since inception)"
  },
  "metrics": {
