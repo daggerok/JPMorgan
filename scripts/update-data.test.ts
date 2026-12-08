@@ -1088,6 +1088,10 @@ describe('pipeline', () => {
       const ranges = await readJson(root, 'ranges.json');
       expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 1 }, ['BBB']]);
       expect(ranges.ranges.BBB).toEqual({ asOf: '2025-10-28', close: 69.9, since: '2025-01-02', low: [69.2, 66.9, 60.7, 51.6, null, null, null, null, null], high: [69.9, 69.9, 69.9, 69.9, null, null, null, null, null] });
+      // candles.json (candles block, tap mode) from the same chart: the 300 mocked daily closes rise 0.1 a calendar day from 40 on 2025-01-02 to 69.9 on 2025-10-28 (a Tuesday)
+      const candles = await readJson(root, 'candles.json');
+      expect([candles.timeframes, candles.counts, Object.keys(candles.candles)]).toEqual([['D', 'W', 'M', 'Q', 'Y'], { symbols: 1 }, ['BBB']]);
+      expect(candles.candles.BBB).toEqual({ asOf: '2025-10-28', close: 69.9, since: '2025-01-02', D: [['2025-10-26', 69.7, 69.7, 69.7], ['2025-10-27', 69.8, 69.8, 69.8], ['2025-10-28', 69.9, 69.9, 69.9]], W: [['2025-10-13', 68.4, 69, 69], ['2025-10-20', 69.1, 69.7, 69.7], ['2025-10-27', 69.8, 69.9, 69.9]], M: [['2025-08-01', 61.1, 64.1, 64.1], ['2025-09-01', 64.2, 67.1, 67.1], ['2025-10-01', 67.2, 69.9, 69.9]], Q: [['2025-04-01', 48.9, 57.9, 57.9], ['2025-07-01', 58, 67.1, 67.1], ['2025-10-01', 67.2, 69.9, 69.9]], Y: [null, null, ['2025-01-01', 40, 69.9, 69.9]], ath: [[64.1, '2025-08-31'], [67.1, '2025-09-30']] });
       expect(mock.requests.filter((url) => /chart\/BBB\?period1=0&.*includePrePost=false/.test(url))).toHaveLength(1);
       // one request per updated fund feeds swing, dividends and benchmark; SPY and QQQ are read once as the benchmarks
       expect(mock.requests.filter((url) => SWING_CHART_URL.test(url)).map((url) => /chart\/([^?]+)/.exec(url)?.[1]).sort()).toEqual(['BBB', 'QQQ', 'SPY']);
