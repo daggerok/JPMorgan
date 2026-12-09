@@ -1547,6 +1547,55 @@ describe('pipeline 4', () => {
       rmSync(summaryDir, { recursive: true, force: true });
     }
   });
+
+  test('a chart that does not join is asked once more from the last published day minus 10 days: not joined twice keeps the history and updates the fund', async () => {
+    const DAYS = 30;
+    const first = 1780000000;
+    const series = (indexes: number[]) => ({ chart: { result: [{ meta: { exchangeName: 'PCX', regularMarketPrice: 53 }, timestamp: indexes.map((i) => first + i * 86_400), indicators: { quote: [{ close: indexes.map((i) => 50 + i / 10), volume: indexes.map(() => 5) }], adjclose: [{ adjclose: indexes.map((i) => 50 + i / 10) }] }, events: { dividends: {} } }] } });
+    // every non-swing Yahoo request answers `chart`; the issuer net expense ratio is `netExpense`
+    const withYahoo = (chart: Record<string, unknown>, netExpense: number): string[] => {
+      const urls: string[] = [];
+      installMockFetch({ emptyHistory: ['AAA'] });
+      const good = globalThis.fetch;
+      globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
+        const url = String(input);
+        urls.push(url);
+        if (/product-data/.test(url) && url.includes(`cusip=${MOCK_FUNDS[0].cusip}`)) {
+          const product = mockProduct(MOCK_FUNDS[0]);
+          product.fundData.shareClass.expenses = { netExpense, grossExpense: 0.35 };
+          return new Response(JSON.stringify(product), { status: 200 });
+        }
+        if (/query1\.finance\.yahoo\.com/.test(url)) return new Response(JSON.stringify(SWING_CHART_URL.test(url) ? swingChart() : chart), { status: 200 });
+        return good(input, init);
+      }) as unknown as typeof fetch;
+      return urls;
+    };
+    await withTempFeed(async (_root, dir) => {
+      withYahoo(series(Array.from({ length: DAYS }, (_, i) => i)), 0.25);
+      await runUpdater(controlsFor({ SKIP_YAHOO: 'false', TICKERS: 'AAA' }));
+      const published = readFileSync(join(dir, 'funds/AAA/history/001.json'), 'utf8');
+      const meta = readFileSync(join(dir, 'funds/AAA/meta.json'), 'utf8');
+      // Yahoo answers ONE bar 13 days after the last published day, the retry too: no overlap twice; the issuer net expense ratio changes
+      const urls = withYahoo(series([DAYS - 1 + 13]), 0.2);
+      const warned: string[] = [];
+      const warn = console.warn;
+      console.warn = (...args: unknown[]) => { warned.push(args.join(' ')); };
+      process.exitCode = 0;
+      try {
+        await runUpdater(controlsFor({ SKIP_YAHOO: 'false', TICKERS: 'AAA' }));
+      } finally {
+        console.warn = warn;
+      }
+      expect(process.exitCode ?? 0).toBe(0);
+      expect(readFileSync(join(dir, 'funds/AAA/history/001.json'), 'utf8')).toBe(published);
+      expect(readFileSync(join(dir, 'funds/AAA/meta.json'), 'utf8')).not.toBe(meta);
+      const lastDay = Date.parse(`${new Date((first + (DAYS - 1) * 86_400) * 1000).toISOString().slice(0, 10)}T00:00:00Z`) / 1000;
+      expect(urls.some((url) => url.includes('/v8/finance/chart/AAA?') && url.includes(`period1=${lastDay - 10 * 86_400}&`))).toBe(true);
+      const lines = warned.filter((line) => line.startsWith('[ chart    ] AAA:'));
+      expect(lines).toHaveLength(1);
+      expect(lines[0]).toContain('kept the published history');
+    });
+  });
 });
 
 describe('network', () => {
