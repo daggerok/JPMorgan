@@ -329,9 +329,9 @@ describe('controls', () => {
     const scheduled = resolveControls(config, {}, {}, {});
     expect(scheduled).toEqual(config);
     expect(await runtimeControls({})).toEqual(scheduled);
-    expect(config.SEC_UA).toBe('daggerok ETF feed daggerok@gmail.com');
+    expect(config.SEC_UA).toBe('');
     expect(JSON.stringify(config)).not.toContain('example.com');
-    expect(resolve({ SEC_UA: 'x y z@w.io' }, config).SEC_UA).toBe('x y z@w.io');
+    expect(resolve({ SEC_UA: 'x y test@invalid.test' }, config).SEC_UA).toBe('x y test@invalid.test');
     expect(resolve({ USE_SYSTEM_CA: 'AUTO' }, config).USE_SYSTEM_CA).toBe('auto');
   });
 

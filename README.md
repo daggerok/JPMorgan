@@ -45,7 +45,7 @@ bun scripts/update-data.ts
 
 Run `bun scripts/update-data.ts --help` to print every control with its default and usage examples.
 
-Defaults for every control live in `scripts/update-data.config.json`. Precedence: file defaults < `advanced` JSON < nonblank workflow inputs < protected Actions variable or environment variable. Blank inputs inherit the file value, scheduled runs use the file defaults as-is, and `advanced` accepts a JSON object of any control not exposed as an individual input (for example `{"HOLDINGS_PAGE_SIZE":"500","TOTAL_RETURN_10Y":"5:"}`). The command line and the **Update JPMorgan ETF data** GitHub Actions workflow resolve controls with the same `resolveControls` function. All supplied filters use **AND** logic. The workflow always writes to `api/jpmorgan` only.
+Defaults for every control live in `scripts/update-data.config.json`. Precedence: file defaults < `advanced` JSON < nonblank workflow inputs < environment variable (`SEC_UA`: the repository secret in the workflow). Blank inputs inherit the file value, scheduled runs use the file defaults as-is, and `advanced` accepts a JSON object of any control not exposed as an individual input (for example `{"HOLDINGS_PAGE_SIZE":"500","TOTAL_RETURN_10Y":"5:"}`). The command line and the **Update JPMorgan ETF data** GitHub Actions workflow resolve controls with the same `resolveControls` function. All supplied filters use **AND** logic. The workflow always writes to `api/jpmorgan` only.
 
 ### Data sources
 
@@ -143,7 +143,7 @@ All values are strings in `scripts/update-data.config.json`. Every control is al
 | `API_BASE` | empty | Override the FundsMarketingHandler JSON base URL, e.g. a local mirror for offline runs. Must be an `https` URL (`http` only for localhost). |
 | `FUND_EXPLORER_URL` | empty | Override the catalog JSON URL (`https`, or `http` for localhost). |
 | `EARLY_NAV_URL` | empty | Override the early-NAV report CSV used as the catalog fallback (`https`, or `http` for localhost). |
-| `SEC_UA` | `daggerok ETF feed daggerok@gmail.com` | SEC User-Agent; SEC policy requires a declared contact. The protected `SEC_UA` Actions variable wins when nonblank. |
+| `SEC_UA` | the line of `~/.config/daggerok/sec-ua` | SEC User-Agent with your contact (`<your name> <your email>`); SEC policy requires automated tools to declare one. Never in a repo file. Order: the environment variable `SEC_UA` (your shell; in the workflow the repository secret `SEC_UA`, masked, passed only to the updater step, never a workflow input), else the one line of `~/.config/daggerok/sec-ua` (outside every repo: the first run of `investments/scripts/update-data.sh` asks for it once and saves it there), else blank: no request reaches SEC EDGAR, the EDGAR fallback is skipped with one `[ notice   ]` line and the published data is kept. Redacted in logs |
 | `VERBOSE` | `false` | Print per-fund retry and fallback notices. |
 | `USE_SYSTEM_CA` | `auto` | TLS trust store: `auto` restarts the updater once with Bun's `--use-system-ca` when a request fails with an untrusted-certificate error; `true` always uses the system CA store; `false` never restarts. Not an individual workflow input: use `advanced`, the config file or the CLI environment. |
 | `PERFORMANCE_YTD` / `_1Y` / `_3Y` / `_5Y` / `_10Y` | `:` | Annualized return ranges (strict `min:max`). |
