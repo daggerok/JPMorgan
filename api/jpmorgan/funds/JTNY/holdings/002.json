@@ -2,7 +2,7 @@
  "ticker": "JTNY",
  "page": 2,
  "pageSize": 250,
- "totalRows": 251,
+ "totalRows": 253,
  "headers": [
   "Name",
   "Ticker",
@@ -16,15 +16,37 @@
  ],
  "rows": [
   {
-   "Name": "CASH",
+   "Name": "US 2YR NOTE 03/31/2027",
    "Ticker": "-",
-   "Identifier": "CASH",
-   "Weight": "-0.26",
-   "Market Value": "-1202575.92",
-   "Shares Held": "-1202575",
+   "Identifier": "TUH7COM",
+   "Weight": "0",
+   "Market Value": "6938.79",
+   "Shares Held": "-116",
+   "Asset Category": "INTEREST RATE FUTURES",
+   "Coupon": "",
+   "Maturity": "Mar 31 2027"
+  },
+  {
+   "Name": "USD - FOR FUTURES",
+   "Ticker": "-",
+   "Identifier": "USQ",
+   "Weight": "0",
+   "Market Value": "0.85",
+   "Shares Held": "0",
    "Asset Category": "CURRENCIES",
    "Coupon": "",
    "Maturity": ""
+  },
+  {
+   "Name": "US 10YR ULTRA 03/19/2027",
+   "Ticker": "-",
+   "Identifier": "UXYH7CO",
+   "Weight": "0",
+   "Market Value": "-17762.6",
+   "Shares Held": "56",
+   "Asset Category": "INTEREST RATE FUTURES",
+   "Coupon": "",
+   "Maturity": "Mar 19 2027"
   }
  ]
 }
