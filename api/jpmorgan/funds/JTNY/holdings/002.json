@@ -2,7 +2,7 @@
  "ticker": "JTNY",
  "page": 2,
  "pageSize": 250,
- "totalRows": 256,
+ "totalRows": 257,
  "headers": [
   "Name",
   "Ticker",
@@ -16,11 +16,22 @@
  ],
  "rows": [
   {
+   "Name": "DIRECTOR ST NEV VAR 01/65",
+   "Ticker": "-",
+   "Identifier": "25457VBV7",
+   "Weight": "0.06",
+   "Market Value": "290000",
+   "Shares Held": "500000",
+   "Asset Category": "MUNICIPAL BONDS",
+   "Coupon": "12",
+   "Maturity": "Jan 01 2065"
+  },
+  {
    "Name": "WESTCHESTER CNTY 5% 01/32",
    "Ticker": "-",
    "Identifier": "95737TFB7",
    "Weight": "0.05",
-   "Market Value": "249429.1",
+   "Market Value": "248820.41",
    "Shares Held": "240000",
    "Asset Category": "MUNICIPAL BONDS",
    "Coupon": "5",
@@ -38,11 +49,22 @@
    "Maturity": "Jul 01 2053"
   },
   {
+   "Name": "COLLATERAL USD",
+   "Ticker": "-",
+   "Identifier": "CCC",
+   "Weight": "0.02",
+   "Market Value": "114000",
+   "Shares Held": "114000",
+   "Asset Category": "CURRENCIES",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
    "Name": "US 10YR ULTRA 03/19/2027",
    "Ticker": "-",
    "Identifier": "UXYH7CO",
-   "Weight": "0",
-   "Market Value": "9362.4",
+   "Weight": "0.01",
+   "Market Value": "30362.4",
    "Shares Held": "56",
    "Asset Category": "INTEREST RATE FUTURES",
    "Coupon": "",
@@ -53,8 +75,8 @@
    "Ticker": "-",
    "Identifier": "USQ",
    "Weight": "0",
-   "Market Value": "-22.53",
-   "Shares Held": "-22",
+   "Market Value": "3832.45",
+   "Shares Held": "3832",
    "Asset Category": "CURRENCIES",
    "Coupon": "",
    "Maturity": ""
@@ -64,22 +86,11 @@
    "Ticker": "-",
    "Identifier": "TUH7COS",
    "Weight": "0",
-   "Market Value": "-10279.78",
+   "Market Value": "-22061.21",
    "Shares Held": "-116",
    "Asset Category": "INTEREST RATE FUTURES",
    "Coupon": "",
    "Maturity": "Mar 31 2027"
-  },
-  {
-   "Name": "CASH",
-   "Ticker": "-",
-   "Identifier": "CASH",
-   "Weight": "-1.95",
-   "Market Value": "-9099685.65",
-   "Shares Held": "-9099685",
-   "Asset Category": "CURRENCIES",
-   "Coupon": "",
-   "Maturity": ""
   }
  ]
 }
