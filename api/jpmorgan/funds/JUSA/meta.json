@@ -8,7 +8,7 @@
   "productData": "https://am.jpmorgan.com/FundsMarketingHandler/product-data?cusip=46654Q617&country=us&role=adv&language=en&userLoggedIn=false",
   "historicalData": "https://am.jpmorgan.com/FundsMarketingHandler/historicalData?cusip=46654Q617&country=us&role=adv&language=en&userLoggedIn=false",
   "holdingsDownload": "https://am.jpmorgan.com/FundsMarketingHandler/excel?type=dailyETFHoldings&cusip=46654Q617&country=us&role=adv&locale=en-US",
-  "pricesDownload": "https://am.jpmorgan.com/FundsMarketingHandler/excel?type=historicalNav&cusip=46654Q617&country=us&role=adv&locale=en-US&fromDate=2025-03-13&toDate=2026-12-10",
+  "pricesDownload": "https://am.jpmorgan.com/FundsMarketingHandler/excel?type=historicalNav&cusip=46654Q617&country=us&role=adv&locale=en-US&fromDate=2025-03-13&toDate=2026-12-11",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/JUSA",
   "holdingsSource": "am.jpmorgan.com product-data dailyHoldingsAll (the \"Download holdings\" workbook rows with CUSIP/SEDOL identifiers)",
   "historySource": "am.jpmorgan.com historicalData (daily NAV, market price and premium/discount since inception)",
@@ -31,45 +31,45 @@
   "net": 0.12
  },
  "nav": {
-  "display": "$62.99",
-  "value": 62.98786732,
-  "asOfDate": "Dec 10 2026"
+  "display": "$63.19",
+  "value": 63.1924292,
+  "asOfDate": "Dec 11 2026"
  },
  "marketPrice": {
-  "display": "$63.02",
-  "value": 63.02,
-  "asOfDate": "Dec 10 2026"
+  "display": "$63.21",
+  "value": 63.21,
+  "asOfDate": "Dec 11 2026"
  },
  "premiumDiscount": {
-  "display": "0.05%",
-  "value": 0.051
+  "display": "0.03%",
+  "value": 0.0278
  },
  "aum": {
-  "display": "$913.32 M",
-  "value": 913324076.12,
-  "asOfDate": "Dec 10 2026",
+  "display": "$916.29 M",
+  "value": 916290223.44,
+  "asOfDate": "Dec 11 2026",
   "source": "am.jpmorgan.com product-data net assets"
  },
  "yields": {
   "dividendYield": 0.83,
   "dividendYieldText": "0.83%",
   "dividendYieldBasis": "official-trailing-12m",
-  "dividendYieldKind": "12-month rolling dividend yield (daily, official JPMorgan product-data), as of Dec 10 2026",
+  "dividendYieldKind": "12-month rolling dividend yield (daily, official JPMorgan product-data), as of Dec 11 2026",
   "distributionRate": null,
-  "secYield": 0.99,
-  "secYieldText": "0.99%",
-  "secYieldKind": "30-day SEC yield (month-end, official JPMorgan product-data), as of Nov 30 2026",
-  "unsubsidizedSecYield": 0.93
+  "secYield": 1.03,
+  "secYieldText": "1.03%",
+  "secYieldKind": "30-day SEC yield (daily, official JPMorgan product-data), as of Dec 10 2026",
+  "unsubsidizedSecYield": 0.97
  },
  "returns": {
   "derivedFrom": "official JPMorgan NAV total returns (fund explorer / product-data JSON); qtd derived from the daily NAV history with published distributions reinvested",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "priceReturnsAsOf": "Dec 10 2026",
+   "priceReturnsAsOf": "Dec 11 2026",
    "mo1": -3.11,
    "mo1Text": "-3.11%",
-   "qtd": -8.17,
-   "qtdText": "-8.17%",
+   "qtd": -7.87,
+   "qtdText": "-7.87%",
    "ytd": 6.96,
    "ytdText": "6.96%",
    "yr1": 7.29,
@@ -135,8 +135,8 @@
   ],
   "pageSize": 250,
   "totalRows": 264,
-  "asOfDate": "2026-12-10",
-  "asOf": "Dec 10 2026",
+  "asOfDate": "2026-12-11",
+  "asOf": "Dec 11 2026",
   "source": "am.jpmorgan.com product-data dailyHoldingsAll (the \"Download holdings\" workbook rows with CUSIP/SEDOL identifiers)"
  },
  "history": {
@@ -144,8 +144,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 440,
-  "asOf": "Dec 10 2026",
+  "totalRows": 441,
+  "asOf": "Dec 11 2026",
   "source": "am.jpmorgan.com historicalData (daily NAV, market price and premium/discount since inception)"
  },
  "metrics": {
@@ -161,8 +161,8 @@
   "dividendYield": 0.83,
   "dividendYieldText": "0.83%",
   "dividendYieldBasis": "official-trailing-12m",
-  "secYield": 0.99,
-  "secYieldText": "0.99%",
+  "secYield": 1.03,
+  "secYieldText": "1.03%",
   "returnsBasis": "official JPMorgan NAV total returns (fund explorer / product-data JSON)",
   "performanceAsOf": "2026-11-30"
  }
