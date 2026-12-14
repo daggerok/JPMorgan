@@ -13,6 +13,19 @@ const outputClean = (value: unknown): string => String(value ?? 'null').replace(
 /** Presentation only: per-fund retry and fallback notices are printed when VERBOSE is enabled. */
 const outputVerbose = (): boolean => /^(1|true|yes|on)$/i.test((globalThis as any).process?.env?.VERBOSE ?? '');
 function outputNote(message: string): void { if (outputVerbose()) console.warn(message); }
+/** Presentation only: run as the main script (not for --help), every console line starts with the repo column `[<repo>] `,
+ *  so a repo run alone prints the same columns as the workspace runs, where only `[hub]` comes in front (owner 2026-12-14).
+ *  OUTPUT_REPO_WIDTH is the longest repo name of the hub updaters (Northern-Trust), etf-std blocks.test.ts keeps it so. */
+const OUTPUT_REPO_WIDTH = 14;
+function outputPrefixConsole(repo: string): void {
+  const column = `[${repo.padEnd(OUTPUT_REPO_WIDTH)}] `;
+  const format: (...args: any[]) => string = require('node:util').format;
+  (['log', 'info', 'warn', 'error'] as const).forEach((level) => {
+    const write = console[level].bind(console);
+    console[level] = (...args: any[]) => write(format(...args).split('\n').map((line) => (line ? column + line : column.trimEnd())).join('\n'));
+  });
+}
+if (typeof require !== 'undefined' && require.main === module && !process.argv.slice(2).some((arg) => ['-h', '--help', 'help'].includes(arg))) outputPrefixConsole(String(__dirname).split(/[\\/]/).slice(-2, -1)[0] ?? '');
 /** Names are the canonical environment knobs, not internal parser properties. */
 function outputConfigEntries(config: Record<string, any>): [string, string][] {
   const values = new Map<string, string>();
@@ -49,7 +62,7 @@ function outputConfigValue(key: string, value: string): string {
 }
 function outputPrintConfig(brand: string, config: Record<string, any>): void {
   const entries: [string, string][] = [...outputConfigEntries(config), ['VERBOSE', String(outputVerbose())]];
-  console.log(`[ config   ] ${brand} updater:\n${entries.map(([key, value]) => `              ${key}=${outputConfigValue(key, value)}`).join('\n')}`);
+  console.log(`[ config    ] ${brand} updater:\n${entries.map(([key, value]) => `               ${key}=${outputConfigValue(key, value)}`).join('\n')}`);
 }
 function outputHasOutputFilters(config: Record<string, any>): boolean {
   return outputConfigEntries(config).some(([name, value]) =>
@@ -57,7 +70,7 @@ function outputHasOutputFilters(config: Record<string, any>): boolean {
     !['', ':', 'null', 'all'].includes(value));
 }
 function outputPrintFilter(selected: number, total: number, deferred = false): void {
-  console.log(`[ filter   ] ${selected} of ${total} funds ${deferred ? 'selected for evaluation (data-dependent filters applied per fund)' : 'pass filters'}`);
+  console.log(`[ filter    ] ${selected} of ${total} funds ${deferred ? 'selected for evaluation (data-dependent filters applied per fund)' : 'pass filters'}`);
 }
 function outputStable(value: any): any {
   if (Array.isArray(value)) return value.map(outputStable);
@@ -132,7 +145,7 @@ function outputFundLine(index: number, total: number, ticker: string, status: st
     field('sec', outputPercent(data.secYield ?? data.yields?.secYield ?? metrics.secYield)),
     field('wp', data.workplaceRaw),
   ].filter(part => part !== '').join(' ');
-  return `[ ${`${String(index).padStart(width)}/${total}`.padEnd(8)} ] ${outputClean(ticker).padEnd(5)} ${status.padEnd(9)}${detail ? ` ${detail}` : ''}${reason ? ` reason=${outputClean(reason)}` : ''}`;
+  return `[ ${`${String(index).padStart(width)}/${total}`.padEnd(9)} ] ${outputClean(ticker).padEnd(6)} ${status.padEnd(9)}${detail ? ` ${detail}` : ''}${reason ? ` reason=${outputClean(reason)}` : ''}`;
 }
 function outputCreateReporter(root: URL | string, total: number) {
   let completed = 0;
@@ -149,13 +162,13 @@ function outputCreateReporter(root: URL | string, total: number) {
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
       const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
-      return `[ done     ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
+      return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
 }
 /** Second [ done ] line: published totals. */
 function outputCounts(funds: number, holdings: number, history: number): string {
-  return `[ done     ] counts: ${funds.toLocaleString('en-US')} funds / ${holdings.toLocaleString('en-US')} holdings rows / ${history.toLocaleString('en-US')} history rows`;
+  return `[ done      ] counts: ${funds.toLocaleString('en-US')} funds / ${holdings.toLocaleString('en-US')} holdings rows / ${history.toLocaleString('en-US')} history rows`;
 }
 
 
@@ -2381,17 +2394,17 @@ async function processFund(
   let product: ProductData | null = null;
   if (!config.skipJpmorgan && cusip) {
     try {
-      const payload = await fetchJson(jpmorganProductDataUrl(cusip, config.role), `[ product  ] ${ticker}`, jpmorganHeaders(), config);
+      const payload = await fetchJson(jpmorganProductDataUrl(cusip, config.role), `[ product   ] ${ticker}`, jpmorganHeaders(), config);
       product = parseProductData(payload, ticker);
       if (config.storeRawDownloads) await storeRaw(ticker, `product-data-${(product.holdings?.asOfDate || product.navDate || 'latest').replace(/-/g, '')}.json`, payload);
     } catch (error) {
       // A fund that already has a complete published state keeps it as a whole: never new catalog
       // values next to stale holdings, returns or history (the SEC/Yahoo fallbacks are for new funds).
       if (previousMeta) throw new Error(`${errorMessage(error)} - kept the previous complete state of ${ticker}`);
-      outputNote(`[ product  ] ${ticker}: ${errorMessage(error)}${config.edgarFallback ? ' — holdings via SEC EDGAR N-PORT-P' : ''}`);
+      outputNote(`[ product   ] ${ticker}: ${errorMessage(error)}${config.edgarFallback ? ' — holdings via SEC EDGAR N-PORT-P' : ''}`);
     }
   } else if (!config.skipJpmorgan) {
-    outputNote(`[ product  ] ${ticker}: no CUSIP in the catalog — product-data skipped${config.edgarFallback ? ', holdings via SEC EDGAR N-PORT-P' : ''}`);
+    outputNote(`[ product   ] ${ticker}: no CUSIP in the catalog — product-data skipped${config.edgarFallback ? ', holdings via SEC EDGAR N-PORT-P' : ''}`);
   }
 
   let holdings: ParsedHoldings | null = product?.holdings ?? null;
@@ -2404,7 +2417,7 @@ async function processFund(
       holdings.rows = holdings.rows.map((row) => ({ ...row, Weight: String(round((numberOrNull(row.Weight) || 0) * 100, 6)) }));
     }
   } else if (product) {
-    outputNote(`[ holdings ] ${ticker}: product-data lists no positions${config.edgarFallback ? ' — trying SEC EDGAR N-PORT-P' : ''}`);
+    outputNote(`[ holdings  ] ${ticker}: product-data lists no positions${config.edgarFallback ? ' — trying SEC EDGAR N-PORT-P' : ''}`);
   }
 
   if (!holdings && config.edgarFallback) {
@@ -2418,19 +2431,19 @@ async function processFund(
         ? await readNportHoldings(
             { ticker, cik: registrant.cik, seriesId: registrant.seriesId, name: fund.name },
             { asOf: toIsoDate(publishedHoldings?.asOfDate ?? ''), rows: numberOrNull(publishedHoldings?.totalRows) ?? 0 },
-            (url, label) => fetchText(url, `[ nport    ] ${label}`, secHeaders(config), config),
+            (url, label) => fetchText(url, `[ nport     ] ${label}`, secHeaders(config), config),
             { cache: secState.reader },
           )
         : { problem: `${ticker}: not in the SEC fund ticker table and no registrant CIK` };
-      if ('problem' in read) outputNote(`[ edgar    ] ${read.problem} — keeping previous holdings`);
+      if ('problem' in read) outputNote(`[ edgar     ] ${read.problem} — keeping previous holdings`);
       else {
-        const sheet = nportHoldingsSheet(read.filing, nportTickers(read.filing.positions, await loadCompanyNames(config).catch(() => null), await loadUsListings((url, label) => fetchText(url, `[ nport    ] ${label}`, secHeaders(config), config))));
+        const sheet = nportHoldingsSheet(read.filing, nportTickers(read.filing.positions, await loadCompanyNames(config).catch(() => null), await loadUsListings((url, label) => fetchText(url, `[ nport     ] ${label}`, secHeaders(config), config))));
         holdingsEdgar = read.filing;
         holdings = { asOfDate: read.filing.repPdDate || null, headers: sheet.headers, rows: sheet.rows };
         holdingsSource = `SEC EDGAR Form N-PORT-P (accession ${read.candidate.accession}, report period ${read.filing.repPdDate || 'n/a'})`;
       }
     } catch (error) {
-      outputNote(`[ edgar    ] ${ticker}: ${errorMessage(error)} — keeping previous holdings`);
+      outputNote(`[ edgar     ] ${ticker}: ${errorMessage(error)} — keeping previous holdings`);
     }
   }
 
@@ -2460,16 +2473,16 @@ async function processFund(
   let historical: ParsedHistoricalData | null = null;
   if (!config.skipJpmorgan && cusip) {
     try {
-      const payload = await fetchJson(jpmorganHistoricalDataUrl(cusip, config.role), `[ history  ] ${ticker}`, jpmorganHeaders(), config);
+      const payload = await fetchJson(jpmorganHistoricalDataUrl(cusip, config.role), `[ history   ] ${ticker}`, jpmorganHeaders(), config);
       historical = parseHistoricalData(payload, ticker);
       if (!historical.points.length) {
-        outputNote(`[ history  ] ${ticker}: historicalData has no daily rows${config.skipYahoo ? '' : ' — trying the Yahoo chart feed'}`);
+        outputNote(`[ history   ] ${ticker}: historicalData has no daily rows${config.skipYahoo ? '' : ' — trying the Yahoo chart feed'}`);
         historical = historical.dividends.length || historical.quarterEnd.asOfDate ? historical : null;
       }
       if (config.storeRawDownloads) await storeRaw(ticker, `historical-data-${(historical?.points.at(-1)?.date || 'latest').replace(/-/g, '')}.json`, payload);
     } catch (error) {
       if (previousMeta) throw new Error(`${errorMessage(error)} - kept the previous complete state of ${ticker}`);
-      outputNote(`[ history  ] ${ticker}: ${errorMessage(error)}${config.skipYahoo ? ' — keeping previous history' : ' — trying the Yahoo chart feed'}`);
+      outputNote(`[ history   ] ${ticker}: ${errorMessage(error)}${config.skipYahoo ? ' — keeping previous history' : ' — trying the Yahoo chart feed'}`);
     }
   }
 
@@ -2492,11 +2505,11 @@ async function processFund(
   } else if (!config.skipYahoo && !(await officialHistoryPublished(ticker))) {
     // The Yahoo schema (Date/Close/Adj Close/Volume) never replaces a published official NAV history
     try {
-      const fetched = parseChart(await fetchJson(chartUrl(ticker, config), `[ chart    ] ${ticker}`, yahooHeaders(), config));
+      const fetched = parseChart(await fetchJson(chartUrl(ticker, config), `[ chart     ] ${ticker}`, yahooHeaders(), config));
       // A HISTORY_RANGE window never shrinks the published Yahoo history (and with it 3y, 5y, 10y and since inception)
       const publishedDistributionRows = ((previousMeta?.distributions as JsonRecord | undefined)?.rows as unknown[] | undefined) ?? [];
       // A chart that still does not join keeps the published history and the fund is updated from the issuer (joinWindowedChart, 2026-12-09)
-      const { chart } = await joinWindowedChart(ticker, fetched, await readPreviousSheet(ticker, 'history'), publishedDistributionRows, async (from) => parseChart(await fetchJson(windowedChartUrl(chartUrl(ticker, config), from), `[ chart    ] ${ticker}`, yahooHeaders(), config)));
+      const { chart } = await joinWindowedChart(ticker, fetched, await readPreviousSheet(ticker, 'history'), publishedDistributionRows, async (from) => parseChart(await fetchJson(windowedChartUrl(chartUrl(ticker, config), from), `[ chart     ] ${ticker}`, yahooHeaders(), config)));
       exchangeName = chart.exchangeName;
       navFromChart = chart.navPrice;
       priceFromChart = chart.regularMarketPrice;
@@ -2508,7 +2521,7 @@ async function processFund(
       historyHeaders = YAHOO_HISTORY_HEADERS;
       historySource = 'Yahoo Finance public chart API (adjusted close)';
     } catch (error) {
-      outputNote(`[ chart    ] ${ticker}: ${errorMessage(error)} — keeping previous history`);
+      outputNote(`[ chart     ] ${ticker}: ${errorMessage(error)} — keeping previous history`);
     }
   }
 
@@ -2757,7 +2770,7 @@ export function resetSecState(): void {
 /** SEC's ticker -> registrant CIK + series id table, loaded once per run (a failed load is asked again by the next fund). */
 function loadFundTickerTable(config: UpdaterConfig): Promise<Map<string, NportSeriesRef>> {
   if (!secState.funds) {
-    const loading = fetchJson(SEC_FUND_TICKERS_URL, '[ edgar    ] fund ticker table', secHeaders(config), config).then((payload) => parseSecFundTickers(payload));
+    const loading = fetchJson(SEC_FUND_TICKERS_URL, '[ edgar     ] fund ticker table', secHeaders(config), config).then((payload) => parseSecFundTickers(payload));
     secState.funds = loading;
     loading.catch(() => { if (secState.funds === loading) secState.funds = null; });
   }
@@ -2767,7 +2780,7 @@ function loadFundTickerTable(config: UpdaterConfig): Promise<Map<string, NportSe
 /** SEC's company name -> ticker table for the N-PORT rows, loaded once per run. */
 function loadCompanyNames(config: UpdaterConfig): Promise<Map<string, string>> {
   if (!secState.names) {
-    const loading = fetchJson(SEC_COMPANY_TICKERS_URL, '[ edgar    ] company ticker table', secHeaders(config), config).then((payload) => parseSecCompanyNames(payload));
+    const loading = fetchJson(SEC_COMPANY_TICKERS_URL, '[ edgar     ] company ticker table', secHeaders(config), config).then((payload) => parseSecCompanyNames(payload));
     secState.names = loading;
     loading.catch(() => { if (secState.names === loading) secState.names = null; });
   }
@@ -2831,7 +2844,7 @@ export async function runUpdater(config: UpdaterConfig): Promise<void> {
 
   if (!config.skipJpmorgan) {
     try {
-      const payload = await fetchJson(config.fundExplorerUrl, '[ catalog  ] fund explorer', jpmorganHeaders(), config);
+      const payload = await fetchJson(config.fundExplorerUrl, '[ catalog   ] fund explorer', jpmorganHeaders(), config);
       for (const fund of parseFundExplorer(payload)) catalog.set(fund.ticker, fund);
       if (config.storeRawDownloads) {
         const rawDir = new URL('raw/', API_ROOT);
@@ -2840,11 +2853,11 @@ export async function runUpdater(config: UpdaterConfig): Promise<void> {
       }
       catalogSource = 'am.jpmorgan.com ETF fund explorer JSON';
     } catch (error) {
-      console.warn(`[ catalog  ] ${errorMessage(error)} — trying the early-NAV report CSV`);
+      console.warn(`[ catalog   ] ${errorMessage(error)} — trying the early-NAV report CSV`);
     }
     if (!catalog.size) {
       try {
-        const csv = await fetchText(config.earlyNavUrl, '[ catalog  ] early-NAV report', jpmorganHeaders(), config);
+        const csv = await fetchText(config.earlyNavUrl, '[ catalog   ] early-NAV report', jpmorganHeaders(), config);
         for (const fund of parseEarlyNavCsv(csv)) catalog.set(fund.ticker, fund);
         if (config.storeRawDownloads) {
           const rawDir = new URL('raw/', API_ROOT);
@@ -2853,7 +2866,7 @@ export async function runUpdater(config: UpdaterConfig): Promise<void> {
         }
         catalogSource = 'am.jpmorgan.com early-NAV report CSV';
       } catch (error) {
-        console.warn(`[ catalog  ] ${errorMessage(error)} — falling back to the published feed`);
+        console.warn(`[ catalog   ] ${errorMessage(error)} — falling back to the published feed`);
       }
     }
   }
@@ -2878,7 +2891,7 @@ export async function runUpdater(config: UpdaterConfig): Promise<void> {
   // only the published feed.
   if (catalogSource !== 'am.jpmorgan.com ETF fund explorer JSON' && config.edgarFallback) {
     const table = await loadFundTickerTable(config).catch((error) => {
-      outputNote(`[ edgar    ] fund ticker table: ${errorMessage(error)}`);
+      outputNote(`[ edgar     ] fund ticker table: ${errorMessage(error)}`);
       return new Map<string, NportSeriesRef>();
     });
     const registrantCiks = new Set<string>();
@@ -2895,7 +2908,7 @@ export async function runUpdater(config: UpdaterConfig): Promise<void> {
       discovered += 1;
     });
     if (discovered) {
-      console.log(`[ catalog  ] +${discovered} funds discovered through the SEC registrant tables`);
+      console.log(`[ catalog   ] +${discovered} funds discovered through the SEC registrant tables`);
       catalogSource = `${catalogSource} + SEC registrant tables`;
     }
   }
@@ -2903,13 +2916,13 @@ export async function runUpdater(config: UpdaterConfig): Promise<void> {
   const universe = [...catalog.values()].sort((a, b) => (a.ticker < b.ticker ? -1 : a.ticker > b.ticker ? 1 : 0));
   if (!universe.length) {
     console.log(
-      '[ done     ] nothing to do: am.jpmorgan.com is unreachable and the published ' +
+      '[ done      ] nothing to do: am.jpmorgan.com is unreachable and the published ' +
         'api/jpmorgan/index.json is empty or missing — run this where am.jpmorgan.com resolves, e.g. ' +
         'the "Update JPMorgan ETF data" GitHub Actions workflow',
     );
     return;
   }
-  console.log(`[ catalog  ] ${universe.length} JPMorgan ETFs (${catalogSource})`);
+  console.log(`[ catalog   ] ${universe.length} JPMorgan ETFs (${catalogSource})`);
   // Q27: a TICKERS entry outside the live catalog (or the SEC registrant tables) and the published funds stops the run before any fund request
   assertKnownTickers(config.tickers.length ? config.tickers : null, knownTickers(live, previousRows).concat(discoveredTickers), 'the JPMorgan catalog or published feed');
 
@@ -2976,7 +2989,7 @@ export async function runUpdater(config: UpdaterConfig): Promise<void> {
 
   await Promise.all(Array.from({ length: Math.max(1, config.concurrency) }, () => worker()));
   const lastExamined = started > 0 ? ordered[started - 1].ticker : cursor;
-  if (deadlineHit) console.log(`[ deadline ] soft deadline reached after ${started} funds - the rest keeps its published rows and the next run resumes after ${lastExamined}`);
+  if (deadlineHit) console.log(`[ deadline  ] soft deadline reached after ${started} funds - the rest keeps its published rows and the next run resumes after ${lastExamined}`);
 
   // Funds not selected for a successful update keep their previously published rows.
   const previousKept = new Map<string, JsonRecord>(withoutStalePlaceholders(previousRows, live).map((row) => [String(row.ticker), row] as [string, JsonRecord]));
@@ -2997,8 +3010,8 @@ export async function runUpdater(config: UpdaterConfig): Promise<void> {
   // The dividend and the benchmark metrics, the price ranges of ranges.json and the candles of candles.json read the Yahoo daily chart of the swing
   // request (shared dividends, benchmark, price-ranges and candles blocks, no extra request per fund); the SPY and QQQ charts are read once per run before any fund chart.
   // After the soft deadline no chart is read, so the run stays inside the 30-minute job timeout
-  const chartFetch = (url: string, _ticker: string) => fetchText(url, '[ swing    ] Yahoo chart', yahooHeaders(), config);
-  const benchmarks = config.skipYahoo || deadlineHit ? {} : await benchmarkLoad(chartFetch, (ticker, error) => outputNote(`[ bench    ] ${ticker}: ${errorMessage(error)}; published ${ticker} benchmark metrics kept`));
+  const chartFetch = (url: string, _ticker: string) => fetchText(url, '[ swing     ] Yahoo chart', yahooHeaders(), config);
+  const benchmarks = config.skipYahoo || deadlineHit ? {} : await benchmarkLoad(chartFetch, (ticker, error) => outputNote(`[ bench     ] ${ticker}: ${errorMessage(error)}; published ${ticker} benchmark metrics kept`));
   const candleRows = candlesTap(chartFetch);
   const rangeRows = priceRangesTap(candleRows.fetchChart);
   const dividendCharts = dividendsTap(rangeRows.fetchChart);
@@ -3006,13 +3019,13 @@ export async function runUpdater(config: UpdaterConfig): Promise<void> {
   const funds = await withBenchmark(API_ROOT, await withDividends(API_ROOT, await withSwing(API_ROOT, await withRange52w(API_ROOT, markClosedFunds(rows, CLOSED_FUNDS)), {
     fetchChart: benchRows.fetchChart,
     tickers: config.skipYahoo || deadlineHit ? [] : results.map((row) => String(row.ticker)), previous: previousRows, concurrency: config.concurrency,
-    onError: (ticker, error) => outputNote(`[ swing    ] ${ticker}: ${errorMessage(error)}; published swing metrics kept`),
+    onError: (ticker, error) => outputNote(`[ swing     ] ${ticker}: ${errorMessage(error)}; published swing metrics kept`),
   }), {
     charts: dividendCharts.seen, previous: previousRows,
-    onError: (ticker, error) => outputNote(`[ dividend ] ${ticker}: ${errorMessage(error)}; published dividend metrics kept`),
+    onError: (ticker, error) => outputNote(`[ dividend  ] ${ticker}: ${errorMessage(error)}; published dividend metrics kept`),
   }), {
     rows: config.skipYahoo || deadlineHit ? {} : benchRows.seen, previous: previousRows,
-    onError: (ticker, error) => outputNote(`[ bench    ] ${ticker}: ${errorMessage(error)}; published benchmark metrics kept`),
+    onError: (ticker, error) => outputNote(`[ bench     ] ${ticker}: ${errorMessage(error)}; published benchmark metrics kept`),
   });
 
   const counts = {
@@ -3038,8 +3051,8 @@ export async function runUpdater(config: UpdaterConfig): Promise<void> {
     counts,
     funds,
   });
-  await writePriceRanges(API_ROOT, funds, { rows: config.skipYahoo || deadlineHit ? {} : rangeRows.seen, onError: (ticker, error) => outputNote(`[ ranges   ] ${ticker}: ${errorMessage(error)}; published price ranges kept`) });
-  await writeCandles(API_ROOT, funds, { rows: config.skipYahoo || deadlineHit ? {} : candleRows.seen, onError: (ticker, error) => outputNote(`[ candles  ] ${ticker}: ${errorMessage(error)}; published candles kept`) });
+  await writePriceRanges(API_ROOT, funds, { rows: config.skipYahoo || deadlineHit ? {} : rangeRows.seen, onError: (ticker, error) => outputNote(`[ ranges    ] ${ticker}: ${errorMessage(error)}; published price ranges kept`) });
+  await writeCandles(API_ROOT, funds, { rows: config.skipYahoo || deadlineHit ? {} : candleRows.seen, onError: (ticker, error) => outputNote(`[ candles   ] ${ticker}: ${errorMessage(error)}; published candles kept`) });
   // Q28: a fund is announced on its first successful publish (a catalog-only row is not published), new catalog-only rows as pending
   const newFunds = newFundsLines(newFundsReport(previousRows, funds));
   for (const line of newFunds) console.log(line);
@@ -3050,7 +3063,7 @@ export async function runUpdater(config: UpdaterConfig): Promise<void> {
   console.log(output.summary(startedAt));
   console.log(outputCounts(counts.funds, counts.holdings, counts.history));
   console.log(
-    `[ cursor   ] ${!useCursor ? 'TICKERS run: cursor untouched' : (config.maxFetches > 0 || deadlineHit) && lastExamined ? `next run continues after ${lastExamined}` : 'full pass complete (cursor reset)'}`,
+    `[ cursor    ] ${!useCursor ? 'TICKERS run: cursor untouched' : (config.maxFetches > 0 || deadlineHit) && lastExamined ? `next run continues after ${lastExamined}` : 'full pass complete (cursor reset)'}`,
   );
 
   if (process.env.GITHUB_STEP_SUMMARY) {
@@ -3193,7 +3206,7 @@ export function installSystemCa(mode: string, reexec: () => never = reexecWithSy
     try { return await realFetch(...args); }
     catch (error) {
       if (!isCertError(error)) throw error;
-      console.error('[ notice   ] TLS certificate not trusted; restarting once with --use-system-ca');
+      console.error('[ notice    ] TLS certificate not trusted; restarting once with --use-system-ca');
       return reexec();
     }
   }) as typeof fetch;
@@ -3407,7 +3420,7 @@ export function withoutClosedFunds<T>(queue: ReadonlyArray<T>, tickerOf: (item: 
     if (closedFund(list, tickerOf(queue[i]))) closed.push(tickerOf(queue[i]));
     else open.push(queue[i]);
   }
-  if (closed.length) console.log(`[ closed   ] ${closed.join(', ')}: closed by the issuer, published data kept`);
+  if (closed.length) console.log(`[ closed    ] ${closed.join(', ')}: closed by the issuer, published data kept`);
   return open;
 }
 // </holdings-guard>
@@ -4291,7 +4304,7 @@ function windowedChartPublished(published: ReadonlyArray<Record<string, unknown>
  *    `adjCloseRaw`, as the older days of a window) and the published distributions, every other field from the fresh chart.
  *    The brand writes its published history unchanged (this chart, or its own "Yahoo skipped" path) and still publishes its
  *    fresh issuer data: never a failed fund for it
- * Steps 2 and 3 print one `[ chart    ]` line through `log` (console.warn, visible without VERBOSE); `note` is appended to the
+ * Steps 2 and 3 print one `[ chart     ]` line through `log` (console.warn, visible without VERBOSE); `note` is appended to the
  * step 3 line (joinWindowedChart's retry). `published` and `publishedDistributions` as in mergeWindowedChart. Synchronous: for
  * a brand helper that has no request at hand; with one, use joinWindowedChart.
  */
@@ -4306,18 +4319,18 @@ export function settleWindowedChart<C extends { days: WindowedChartDay[]; divide
   const first = chart.days.length ? chart.days[0].date : '';
   const listed = typeof chart.firstTradeDate === 'number' && Number.isFinite(chart.firstTradeDate) ? new Date(chart.firstTradeDate * 1000).toISOString().slice(0, 10) : '';
   if (first && listed && first <= listed && dates.length && last < first && epochOf(first) - epochOf(dates[0]) <= 31 * 86_400) {
-    log(`[ ${'chart'.padEnd(8)} ] ${ticker}: Yahoo lists the fund from ${listed}: the chart (${span}) replaces the ${dates.length} published days ${dates[0]}..${last}`);
+    log(`[ ${'chart'.padEnd(9)} ] ${ticker}: Yahoo lists the fund from ${listed}: the chart (${span}) replaces the ${dates.length} published days ${dates[0]}..${last}`);
     return { chart, kept: false };
   }
   const days: WindowedChartDay[] = parsed.rows.map((row) => ({ date: row.date, close: row.close, adjClose: row.adjClose, volume: row.volume, adjCloseRaw: row.adjClose }));
-  log(`[ ${'chart'.padEnd(8)} ] ${ticker}: the chart (${span}) does not join the published history (${dates.length} days until ${last || 'none'})${note}: kept the published history, the issuer data is updated`);
+  log(`[ ${'chart'.padEnd(9)} ] ${ticker}: the chart (${span}) does not join the published history (${dates.length} days until ${last || 'none'})${note}: kept the published history, the issuer data is updated`);
   return { chart: { ...chart, days, dividends: parsed.dividends }, kept: true };
 }
 
 /**
  * settleWindowedChart with one more request first: when no fresh day is a published day, `refetch(period1)` asks again from
  * the last published day minus 10 days (epoch seconds), so the answer can overlap; the retry chart is used when it joins (one
- * `[ chart    ]` line), else the first chart is settled (listing restart or kept, the retry's outcome in the line).
+ * `[ chart     ]` line), else the first chart is settled (listing restart or kept, the retry's outcome in the line).
  */
 export async function joinWindowedChart<C extends { days: WindowedChartDay[]; dividends: WindowedChartDividend[]; firstTradeDate?: number | null }>(ticker: string, chart: C, published: ReadonlyArray<Record<string, unknown>>, publishedDistributions: ReadonlyArray<unknown> = [], refetch: ((period1: number) => Promise<C>) | null = null, log: (line: string) => void = (line) => console.warn(line)): Promise<{ chart: C; kept: boolean }> {
   const merged = mergeWindowedChart(chart, published, publishedDistributions);
@@ -4333,7 +4346,7 @@ export async function joinWindowedChart<C extends { days: WindowedChartDay[]; di
       const joined = mergeWindowedChart(again, published, publishedDistributions);
       const span = (days: WindowedChartDay[]): string => (days.length ? `${days.length} days ${days[0].date}..${days[days.length - 1].date}` : '0 days');
       if (joined) {
-        log(`[ ${'chart'.padEnd(8)} ] ${ticker}: the chart (${span(chart.days)}) did not join the published history (until ${last}); the request from ${from} joined it`);
+        log(`[ ${'chart'.padEnd(9)} ] ${ticker}: the chart (${span(chart.days)}) did not join the published history (until ${last}); the request from ${from} joined it`);
         return { chart: joined, kept: false };
       }
       note = `, nor the request from ${from} (${span(again.days)})`;
@@ -5362,7 +5375,7 @@ export type DividendsOptions = {
  * - Tap mode (`charts`): a fund with a complete chart gets fresh keys, an incomplete chart is reported and keeps the published keys
  * - Own-request mode (`fetchChart`): one swingChartUrl request per fund of `tickers`, oldest refresh first (dividendQueueOrder over
  *   the published ranges.json and candles.json of `feedRoot`), until the soft deadline (`deadlineAt`, at least dividendMinBudgetMs());
- *   funds left unread keep their published keys and are named in one `[ dividend ]` budget line through `log`
+ *   funds left unread keep their published keys and are named in one `[ dividend  ]` budget line through `log`
  * - A failed source never changes a published fund (`previous`, else the row's own keys); a row without `dataFile` gets
  *   dividendsEmpty(); a row without a `metrics` object is left as it is
  */
@@ -5433,7 +5446,7 @@ export async function withDividends<T>(feedRoot: URL | string, funds: T[], optio
     await Promise.all(workers);
     if (spent) {
       const left = queue.slice(next).map((i) => tickerOf(rows[i]));
-      const line = `[ ${'dividend'.padEnd(8)} ] budget of ${Math.round(budget / 1000)} s reached: ${left.length} of ${queue.length} funds not read this run (oldest refresh first next run), their published dividend metrics and chart data kept: ${left.slice(0, 10).join(', ')}${left.length > 10 ? ` and ${left.length - 10} more` : ''}`;
+      const line = `[ ${'dividend'.padEnd(9)} ] budget of ${Math.round(budget / 1000)} s reached: ${left.length} of ${queue.length} funds not read this run (oldest refresh first next run), their published dividend metrics and chart data kept: ${left.slice(0, 10).join(', ')}${left.length > 10 ? ` and ${left.length - 10} more` : ''}`;
       (opts.log || ((text: string) => console.warn(text)))(line);
     }
   }
@@ -6348,7 +6361,7 @@ export function guardSecContact(fetchImpl: typeof fetch, log: (line: string) => 
     if (agent !== null ? agent.trim() : !sec) return fetchImpl(input, init);
     if (local === null) local = fallback().trim();
     if (sec && !local) {
-      if (!noticed) { noticed = true; log(`[ notice   ] ${secContactMissingText()}`); }
+      if (!noticed) { noticed = true; log(`[ notice    ] ${secContactMissingText()}`); }
       throw new Error(secContactMissingText());
     }
     headers.set('User-Agent', local || secContactGenericUaText());
