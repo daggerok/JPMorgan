@@ -82,6 +82,7 @@ import {
   BOND_SHEET_HEADERS,
   HISTORY_HEADERS,
   YAHOO_HISTORY_HEADERS,
+  cliFlags, CLI_FLAGS_HELP,
 } from './update-data';
 
 // Portability: fixed time zone, quiet console, restored fetch/exitCode/fetch settings after every test.
@@ -364,6 +365,7 @@ describe('controls', () => {
     expect(resolve({ API_BASE: 'http://localhost:8080/mirror' }).API_BASE).toBe('http://localhost:8080/mirror');
     for (const value of ['auto', 'true', 'false', 'True', 'FALSE']) expect(resolve({ USE_SYSTEM_CA: value }).USE_SYSTEM_CA).toBe(value.toLowerCase());
   });
+  test('cli flags set their env vars', () => { expect(cliFlags(['-l', '3', '-p', '2']).env).toEqual({ MAX_FETCHES: '3', CONCURRENCY: '2' }); expect(CLI_FLAGS_HELP).toContain('--limit'); expect(CLI_FLAGS_HELP).toContain('for tests'); });
 });
 
 describe('controls 2', () => {

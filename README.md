@@ -158,6 +158,7 @@ The data schedule of the workflow: it starts every workday at 8:28, 19:29 and 22
 ### Examples
 
 ```bash
+./scripts/update-data.ts -l 3   # for tests: 3 funds, same as MAX_FETCHES=3
 MAX_FETCHES=10 bun scripts/update-data.ts
 TICKERS="JEPI JEPQ JPST BBJP" bun scripts/update-data.ts
 AUM="1B:" TER=":0.5" bun scripts/update-data.ts
