@@ -61,7 +61,10 @@
   "secYieldKind": "not published by JPMorgan for this fund",
   "unsubsidizedSecYield": null
  },
- "returns": null,
+ "returns": {
+  "monthEnd": {},
+  "quarterEnd": null
+ },
  "distributions": {
   "frequency": "Quarterly",
   "paymentsPerYear": 4,
