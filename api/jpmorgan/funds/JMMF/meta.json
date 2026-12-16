@@ -8,7 +8,7 @@
   "productData": "https://am.jpmorgan.com/FundsMarketingHandler/product-data?cusip=46654Q542&country=us&role=adv&language=en&userLoggedIn=false",
   "historicalData": "https://am.jpmorgan.com/FundsMarketingHandler/historicalData?cusip=46654Q542&country=us&role=adv&language=en&userLoggedIn=false",
   "holdingsDownload": "https://am.jpmorgan.com/FundsMarketingHandler/excel?type=dailyETFHoldings&cusip=46654Q542&country=us&role=adv&locale=en-US",
-  "pricesDownload": "https://am.jpmorgan.com/FundsMarketingHandler/excel?type=historicalNav&cusip=46654Q542&country=us&role=adv&locale=en-US&fromDate=2025-12-10&toDate=2026-12-14",
+  "pricesDownload": "https://am.jpmorgan.com/FundsMarketingHandler/excel?type=historicalNav&cusip=46654Q542&country=us&role=adv&locale=en-US&fromDate=2025-12-10&toDate=2026-12-15",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/JMMF",
   "holdingsSource": "am.jpmorgan.com product-data dailyHoldingsAll (the \"Download holdings\" workbook rows with CUSIP/SEDOL identifiers)",
   "historySource": "am.jpmorgan.com historicalData (daily NAV, market price and premium/discount since inception)",
@@ -31,45 +31,45 @@
   "net": 0.16
  },
  "nav": {
-  "display": "$100.19",
-  "value": 100.19405868,
-  "asOfDate": "Dec 14 2026"
+  "display": "$100.20",
+  "value": 100.20454706,
+  "asOfDate": "Dec 15 2026"
  },
  "marketPrice": {
-  "display": "$100.20",
-  "value": 100.2,
-  "asOfDate": "Dec 14 2026"
+  "display": "$100.21",
+  "value": 100.21,
+  "asOfDate": "Dec 15 2026"
  },
  "premiumDiscount": {
   "display": "0.01%",
-  "value": 0.0059
+  "value": 0.0054
  },
  "aum": {
-  "display": "$230.45 M",
-  "value": 230446334.97,
-  "asOfDate": "Dec 14 2026",
+  "display": "$230.47 M",
+  "value": 230470458.24,
+  "asOfDate": "Dec 15 2026",
   "source": "am.jpmorgan.com product-data net assets"
  },
  "yields": {
   "dividendYield": 3.55,
   "dividendYieldText": "3.55%",
   "dividendYieldBasis": "official-trailing-12m",
-  "dividendYieldKind": "12-month rolling dividend yield (daily, official JPMorgan product-data), as of Dec 14 2026",
+  "dividendYieldKind": "12-month rolling dividend yield (daily, official JPMorgan product-data), as of Dec 15 2026",
   "distributionRate": null,
-  "secYield": 3.95,
-  "secYieldText": "3.95%",
-  "secYieldKind": "30-day SEC yield (daily, official JPMorgan product-data), as of Dec 14 2026",
-  "unsubsidizedSecYield": 3.95
+  "secYield": 3.96,
+  "secYieldText": "3.96%",
+  "secYieldKind": "30-day SEC yield (daily, official JPMorgan product-data), as of Dec 15 2026",
+  "unsubsidizedSecYield": 3.96
  },
  "returns": {
   "derivedFrom": "official JPMorgan NAV total returns (fund explorer / product-data JSON); qtd derived from the daily NAV history with published distributions reinvested",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "priceReturnsAsOf": "Dec 14 2026",
+   "priceReturnsAsOf": "Dec 15 2026",
    "mo1": 0.29,
    "mo1Text": "0.29%",
-   "qtd": 0.79,
-   "qtdText": "0.79%",
+   "qtd": 0.8,
+   "qtdText": "0.80%",
    "ytd": 3.31,
    "ytdText": "3.31%",
    "yr1": null,
@@ -158,8 +158,8 @@
   ],
   "pageSize": 250,
   "totalRows": 57,
-  "asOfDate": "2026-12-14",
-  "asOf": "Dec 14 2026",
+  "asOfDate": "2026-12-15",
+  "asOf": "Dec 15 2026",
   "source": "am.jpmorgan.com product-data dailyHoldingsAll (the \"Download holdings\" workbook rows with CUSIP/SEDOL identifiers)"
  },
  "history": {
@@ -167,8 +167,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 254,
-  "asOf": "Dec 14 2026",
+  "totalRows": 255,
+  "asOf": "Dec 15 2026",
   "source": "am.jpmorgan.com historicalData (daily NAV, market price and premium/discount since inception)"
  },
  "metrics": {
@@ -184,8 +184,8 @@
   "dividendYield": 3.55,
   "dividendYieldText": "3.55%",
   "dividendYieldBasis": "official-trailing-12m",
-  "secYield": 3.95,
-  "secYieldText": "3.95%",
+  "secYield": 3.96,
+  "secYieldText": "3.96%",
   "returnsBasis": "official JPMorgan NAV total returns (fund explorer / product-data JSON)",
   "performanceAsOf": "2026-11-30"
  }
