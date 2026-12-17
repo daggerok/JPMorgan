@@ -2,7 +2,7 @@
  "ticker": "JTNY",
  "page": 2,
  "pageSize": 250,
- "totalRows": 256,
+ "totalRows": 254,
  "headers": [
   "Name",
   "Ticker",
@@ -16,44 +16,11 @@
  ],
  "rows": [
   {
-   "Name": "WESTCHESTER CNTY 5% 01/32",
-   "Ticker": "-",
-   "Identifier": "95737TFB7",
-   "Weight": "0.05",
-   "Market Value": "248362.08",
-   "Shares Held": "240000",
-   "Asset Category": "MUNICIPAL BONDS",
-   "Coupon": "5",
-   "Maturity": "Jan 01 2032"
-  },
-  {
-   "Name": "FLORIDA DEV 5.5% 07/53",
-   "Ticker": "-",
-   "Identifier": "340618DT1",
-   "Weight": "0.03",
-   "Market Value": "155000",
-   "Shares Held": "250000",
-   "Asset Category": "MUNICIPAL BONDS",
-   "Coupon": "5.5",
-   "Maturity": "Jul 01 2053"
-  },
-  {
-   "Name": "COLLATERAL USD",
-   "Ticker": "-",
-   "Identifier": "CCC",
-   "Weight": "0.02",
-   "Market Value": "114000",
-   "Shares Held": "114000",
-   "Asset Category": "CURRENCIES",
-   "Coupon": "",
-   "Maturity": ""
-  },
-  {
    "Name": "US 10YR ULTRA 03/19/2027",
    "Ticker": "-",
    "Identifier": "UXYH7CO",
-   "Weight": "0.02",
-   "Market Value": "72362.4",
+   "Weight": "0.01",
+   "Market Value": "45237.4",
    "Shares Held": "56",
    "Asset Category": "INTEREST RATE FUTURES",
    "Coupon": "",
@@ -64,8 +31,8 @@
    "Ticker": "-",
    "Identifier": "USQ",
    "Weight": "0",
-   "Market Value": "-16792.56",
-   "Shares Held": "-16792",
+   "Market Value": "-18167.56",
+   "Shares Held": "-18167",
    "Asset Category": "CURRENCIES",
    "Coupon": "",
    "Maturity": ""
@@ -75,11 +42,22 @@
    "Ticker": "-",
    "Identifier": "TUH7COS",
    "Weight": "-0.01",
-   "Market Value": "-66467.4",
+   "Market Value": "-53779.78",
    "Shares Held": "-116",
    "Asset Category": "INTEREST RATE FUTURES",
    "Coupon": "",
    "Maturity": "Mar 31 2027"
+  },
+  {
+   "Name": "CASH",
+   "Ticker": "-",
+   "Identifier": "CASH",
+   "Weight": "-0.42",
+   "Market Value": "-1933383.19",
+   "Shares Held": "-1933383",
+   "Asset Category": "CURRENCIES",
+   "Coupon": "",
+   "Maturity": ""
   }
  ]
 }
