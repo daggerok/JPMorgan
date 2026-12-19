@@ -8,7 +8,7 @@
   "productData": "https://am.jpmorgan.com/FundsMarketingHandler/product-data?cusip=46641Q670&country=us&role=adv&language=en&userLoggedIn=false",
   "historicalData": "https://am.jpmorgan.com/FundsMarketingHandler/historicalData?cusip=46641Q670&country=us&role=adv&language=en&userLoggedIn=false",
   "holdingsDownload": "https://am.jpmorgan.com/FundsMarketingHandler/excel?type=dailyETFHoldings&cusip=46641Q670&country=us&role=adv&locale=en-US",
-  "pricesDownload": "https://am.jpmorgan.com/FundsMarketingHandler/excel?type=historicalNav&cusip=46641Q670&country=us&role=adv&locale=en-US&fromDate=2019-01-28&toDate=2026-12-17",
+  "pricesDownload": "https://am.jpmorgan.com/FundsMarketingHandler/excel?type=historicalNav&cusip=46641Q670&country=us&role=adv&locale=en-US&fromDate=2019-01-28&toDate=2026-12-18",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/JCPB",
   "holdingsSource": "am.jpmorgan.com product-data dailyHoldingsAll (the \"Download holdings\" workbook rows with CUSIP/SEDOL identifiers)",
   "historySource": "am.jpmorgan.com historicalData (daily NAV, market price and premium/discount since inception)",
@@ -31,45 +31,45 @@
   "net": 0.37
  },
  "nav": {
-  "display": "$45.09",
-  "value": 45.09421817,
-  "asOfDate": "Dec 17 2026"
+  "display": "$45.13",
+  "value": 45.13189503,
+  "asOfDate": "Dec 18 2026"
  },
  "marketPrice": {
-  "display": "$45.22",
-  "value": 45.22,
-  "asOfDate": "Dec 17 2026"
+  "display": "$45.25",
+  "value": 45.25,
+  "asOfDate": "Dec 18 2026"
  },
  "premiumDiscount": {
-  "display": "0.28%",
-  "value": 0.2789
+  "display": "0.26%",
+  "value": 0.2617
  },
  "aum": {
-  "display": "$18,321.78 M",
-  "value": 18321780843.38,
-  "asOfDate": "Dec 17 2026",
+  "display": "$18,346.12 M",
+  "value": 18346115327.71,
+  "asOfDate": "Dec 18 2026",
   "source": "am.jpmorgan.com product-data net assets"
  },
  "yields": {
   "dividendYield": 5.08,
   "dividendYieldText": "5.08%",
   "dividendYieldBasis": "official-trailing-12m",
-  "dividendYieldKind": "12-month rolling dividend yield (daily, official JPMorgan product-data), as of Dec 17 2026",
+  "dividendYieldKind": "12-month rolling dividend yield (daily, official JPMorgan product-data), as of Dec 18 2026",
   "distributionRate": null,
-  "secYield": 5.18,
-  "secYieldText": "5.18%",
-  "secYieldKind": "30-day SEC yield (daily, official JPMorgan product-data), as of Dec 16 2026",
-  "unsubsidizedSecYield": 5.14
+  "secYield": 5.2,
+  "secYieldText": "5.20%",
+  "secYieldKind": "30-day SEC yield (daily, official JPMorgan product-data), as of Dec 17 2026",
+  "unsubsidizedSecYield": 5.16
  },
  "returns": {
   "derivedFrom": "official JPMorgan NAV total returns (fund explorer / product-data JSON); qtd derived from the daily NAV history with published distributions reinvested",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "priceReturnsAsOf": "Dec 17 2026",
+   "priceReturnsAsOf": "Dec 18 2026",
    "mo1": 0.13,
    "mo1Text": "0.13%",
-   "qtd": 2.13,
-   "qtdText": "2.13%",
+   "qtd": 2.21,
+   "qtdText": "2.21%",
    "ytd": 0.02,
    "ytdText": "0.02%",
    "yr1": -0.14,
@@ -168,9 +168,9 @@
    "holdings/012.json"
   ],
   "pageSize": 250,
-  "totalRows": 2848,
-  "asOfDate": "2026-12-17",
-  "asOf": "Dec 17 2026",
+  "totalRows": 2846,
+  "asOfDate": "2026-12-18",
+  "asOf": "Dec 18 2026",
   "source": "am.jpmorgan.com product-data dailyHoldingsAll (the \"Download holdings\" workbook rows with CUSIP/SEDOL identifiers)"
  },
  "history": {
@@ -179,8 +179,8 @@
    "history/002.json"
   ],
   "pageSize": 1000,
-  "totalRows": 1985,
-  "asOf": "Dec 17 2026",
+  "totalRows": 1986,
+  "asOf": "Dec 18 2026",
   "source": "am.jpmorgan.com historicalData (daily NAV, market price and premium/discount since inception)"
  },
  "metrics": {
@@ -196,8 +196,8 @@
   "dividendYield": 5.08,
   "dividendYieldText": "5.08%",
   "dividendYieldBasis": "official-trailing-12m",
-  "secYield": 5.18,
-  "secYieldText": "5.18%",
+  "secYield": 5.2,
+  "secYieldText": "5.20%",
   "returnsBasis": "official JPMorgan NAV total returns (fund explorer / product-data JSON)",
   "performanceAsOf": "2026-11-30"
  }

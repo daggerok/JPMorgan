@@ -2,7 +2,7 @@
  "ticker": "JLVP",
  "page": 1,
  "pageSize": 250,
- "totalRows": 172,
+ "totalRows": 171,
  "headers": [
   "Name",
   "Ticker",
@@ -17,8 +17,8 @@
    "Name": "AMAZON.COM INC COMMON",
    "Ticker": "AMZN",
    "Identifier": "023135106",
-   "Weight": "8.89",
-   "Market Value": "2478594.22",
+   "Weight": "8.96",
+   "Market Value": "2525886.52",
    "Shares Held": "9554",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -26,8 +26,8 @@
    "Name": "APPLE INC COMMON STOCK",
    "Ticker": "AAPL",
    "Identifier": "037833100",
-   "Weight": "4.96",
-   "Market Value": "1382638.38",
+   "Weight": "5.04",
+   "Market Value": "1420618.56",
    "Shares Held": "4206",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -35,17 +35,26 @@
    "Name": "META PLATFORMS INC COMMON",
    "Ticker": "META",
    "Identifier": "30303M102",
-   "Weight": "4.11",
-   "Market Value": "1146490.2",
+   "Weight": "4.12",
+   "Market Value": "1160597.34",
    "Shares Held": "1629",
    "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "JPMORGAN PRIME MONEY",
+   "Ticker": "JIMXX",
+   "Identifier": "46637K844",
+   "Weight": "3.64",
+   "Market Value": "1026870.97",
+   "Shares Held": "1026870",
+   "Asset Category": "MONEY MARKET"
   },
   {
    "Name": "T-MOBILE US INC COMMON",
    "Ticker": "TMUS",
    "Identifier": "872590104",
-   "Weight": "2.52",
-   "Market Value": "703847.04",
+   "Weight": "2.63",
+   "Market Value": "741990.08",
    "Shares Held": "4498",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -53,8 +62,8 @@
    "Name": "AT&T INC COMMON STOCK USD",
    "Ticker": "T",
    "Identifier": "00206R102",
-   "Weight": "2.33",
-   "Market Value": "649456.6",
+   "Weight": "2.39",
+   "Market Value": "673996.7",
    "Shares Held": "28535",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -62,26 +71,17 @@
    "Name": "CHARLES SCHWAB CORP/THE",
    "Ticker": "SCHW",
    "Identifier": "808513105",
-   "Weight": "2.29",
-   "Market Value": "638110.44",
+   "Weight": "2.28",
+   "Market Value": "643800.42",
    "Shares Held": "6939",
    "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "CASH",
-   "Ticker": "-",
-   "Identifier": "CASH",
-   "Weight": "2.07",
-   "Market Value": "577527.82",
-   "Shares Held": "577527",
-   "Asset Category": "CURRENCIES"
   },
   {
    "Name": "NEXTERA ENERGY INC COMMON",
    "Ticker": "NEE",
    "Identifier": "65339F101",
    "Weight": "2.07",
-   "Market Value": "576304.38",
+   "Market Value": "582752.64",
    "Shares Held": "7086",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -89,8 +89,8 @@
    "Name": "RTX CORP",
    "Ticker": "RTX",
    "Identifier": "75513E101",
-   "Weight": "1.97",
-   "Market Value": "548879.28",
+   "Weight": "2",
+   "Market Value": "563146.4",
    "Shares Held": "2792",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -98,8 +98,8 @@
    "Name": "BERKSHIRE HATHAWAY INC",
    "Ticker": "BRK.B",
    "Identifier": "084670702",
-   "Weight": "1.95",
-   "Market Value": "543955.2",
+   "Weight": "1.96",
+   "Market Value": "553123.2",
    "Shares Held": "960",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -107,8 +107,8 @@
    "Name": "COGNIZANT TECHNOLOGY",
    "Ticker": "CTSH",
    "Identifier": "192446102",
-   "Weight": "1.91",
-   "Market Value": "531806.58",
+   "Weight": "1.94",
+   "Market Value": "546167.37",
    "Shares Held": "9147",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -116,8 +116,8 @@
    "Name": "TIMKEN CO/THE COMMON",
    "Ticker": "TKR",
    "Identifier": "887389104",
-   "Weight": "1.9",
-   "Market Value": "531074.52",
+   "Weight": "1.87",
+   "Market Value": "527371.56",
    "Shares Held": "5004",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -126,34 +126,34 @@
    "Ticker": "FITB",
    "Identifier": "316773100",
    "Weight": "1.85",
-   "Market Value": "515553.55",
+   "Market Value": "521833.95",
    "Shares Held": "11215",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "CORPAY INC",
-   "Ticker": "CPAY",
-   "Identifier": "219948106",
-   "Weight": "1.78",
-   "Market Value": "495810.72",
-   "Shares Held": "1072",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
    "Name": "WESTERN DIGITAL CORP",
    "Ticker": "WDC",
    "Identifier": "958102105",
-   "Weight": "1.75",
-   "Market Value": "487958.52",
-   "Shares Held": "1284",
+   "Weight": "1.84",
+   "Market Value": "518807.1",
+   "Shares Held": "1421",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "CORPAY INC",
+   "Ticker": "CPAY",
+   "Identifier": "219948106",
+   "Weight": "1.79",
+   "Market Value": "505437.28",
+   "Shares Held": "1072",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
    "Name": "SOUTHWEST AIRLINES CO",
    "Ticker": "LUV",
    "Identifier": "844741108",
-   "Weight": "1.69",
-   "Market Value": "470124.96",
+   "Weight": "1.71",
+   "Market Value": "482243.94",
    "Shares Held": "11433",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -161,8 +161,8 @@
    "Name": "PERFORMANCE FOOD GROUP CO",
    "Ticker": "PFGC",
    "Identifier": "71377A103",
-   "Weight": "1.67",
-   "Market Value": "466130.99",
+   "Weight": "1.66",
+   "Market Value": "468566.41",
    "Shares Held": "4199",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -171,35 +171,26 @@
    "Ticker": "KTB",
    "Identifier": "50050N103",
    "Weight": "1.64",
-   "Market Value": "457339.28",
+   "Market Value": "461409.04",
    "Shares Held": "6359",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "JPMORGAN PRIME MONEY",
-   "Ticker": "JIMXX",
-   "Identifier": "46637K844",
-   "Weight": "1.61",
-   "Market Value": "449343.05",
-   "Shares Held": "449343",
-   "Asset Category": "MONEY MARKET"
-  },
-  {
-   "Name": "GATES INDUSTRIAL CORP LTD",
-   "Ticker": "GTES",
-   "Identifier": "G39104107",
-   "Weight": "1.61",
-   "Market Value": "447860",
-   "Shares Held": "19600",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
    "Name": "THE WALT DISNEY COMPANY",
    "Ticker": "DIS",
    "Identifier": "254687106",
-   "Weight": "1.6",
-   "Market Value": "445454.25",
+   "Weight": "1.62",
+   "Market Value": "455148",
    "Shares Held": "3525",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "GATES INDUSTRIAL CORP LTD",
+   "Ticker": "GTES",
+   "Identifier": "G39104107",
+   "Weight": "1.6",
+   "Market Value": "450604",
+   "Shares Held": "19600",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -207,8 +198,17 @@
    "Ticker": "BAC",
    "Identifier": "060505104",
    "Weight": "1.58",
-   "Market Value": "440304.39",
+   "Market Value": "444601.44",
    "Shares Held": "9549",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "ROYAL CARIBBEAN CRUISES",
+   "Ticker": "RCL",
+   "Identifier": "V7780T103",
+   "Weight": "1.55",
+   "Market Value": "435482.97",
+   "Shares Held": "1339",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -216,52 +216,43 @@
    "Ticker": "USB",
    "Identifier": "902973304",
    "Weight": "1.54",
-   "Market Value": "430033.51",
+   "Market Value": "434762.8",
    "Shares Held": "8297",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "TEXAS ROADHOUSE INC",
-   "Ticker": "TXRH",
-   "Identifier": "882681109",
-   "Weight": "1.52",
-   "Market Value": "424305.66",
-   "Shares Held": "2382",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
    "Name": "GE HEALTHCARE",
    "Ticker": "GEHC",
    "Identifier": "36266G107",
-   "Weight": "1.49",
-   "Market Value": "414955.84",
+   "Weight": "1.5",
+   "Market Value": "421391.36",
    "Shares Held": "5408",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "ROYAL CARIBBEAN CRUISES",
-   "Ticker": "RCL",
-   "Identifier": "V7780T103",
-   "Weight": "1.47",
-   "Market Value": "411180.12",
-   "Shares Held": "1339",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
    "Name": "CONOCOPHILLIPS COMMON",
    "Ticker": "COP",
    "Identifier": "20825C104",
-   "Weight": "1.46",
-   "Market Value": "407386.42",
+   "Weight": "1.48",
+   "Market Value": "416170.86",
    "Shares Held": "3206",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "EXXONMOBIL HOLDINGS CORP",
+   "Ticker": "XOM",
+   "Identifier": "30233Q108",
+   "Weight": "1.43",
+   "Market Value": "403829.27",
+   "Shares Held": "2617",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
    "Name": "DANAHER CORP COMMON STOCK",
    "Ticker": "DHR",
    "Identifier": "235851102",
-   "Weight": "1.45",
-   "Market Value": "403223.52",
+   "Weight": "1.42",
+   "Market Value": "401518.74",
    "Shares Held": "1722",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -269,44 +260,35 @@
    "Name": "AERCAP HOLDINGS NV COMMON",
    "Ticker": "AER",
    "Identifier": "N00985106",
-   "Weight": "1.43",
-   "Market Value": "397445.96",
+   "Weight": "1.42",
+   "Market Value": "399582.64",
    "Shares Held": "2348",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "EXXONMOBIL HOLDINGS CORP",
-   "Ticker": "XOM",
-   "Identifier": "30233Q108",
-   "Weight": "1.41",
-   "Market Value": "392890.21",
-   "Shares Held": "2617",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "THE SOUTHERN COMPANY",
-   "Ticker": "SO",
-   "Identifier": "842587107",
-   "Weight": "1.36",
-   "Market Value": "380188.2",
-   "Shares Held": "4146",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
    "Name": "SBA COMMUNICATIONS CORP",
    "Ticker": "SBAC",
    "Identifier": "78410G104",
-   "Weight": "1.34",
-   "Market Value": "372968",
+   "Weight": "1.35",
+   "Market Value": "381471.27",
    "Shares Held": "2027",
    "Asset Category": "REIT"
+  },
+  {
+   "Name": "THE SOUTHERN COMPANY",
+   "Ticker": "SO",
+   "Identifier": "842587107",
+   "Weight": "1.35",
+   "Market Value": "380519.88",
+   "Shares Held": "4146",
+   "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
    "Name": "EXLSERVICE HOLDINGS INC",
    "Ticker": "EXLS",
    "Identifier": "302081104",
-   "Weight": "1.3",
-   "Market Value": "361193.82",
+   "Weight": "1.33",
+   "Market Value": "374288.46",
    "Shares Held": "8394",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -314,8 +296,8 @@
    "Name": "MICROSOFT CORP COMMON",
    "Ticker": "MSFT",
    "Identifier": "594918104",
-   "Weight": "1.29",
-   "Market Value": "358387.2",
+   "Weight": "1.31",
+   "Market Value": "368954.4",
    "Shares Held": "816",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -323,27 +305,36 @@
    "Name": "ELANCO ANIMAL HEALTH INC",
    "Ticker": "ELAN",
    "Identifier": "28414H103",
-   "Weight": "1.28",
-   "Market Value": "357283.35",
-   "Shares Held": "13457",
+   "Weight": "1.3",
+   "Market Value": "364902.3",
+   "Shares Held": "13470",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "SERVICENOW INC COMMON",
+   "Ticker": "NOW",
+   "Identifier": "81762P102",
+   "Weight": "1.26",
+   "Market Value": "356115.2",
+   "Shares Held": "4480",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
    "Name": "MID-AMERICA APARTMENT",
    "Ticker": "MAA",
    "Identifier": "59522J103",
-   "Weight": "1.28",
-   "Market Value": "355583.62",
+   "Weight": "1.25",
+   "Market Value": "352989",
    "Shares Held": "3017",
    "Asset Category": "REIT"
   },
   {
-   "Name": "SERVICENOW INC COMMON",
-   "Ticker": "NOW",
-   "Identifier": "81762P102",
-   "Weight": "1.27",
-   "Market Value": "354547.2",
-   "Shares Held": "4480",
+   "Name": "SEAGATE TECHNOLOGY",
+   "Ticker": "STX",
+   "Identifier": "G7997R103",
+   "Weight": "1.23",
+   "Market Value": "347280.62",
+   "Shares Held": "566",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -351,26 +342,26 @@
    "Ticker": "DOV",
    "Identifier": "260003108",
    "Weight": "1.2",
-   "Market Value": "333949.92",
+   "Market Value": "337579.44",
    "Shares Held": "1704",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
-   "Name": "CELANESE CORP COMMON",
-   "Ticker": "CE",
-   "Identifier": "150870103",
-   "Weight": "1.13",
-   "Market Value": "315463.95",
-   "Shares Held": "7155",
+   "Name": "CITIGROUP INC COMMON",
+   "Ticker": "C",
+   "Identifier": "172967424",
+   "Weight": "1.11",
+   "Market Value": "312545.2",
+   "Shares Held": "2830",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
-   "Name": "VERTEX PHARMACEUTICALS",
-   "Ticker": "VRTX",
-   "Identifier": "92532F100",
+   "Name": "CBRE GROUP INC COMMON",
+   "Ticker": "CBRE",
+   "Identifier": "12504L109",
    "Weight": "1.11",
-   "Market Value": "308556.4",
-   "Shares Held": "584",
+   "Market Value": "312299.73",
+   "Shares Held": "2319",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -378,62 +369,62 @@
    "Ticker": "BIIB",
    "Identifier": "09062X103",
    "Weight": "1.1",
-   "Market Value": "307491.24",
+   "Market Value": "309793.38",
    "Shares Held": "1037",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
-   "Name": "CITIGROUP INC COMMON",
-   "Ticker": "C",
-   "Identifier": "172967424",
+   "Name": "CELANESE CORP COMMON",
+   "Ticker": "CE",
+   "Identifier": "150870103",
    "Weight": "1.1",
-   "Market Value": "306404.1",
-   "Shares Held": "2830",
+   "Market Value": "309096",
+   "Shares Held": "7155",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "VERTEX PHARMACEUTICALS",
+   "Ticker": "VRTX",
+   "Identifier": "92532F100",
+   "Weight": "1.09",
+   "Market Value": "306576.64",
+   "Shares Held": "584",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
    "Name": "CHEMOURS CO/THE COMMON",
    "Ticker": "CC",
    "Identifier": "163851108",
-   "Weight": "1.09",
-   "Market Value": "304482.36",
+   "Weight": "1.08",
+   "Market Value": "304761.19",
    "Shares Held": "27883",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "SEAGATE TECHNOLOGY",
-   "Ticker": "STX",
-   "Identifier": "G7997R103",
-   "Weight": "1.09",
-   "Market Value": "302774.4",
-   "Shares Held": "480",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
    "Name": "AUTOZONE INC COMMON STOCK",
    "Ticker": "AZO",
    "Identifier": "053332102",
-   "Weight": "1.08",
-   "Market Value": "302219.88",
+   "Weight": "1.06",
+   "Market Value": "298778.4",
    "Shares Held": "102",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "BOSTON SCIENTIFIC CORP",
-   "Ticker": "BSX",
-   "Identifier": "101137107",
-   "Weight": "1.07",
-   "Market Value": "297249.04",
-   "Shares Held": "6556",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
    "Name": "ELF BEAUTY INC COMMON",
    "Ticker": "ELF",
    "Identifier": "26856L103",
-   "Weight": "1.06",
-   "Market Value": "294870.24",
+   "Weight": "1.05",
+   "Market Value": "295822.8",
    "Shares Held": "2646",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "BOSTON SCIENTIFIC CORP",
+   "Ticker": "BSX",
+   "Identifier": "101137107",
+   "Weight": "1.05",
+   "Market Value": "295085.56",
+   "Shares Held": "6556",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -441,7 +432,7 @@
    "Ticker": "WFC",
    "Identifier": "949746101",
    "Weight": "1.03",
-   "Market Value": "286177.05",
+   "Market Value": "291569.6",
    "Shares Held": "3719",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -450,16 +441,25 @@
    "Ticker": "AON",
    "Identifier": "G0403H108",
    "Weight": "1.02",
-   "Market Value": "283891.53",
+   "Market Value": "287048.97",
    "Shares Held": "897",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "NEXSTAR MEDIA GROUP INC",
+   "Ticker": "NXST",
+   "Identifier": "65336K103",
+   "Weight": "0.99",
+   "Market Value": "280206.92",
+   "Shares Held": "1369",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
    "Name": "VIVMARK RESIDENTIAL REIT",
    "Ticker": "VMRK",
    "Identifier": "29476L107",
-   "Weight": "1",
-   "Market Value": "279815.98",
+   "Weight": "0.98",
+   "Market Value": "277535.56",
    "Shares Held": "4223",
    "Asset Category": "REIT"
   },
@@ -467,27 +467,9 @@
    "Name": "ABBVIE INC COMMON STOCK",
    "Ticker": "ABBV",
    "Identifier": "00287Y109",
-   "Weight": "0.99",
-   "Market Value": "276048.72",
-   "Shares Held": "969",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "NEXSTAR MEDIA GROUP INC",
-   "Ticker": "NXST",
-   "Identifier": "65336K103",
    "Weight": "0.98",
-   "Market Value": "273663.1",
-   "Shares Held": "1369",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "CBRE GROUP INC COMMON",
-   "Ticker": "CBRE",
-   "Identifier": "12504L109",
-   "Weight": "0.97",
-   "Market Value": "271690",
-   "Shares Held": "2020",
+   "Market Value": "276329.73",
+   "Shares Held": "969",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -495,7 +477,7 @@
    "Ticker": "ELV",
    "Identifier": "036752103",
    "Weight": "0.96",
-   "Market Value": "266405.7",
+   "Market Value": "269193.54",
    "Shares Held": "726",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -504,7 +486,7 @@
    "Ticker": "HCA",
    "Identifier": "40412C101",
    "Weight": "0.95",
-   "Market Value": "264100.2",
+   "Market Value": "267681.96",
    "Shares Held": "546",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -512,8 +494,8 @@
    "Name": "NEUROCRINE BIOSCIENCES",
    "Ticker": "NBIX",
    "Identifier": "64125C109",
-   "Weight": "0.94",
-   "Market Value": "263088",
+   "Weight": "0.93",
+   "Market Value": "262016.16",
    "Shares Held": "1624",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -522,7 +504,7 @@
    "Ticker": "LOW",
    "Identifier": "548661107",
    "Weight": "0.93",
-   "Market Value": "258768",
+   "Market Value": "261840",
    "Shares Held": "1200",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -530,36 +512,9 @@
    "Name": "ON SEMICONDUCTOR CORP",
    "Ticker": "ON",
    "Identifier": "682189105",
-   "Weight": "0.88",
-   "Market Value": "246667.2",
+   "Weight": "0.89",
+   "Market Value": "250151.2",
    "Shares Held": "3484",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "UNITEDHEALTH GROUP INC",
-   "Ticker": "UNH",
-   "Identifier": "91324P102",
-   "Weight": "0.87",
-   "Market Value": "243364.52",
-   "Shares Held": "697",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "STRYKER CORP COMMON STOCK",
-   "Ticker": "SYK",
-   "Identifier": "863667101",
-   "Weight": "0.87",
-   "Market Value": "242303.04",
-   "Shares Held": "833",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "MORGAN STANLEY DEAN",
-   "Ticker": "MS",
-   "Identifier": "617446448",
-   "Weight": "0.87",
-   "Market Value": "241632",
-   "Shares Held": "1440",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -567,43 +522,61 @@
    "Ticker": "COR",
    "Identifier": "03073E105",
    "Weight": "0.86",
-   "Market Value": "241058.4",
+   "Market Value": "242831.7",
    "Shares Held": "690",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
-   "Name": "BECTON DICKINSON & CO",
-   "Ticker": "BDX",
-   "Identifier": "075887109",
+   "Name": "MORGAN STANLEY DEAN",
+   "Ticker": "MS",
+   "Identifier": "617446448",
    "Weight": "0.86",
-   "Market Value": "238602.3",
-   "Shares Held": "1151",
+   "Market Value": "242222.4",
+   "Shares Held": "1440",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "UNITEDHEALTH GROUP INC",
+   "Ticker": "UNH",
+   "Identifier": "91324P102",
+   "Weight": "0.86",
+   "Market Value": "242054.16",
+   "Shares Held": "697",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "STRYKER CORP COMMON STOCK",
+   "Ticker": "SYK",
+   "Identifier": "863667101",
+   "Weight": "0.86",
+   "Market Value": "241861.55",
+   "Shares Held": "833",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
    "Name": "WILLIAMS COS INC/THE",
    "Ticker": "WMB",
    "Identifier": "969457100",
-   "Weight": "0.84",
-   "Market Value": "235458.02",
+   "Weight": "0.86",
+   "Market Value": "241280.06",
    "Shares Held": "3346",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
-   "Name": "MOLINA HEALTHCARE INC",
-   "Ticker": "MOH",
-   "Identifier": "60855R100",
-   "Weight": "0.84",
-   "Market Value": "234270.54",
-   "Shares Held": "1071",
+   "Name": "BECTON DICKINSON & CO",
+   "Ticker": "BDX",
+   "Identifier": "075887109",
+   "Weight": "0.85",
+   "Market Value": "239327.43",
+   "Shares Held": "1151",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
    "Name": "ROPER TECHNOLOGIES INC",
    "Ticker": "ROP",
    "Identifier": "776696106",
-   "Weight": "0.84",
-   "Market Value": "233400.08",
+   "Weight": "0.85",
+   "Market Value": "238624.36",
    "Shares Held": "524",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -611,9 +584,18 @@
    "Name": "SCHLUMBERGER LIMITED",
    "Ticker": "SLB",
    "Identifier": "806857108",
-   "Weight": "0.83",
-   "Market Value": "230290.05",
+   "Weight": "0.84",
+   "Market Value": "237770.1",
    "Shares Held": "5305",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "MOLINA HEALTHCARE INC",
+   "Ticker": "MOH",
+   "Identifier": "60855R100",
+   "Weight": "0.83",
+   "Market Value": "233467.29",
+   "Shares Held": "1071",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -621,7 +603,7 @@
    "Ticker": "NFLX",
    "Identifier": "64110L106",
    "Weight": "0.8",
-   "Market Value": "222264",
+   "Market Value": "226122.75",
    "Shares Held": "3675",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -630,16 +612,25 @@
    "Ticker": "PM",
    "Identifier": "718172109",
    "Weight": "0.79",
-   "Market Value": "220429.44",
+   "Market Value": "222918.08",
    "Shares Held": "1232",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "EQT CORP COMMON STOCK USD",
+   "Ticker": "EQT",
+   "Identifier": "26884L109",
+   "Weight": "0.76",
+   "Market Value": "215220.98",
+   "Shares Held": "4586",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
    "Name": "AFFIRM HOLDINGS INC",
    "Ticker": "AFRM",
    "Identifier": "00827B106",
-   "Weight": "0.76",
-   "Market Value": "212761",
+   "Weight": "0.75",
+   "Market Value": "212170.86",
    "Shares Held": "3106",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -647,18 +638,9 @@
    "Name": "INTEL CORP COMMON STOCK",
    "Ticker": "INTC",
    "Identifier": "458140100",
-   "Weight": "0.76",
-   "Market Value": "211275.54",
-   "Shares Held": "3606",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "EQT CORP COMMON STOCK USD",
-   "Ticker": "EQT",
-   "Identifier": "26884L109",
    "Weight": "0.75",
-   "Market Value": "209763.64",
-   "Shares Held": "4586",
+   "Market Value": "212032.8",
+   "Shares Held": "3606",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -666,7 +648,7 @@
    "Ticker": "BJ",
    "Identifier": "05550J101",
    "Weight": "0.74",
-   "Market Value": "207230.22",
+   "Market Value": "208595.46",
    "Shares Held": "2202",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -674,8 +656,8 @@
    "Name": "FORTUNE BRANDS",
    "Ticker": "FBIN",
    "Identifier": "34964C106",
-   "Weight": "0.73",
-   "Market Value": "202859.91",
+   "Weight": "0.72",
+   "Market Value": "202230.05",
    "Shares Held": "4499",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -683,8 +665,8 @@
    "Name": "INTERNATIONAL BUSINESS",
    "Ticker": "IBM",
    "Identifier": "459200101",
-   "Weight": "0.71",
-   "Market Value": "197969.42",
+   "Weight": "0.72",
+   "Market Value": "202179.98",
    "Shares Held": "731",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -693,7 +675,7 @@
    "Ticker": "DELL",
    "Identifier": "24703L202",
    "Weight": "0.7",
-   "Market Value": "195865.6",
+   "Market Value": "198380",
    "Shares Held": "560",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -701,18 +683,9 @@
    "Name": "BRISTOL-MYERS SQUIBB CO",
    "Ticker": "BMY",
    "Identifier": "110122108",
-   "Weight": "0.69",
-   "Market Value": "192853.68",
+   "Weight": "0.7",
+   "Market Value": "196608.48",
    "Shares Held": "3576",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "LENNAR CORP COMMON STOCK",
-   "Ticker": "LEN",
-   "Identifier": "526057104",
-   "Weight": "0.68",
-   "Market Value": "188224.32",
-   "Shares Held": "2848",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -720,7 +693,7 @@
    "Ticker": "NXPI",
    "Identifier": "N6596X109",
    "Weight": "0.67",
-   "Market Value": "187658.88",
+   "Market Value": "188229.92",
    "Shares Held": "688",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -729,8 +702,26 @@
    "Ticker": "IR",
    "Identifier": "45687V106",
    "Weight": "0.66",
-   "Market Value": "183329.68",
+   "Market Value": "184991.68",
    "Shares Held": "2216",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "LENNAR CORP COMMON STOCK",
+   "Ticker": "LEN",
+   "Identifier": "526057104",
+   "Weight": "0.65",
+   "Market Value": "182328.96",
+   "Shares Held": "2848",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "ARTHUR J GALLAGHER & CO",
+   "Ticker": "AJG",
+   "Identifier": "363576109",
+   "Weight": "0.62",
+   "Market Value": "175025.76",
+   "Shares Held": "624",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -738,7 +729,7 @@
    "Ticker": "APD",
    "Identifier": "009158106",
    "Weight": "0.62",
-   "Market Value": "173298",
+   "Market Value": "173592",
    "Shares Held": "600",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -746,27 +737,27 @@
    "Name": "VORNADO REALTY LP",
    "Ticker": "VNO",
    "Identifier": "929042109",
-   "Weight": "0.62",
-   "Market Value": "172551.06",
+   "Weight": "0.61",
+   "Market Value": "171393.31",
    "Shares Held": "4631",
    "Asset Category": "REIT"
-  },
-  {
-   "Name": "ARTHUR J GALLAGHER & CO",
-   "Ticker": "AJG",
-   "Identifier": "363576109",
-   "Weight": "0.62",
-   "Market Value": "171787.2",
-   "Shares Held": "624",
-   "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
    "Name": "REGENERON PHARMACEUTICALS",
    "Ticker": "REGN",
    "Identifier": "75886F107",
    "Weight": "0.57",
-   "Market Value": "159700.32",
+   "Market Value": "160664.4",
    "Shares Held": "156",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "BRINKER INTERNATIONAL INC",
+   "Ticker": "EAT",
+   "Identifier": "109641100",
+   "Weight": "0.56",
+   "Market Value": "158260.35",
+   "Shares Held": "745",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -774,17 +765,8 @@
    "Ticker": "WMG",
    "Identifier": "934550203",
    "Weight": "0.56",
-   "Market Value": "157144.05",
+   "Market Value": "156830.1",
    "Shares Held": "4830",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "BRINKER INTERNATIONAL INC",
-   "Ticker": "EAT",
-   "Identifier": "109641100",
-   "Weight": "0.55",
-   "Market Value": "153797.8",
-   "Shares Held": "745",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -792,7 +774,7 @@
    "Ticker": "VRT",
    "Identifier": "92537N108",
    "Weight": "0.55",
-   "Market Value": "152644.66",
+   "Market Value": "153831.62",
    "Shares Held": "802",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -801,7 +783,7 @@
    "Ticker": "FISV",
    "Identifier": "337738108",
    "Weight": "0.54",
-   "Market Value": "150378.36",
+   "Market Value": "150778.63",
    "Shares Held": "3079",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -810,17 +792,26 @@
    "Ticker": "CME",
    "Identifier": "12572Q105",
    "Weight": "0.53",
-   "Market Value": "147196.8",
+   "Market Value": "149894.4",
    "Shares Held": "480",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
-   "Name": "LAM RESEARCH CORP COMMON",
-   "Ticker": "LRCX",
-   "Identifier": "512807306",
+   "Name": "TEXAS ROADHOUSE INC",
+   "Ticker": "TXRH",
+   "Identifier": "882681109",
+   "Weight": "0.53",
+   "Market Value": "147970.8",
+   "Shares Held": "810",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "ALCOA CORP COMMON STOCK",
+   "Ticker": "AA",
+   "Identifier": "013872106",
    "Weight": "0.52",
-   "Market Value": "145944.15",
-   "Shares Held": "731",
+   "Market Value": "147044.52",
+   "Shares Held": "4071",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -828,17 +819,17 @@
    "Ticker": "EQIX",
    "Identifier": "29444U700",
    "Weight": "0.52",
-   "Market Value": "144837.9",
+   "Market Value": "145494.78",
    "Shares Held": "138",
    "Asset Category": "REIT"
   },
   {
-   "Name": "ALCOA CORP COMMON STOCK",
-   "Ticker": "AA",
-   "Identifier": "013872106",
-   "Weight": "0.52",
-   "Market Value": "143706.3",
-   "Shares Held": "4071",
+   "Name": "LAM RESEARCH CORP COMMON",
+   "Ticker": "LRCX",
+   "Identifier": "512807306",
+   "Weight": "0.51",
+   "Market Value": "144138.58",
+   "Shares Held": "731",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -846,7 +837,7 @@
    "Ticker": "ETN",
    "Identifier": "G29183103",
    "Weight": "0.51",
-   "Market Value": "142290.72",
+   "Market Value": "143860.86",
    "Shares Held": "429",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -854,9 +845,18 @@
    "Name": "EOG RESOURCES INC COMMON",
    "Ticker": "EOG",
    "Identifier": "26875P101",
-   "Weight": "0.5",
-   "Market Value": "139986",
+   "Weight": "0.51",
+   "Market Value": "142854.4",
    "Shares Held": "1010",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "LOCKHEED MARTIN CORP",
+   "Ticker": "LMT",
+   "Identifier": "539830109",
+   "Weight": "0.5",
+   "Market Value": "141873.76",
+   "Shares Held": "236",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -864,17 +864,8 @@
    "Ticker": "KEYS",
    "Identifier": "49338L103",
    "Weight": "0.5",
-   "Market Value": "139174.18",
+   "Market Value": "140100.38",
    "Shares Held": "421",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "LOCKHEED MARTIN CORP",
-   "Ticker": "LMT",
-   "Identifier": "539830109",
-   "Weight": "0.49",
-   "Market Value": "137505.4",
-   "Shares Held": "236",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -882,8 +873,17 @@
    "Ticker": "TT",
    "Identifier": "G8994E103",
    "Weight": "0.49",
-   "Market Value": "135260.6",
+   "Market Value": "137516.1",
    "Shares Held": "347",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "THE KROGER CO.",
+   "Ticker": "KR",
+   "Identifier": "501044101",
+   "Weight": "0.49",
+   "Market Value": "136763.64",
+   "Shares Held": "1989",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -891,26 +891,26 @@
    "Ticker": "WSM",
    "Identifier": "969904101",
    "Weight": "0.48",
-   "Market Value": "134864.4",
+   "Market Value": "136255.68",
    "Shares Held": "748",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "THE KROGER CO.",
-   "Ticker": "KR",
-   "Identifier": "501044101",
-   "Weight": "0.48",
-   "Market Value": "134018.82",
-   "Shares Held": "1989",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
    "Name": "TEXTRON INC COMMON STOCK",
    "Ticker": "TXT",
    "Identifier": "883203101",
-   "Weight": "0.48",
-   "Market Value": "132447",
+   "Weight": "0.47",
+   "Market Value": "133722",
    "Shares Held": "1700",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "BOEING CO/THE COMMON",
+   "Ticker": "BA",
+   "Identifier": "097023105",
+   "Weight": "0.45",
+   "Market Value": "127417.1",
+   "Shares Held": "815",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -918,26 +918,8 @@
    "Ticker": "ZTS",
    "Identifier": "98978V103",
    "Weight": "0.45",
-   "Market Value": "124660.8",
+   "Market Value": "127242.72",
    "Shares Held": "1584",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "BOEING CO/THE COMMON",
-   "Ticker": "BA",
-   "Identifier": "097023105",
-   "Weight": "0.44",
-   "Market Value": "124043",
-   "Shares Held": "815",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "OSCAR HEALTH INC COMMON",
-   "Ticker": "OSCR",
-   "Identifier": "687793109",
-   "Weight": "0.44",
-   "Market Value": "121636.49",
-   "Shares Held": "4757",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -945,8 +927,17 @@
    "Ticker": "JCI",
    "Identifier": "G51502105",
    "Weight": "0.43",
-   "Market Value": "119152.48",
+   "Market Value": "120407.52",
    "Shares Held": "848",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "OSCAR HEALTH INC COMMON",
+   "Ticker": "OSCR",
+   "Identifier": "687793109",
+   "Weight": "0.42",
+   "Market Value": "119353.13",
+   "Shares Held": "4757",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -954,7 +945,7 @@
    "Ticker": "LYB",
    "Identifier": "N53745100",
    "Weight": "0.42",
-   "Market Value": "116854.5",
+   "Market Value": "118085.87",
    "Shares Held": "2513",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -963,7 +954,7 @@
    "Ticker": "SPGI",
    "Identifier": "78409V104",
    "Weight": "0.41",
-   "Market Value": "113495",
+   "Market Value": "115332.5",
    "Shares Held": "250",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -971,9 +962,18 @@
    "Name": "HEWLETT PACKARD",
    "Ticker": "HPE",
    "Identifier": "42824C109",
-   "Weight": "0.39",
-   "Market Value": "108633.6",
+   "Weight": "0.4",
+   "Market Value": "111329.28",
    "Shares Held": "2304",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "ACCENTURE PLC COMMON",
+   "Ticker": "ACN",
+   "Identifier": "G1151C101",
+   "Weight": "0.37",
+   "Market Value": "105299.1",
+   "Shares Held": "474",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -981,17 +981,8 @@
    "Ticker": "HBAN",
    "Identifier": "446150104",
    "Weight": "0.37",
-   "Market Value": "102080.16",
+   "Market Value": "104569.92",
    "Shares Held": "7904",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "ACCENTURE PLC COMMON",
-   "Ticker": "ACN",
-   "Identifier": "G1151C101",
-   "Weight": "0.36",
-   "Market Value": "101426.52",
-   "Shares Held": "474",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -999,7 +990,7 @@
    "Ticker": "CSGP",
    "Identifier": "22160N109",
    "Weight": "0.36",
-   "Market Value": "100507.68",
+   "Market Value": "100639.84",
    "Shares Held": "3304",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1007,36 +998,9 @@
    "Name": "CARNIVAL CORP LTD COMMON",
    "Ticker": "CCL",
    "Identifier": "G2004J103",
-   "Weight": "0.33",
-   "Market Value": "92156.94",
+   "Weight": "0.35",
+   "Market Value": "98156.25",
    "Shares Held": "3141",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "BROADCOM INC COMMON STOCK",
-   "Ticker": "AVGO",
-   "Identifier": "11135F101",
-   "Weight": "0.33",
-   "Market Value": "91815.8",
-   "Shares Held": "236",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "ALNYLAM PHARMACEUTICALS",
-   "Ticker": "ALNY",
-   "Identifier": "02043Q107",
-   "Weight": "0.33",
-   "Market Value": "91602.7",
-   "Shares Held": "535",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "PENTAIR PLC COMMON STOCK",
-   "Ticker": "PNR",
-   "Identifier": "G7S00T104",
-   "Weight": "0.33",
-   "Market Value": "91219.05",
-   "Shares Held": "1395",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -1044,16 +1008,43 @@
    "Ticker": "DAL",
    "Identifier": "247361702",
    "Weight": "0.33",
-   "Market Value": "91085.07",
+   "Market Value": "92836.05",
    "Shares Held": "1137",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "ALNYLAM PHARMACEUTICALS",
+   "Ticker": "ALNY",
+   "Identifier": "02043Q107",
+   "Weight": "0.33",
+   "Market Value": "92217.95",
+   "Shares Held": "535",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "BROADCOM INC COMMON STOCK",
+   "Ticker": "AVGO",
+   "Identifier": "11135F101",
+   "Weight": "0.33",
+   "Market Value": "92117.88",
+   "Shares Held": "236",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "PENTAIR PLC COMMON STOCK",
+   "Ticker": "PNR",
+   "Identifier": "G7S00T104",
+   "Weight": "0.32",
+   "Market Value": "90242.55",
+   "Shares Held": "1395",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
    "Name": "CENTENE CORP COMMON STOCK",
    "Ticker": "CNC",
    "Identifier": "15135B101",
-   "Weight": "0.28",
-   "Market Value": "77227.43",
+   "Weight": "0.27",
+   "Market Value": "77376.35",
    "Shares Held": "1241",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1062,7 +1053,7 @@
    "Ticker": "MRNA",
    "Identifier": "60770K107",
    "Weight": "0.27",
-   "Market Value": "76003.7",
+   "Market Value": "75598.64",
    "Shares Held": "314",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1071,7 +1062,7 @@
    "Ticker": "GAP",
    "Identifier": "364760108",
    "Weight": "0.23",
-   "Market Value": "64180.48",
+   "Market Value": "65284.8",
    "Shares Held": "3248",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1079,8 +1070,8 @@
    "Name": "GLOBALFOUNDRIES INC",
    "Ticker": "GFS",
    "Identifier": "G39387108",
-   "Weight": "0.22",
-   "Market Value": "60550.34",
+   "Weight": "0.21",
+   "Market Value": "60220.12",
    "Shares Held": "1501",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1089,7 +1080,7 @@
    "Ticker": "VST",
    "Identifier": "92840M102",
    "Weight": "0.21",
-   "Market Value": "57587.5",
+   "Market Value": "59440.5",
    "Shares Held": "425",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1098,7 +1089,7 @@
    "Ticker": "SLGN",
    "Identifier": "827048109",
    "Weight": "0.18",
-   "Market Value": "50967.04",
+   "Market Value": "51187.2",
    "Shares Held": "1376",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1107,7 +1098,7 @@
    "Ticker": "FSLR",
    "Identifier": "336433107",
    "Weight": "0.15",
-   "Market Value": "42684.48",
+   "Market Value": "43058.88",
    "Shares Held": "288",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1116,7 +1107,7 @@
    "Ticker": "CGNX",
    "Identifier": "192422103",
    "Weight": "0.1",
-   "Market Value": "28923.72",
+   "Market Value": "29006.04",
    "Shares Held": "588",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1125,7 +1116,7 @@
    "Ticker": "NBIS",
    "Identifier": "N97284108",
    "Weight": "-0.14",
-   "Market Value": "-38889.2",
+   "Market Value": "-40344.6",
    "Shares Held": "-380",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1134,7 +1125,7 @@
    "Ticker": "WU",
    "Identifier": "959802109",
    "Weight": "-0.19",
-   "Market Value": "-53591.88",
+   "Market Value": "-52549.06",
    "Shares Held": "-9068",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1142,8 +1133,8 @@
    "Name": "FREEPORT-MCMORAN INC",
    "Ticker": "FCX",
    "Identifier": "35671D857",
-   "Weight": "-0.21",
-   "Market Value": "-57306.15",
+   "Weight": "-0.2",
+   "Market Value": "-57760.15",
    "Shares Held": "-1135",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1152,7 +1143,7 @@
    "Ticker": "MLM",
    "Identifier": "573284106",
    "Weight": "-0.22",
-   "Market Value": "-60169.76",
+   "Market Value": "-61066.88",
    "Shares Held": "-112",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1160,18 +1151,9 @@
    "Name": "HELMERICH & PAYNE INC",
    "Ticker": "HP",
    "Identifier": "423452101",
-   "Weight": "-0.25",
-   "Market Value": "-69609.39",
-   "Shares Held": "-2091",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "COREWEAVE INC COMMON",
-   "Ticker": "CRWV",
-   "Identifier": "21873S108",
    "Weight": "-0.26",
-   "Market Value": "-71118.58",
-   "Shares Held": "-1378",
+   "Market Value": "-72014.04",
+   "Shares Held": "-2091",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -1179,16 +1161,25 @@
    "Ticker": "MHK",
    "Identifier": "608190104",
    "Weight": "-0.26",
-   "Market Value": "-73022.49",
+   "Market Value": "-73692.27",
    "Shares Held": "-549",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "COREWEAVE INC COMMON",
+   "Ticker": "CRWV",
+   "Identifier": "21873S108",
+   "Weight": "-0.27",
+   "Market Value": "-76492.78",
+   "Shares Held": "-1378",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
    "Name": "TESLA INC COMMON STOCK",
    "Ticker": "TSLA",
    "Identifier": "88160R101",
-   "Weight": "-0.27",
-   "Market Value": "-74453.94",
+   "Weight": "-0.28",
+   "Market Value": "-77879.34",
    "Shares Held": "-198",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1197,7 +1188,7 @@
    "Ticker": "LAC",
    "Identifier": "53681J103",
    "Weight": "-0.28",
-   "Market Value": "-78277.68",
+   "Market Value": "-79783.02",
    "Shares Held": "-75267",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1206,17 +1197,8 @@
    "Ticker": "SN",
    "Identifier": "G8068L108",
    "Weight": "-0.3",
-   "Market Value": "-82730.52",
+   "Market Value": "-84255.66",
    "Shares Held": "-333",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "CANADA GOOSE HOLDINGS",
-   "Ticker": "GOOS",
-   "Identifier": "135086106",
-   "Weight": "-0.3",
-   "Market Value": "-83902.72",
-   "Shares Held": "-12928",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -1224,16 +1206,25 @@
    "Ticker": "SFTBY",
    "Identifier": "83404D109",
    "Weight": "-0.31",
-   "Market Value": "-87304.5",
+   "Market Value": "-85946.43",
    "Shares Held": "-6467",
    "Asset Category": "ADR"
+  },
+  {
+   "Name": "CANADA GOOSE HOLDINGS",
+   "Ticker": "GOOS",
+   "Identifier": "135086106",
+   "Weight": "-0.31",
+   "Market Value": "-86100.48",
+   "Shares Held": "-12928",
+   "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
    "Name": "DEERE & CO COMMON STOCK",
    "Ticker": "DE",
    "Identifier": "244199105",
    "Weight": "-0.33",
-   "Market Value": "-92028",
+   "Market Value": "-93409.5",
    "Shares Held": "-150",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1242,7 +1233,7 @@
    "Ticker": "MMM",
    "Identifier": "88579Y101",
    "Weight": "-0.33",
-   "Market Value": "-92278.2",
+   "Market Value": "-94198.44",
    "Shares Held": "-508",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1250,8 +1241,8 @@
    "Name": "C3.AI INC COMMON STOCK",
    "Ticker": "AI",
    "Identifier": "12468P104",
-   "Weight": "-0.41",
-   "Market Value": "-114469.7",
+   "Weight": "-0.4",
+   "Market Value": "-113525.62",
    "Shares Held": "-23602",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1259,8 +1250,8 @@
    "Name": "PEGASYSTEMS INC COMMON",
    "Ticker": "PEGA",
    "Identifier": "705573103",
-   "Weight": "-0.43",
-   "Market Value": "-118510.4",
+   "Weight": "-0.42",
+   "Market Value": "-117682.57",
    "Shares Held": "-4357",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1268,8 +1259,8 @@
    "Name": "GENUINE PARTS CO COMMON",
    "Ticker": "GPC",
    "Identifier": "372460105",
-   "Weight": "-0.43",
-   "Market Value": "-118517.76",
+   "Weight": "-0.42",
+   "Market Value": "-117964.8",
    "Shares Held": "-1024",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1278,7 +1269,7 @@
    "Ticker": "BE",
    "Identifier": "093712107",
    "Weight": "-0.44",
-   "Market Value": "-122869.59",
+   "Market Value": "-123251.73",
    "Shares Held": "-579",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1287,17 +1278,8 @@
    "Ticker": "VIK",
    "Identifier": "G93A5A101",
    "Weight": "-0.47",
-   "Market Value": "-130272.93",
+   "Market Value": "-131918.71",
    "Shares Held": "-1349",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "STITCH FIX INC COMMON",
-   "Ticker": "SFIX",
-   "Identifier": "860897107",
-   "Weight": "-0.48",
-   "Market Value": "-135114.56",
-   "Shares Held": "-39392",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -1305,8 +1287,17 @@
    "Ticker": "BFH",
    "Identifier": "018581108",
    "Weight": "-0.5",
-   "Market Value": "-138849.1",
+   "Market Value": "-140054.33",
    "Shares Held": "-1651",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "STITCH FIX INC COMMON",
+   "Ticker": "SFIX",
+   "Identifier": "860897107",
+   "Weight": "-0.5",
+   "Market Value": "-141811.2",
+   "Shares Held": "-39392",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -1314,7 +1305,7 @@
    "Ticker": "ALL",
    "Identifier": "020002101",
    "Weight": "-0.51",
-   "Market Value": "-141355.17",
+   "Market Value": "-143750.64",
    "Shares Held": "-561",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1322,8 +1313,8 @@
    "Name": "PAYPAL HOLDINGS INC",
    "Ticker": "PYPL",
    "Identifier": "70450Y103",
-   "Weight": "-0.51",
-   "Market Value": "-142813.92",
+   "Weight": "-0.52",
+   "Market Value": "-145789.21",
    "Shares Held": "-2633",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1331,8 +1322,8 @@
    "Name": "PHILLIPS 66 COMMON STOCK",
    "Ticker": "PSX",
    "Identifier": "718546104",
-   "Weight": "-0.52",
-   "Market Value": "-145346.88",
+   "Weight": "-0.53",
+   "Market Value": "-148374.94",
    "Shares Held": "-602",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1341,17 +1332,8 @@
    "Ticker": "MCD",
    "Identifier": "580135101",
    "Weight": "-0.55",
-   "Market Value": "-154663.04",
+   "Market Value": "-156277.8",
    "Shares Held": "-553",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "TOAST INC COMMON STOCK",
-   "Ticker": "TOST",
-   "Identifier": "888787108",
-   "Weight": "-0.56",
-   "Market Value": "-157349.7",
-   "Shares Held": "-4870",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -1359,7 +1341,7 @@
    "Ticker": "CRCL",
    "Identifier": "172573107",
    "Weight": "-0.57",
-   "Market Value": "-158535.24",
+   "Market Value": "-161079.72",
    "Shares Held": "-3534",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1367,27 +1349,27 @@
    "Name": "ORACLE CORP COMMON STOCK",
    "Ticker": "ORCL",
    "Identifier": "68389X105",
-   "Weight": "-0.59",
-   "Market Value": "-163813.65",
+   "Weight": "-0.58",
+   "Market Value": "-164427.9",
    "Shares Held": "-1365",
    "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "CASH",
+   "Ticker": "-",
+   "Identifier": "CASH",
+   "Weight": "-0.66",
+   "Market Value": "-185623.03",
+   "Shares Held": "-185623",
+   "Asset Category": "CURRENCIES"
   },
   {
    "Name": "SALESFORCE.COM INC.",
    "Ticker": "CRM",
    "Identifier": "79466L302",
-   "Weight": "-0.68",
-   "Market Value": "-188540.16",
+   "Weight": "-0.66",
+   "Market Value": "-186669.44",
    "Shares Held": "-1184",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "MARATHON PETROLEUM CORP",
-   "Ticker": "MPC",
-   "Identifier": "56585A102",
-   "Weight": "-0.71",
-   "Market Value": "-197680",
-   "Shares Held": "-560",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -1395,7 +1377,7 @@
    "Ticker": "TRV",
    "Identifier": "89417E109",
    "Weight": "-0.71",
-   "Market Value": "-198192.75",
+   "Market Value": "-199641.75",
    "Shares Held": "-525",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1403,17 +1385,26 @@
    "Name": "HF SINCLAIR CORP COMMON",
    "Ticker": "DINO",
    "Identifier": "403949100",
-   "Weight": "-0.71",
-   "Market Value": "-198831.06",
+   "Weight": "-0.72",
+   "Market Value": "-201474.72",
    "Shares Held": "-2319",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "MARATHON PETROLEUM CORP",
+   "Ticker": "MPC",
+   "Identifier": "56585A102",
+   "Weight": "-0.72",
+   "Market Value": "-201493.6",
+   "Shares Held": "-560",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
    "Name": "VALERO ENERGY CORP",
    "Ticker": "VLO",
    "Identifier": "91913Y100",
-   "Weight": "-0.73",
-   "Market Value": "-203629.14",
+   "Weight": "-0.74",
+   "Market Value": "-209412.96",
    "Shares Held": "-586",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1421,18 +1412,18 @@
    "Name": "BLUE OWL CAPITAL INC",
    "Ticker": "OWL",
    "Identifier": "09581B103",
-   "Weight": "-0.75",
-   "Market Value": "-208006.4",
+   "Weight": "-0.76",
+   "Market Value": "-212881.55",
    "Shares Held": "-23215",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
-   "Name": "RIVIAN AUTOMOTIVE INC",
-   "Ticker": "RIVN",
-   "Identifier": "76954A103",
+   "Name": "TOAST INC COMMON STOCK",
+   "Ticker": "TOST",
+   "Identifier": "888787108",
    "Weight": "-0.82",
-   "Market Value": "-229733.52",
-   "Shares Held": "-19436",
+   "Market Value": "-230974.9",
+   "Shares Held": "-6995",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -1440,16 +1431,25 @@
    "Ticker": "RNG",
    "Identifier": "76680R206",
    "Weight": "-0.85",
-   "Market Value": "-237153.84",
+   "Market Value": "-240080.39",
    "Shares Held": "-3443",
+   "Asset Category": "DOMESTIC COMMON STOCK"
+  },
+  {
+   "Name": "RIVIAN AUTOMOTIVE INC",
+   "Ticker": "RIVN",
+   "Identifier": "76954A103",
+   "Weight": "-0.87",
+   "Market Value": "-244310.52",
+   "Shares Held": "-19436",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
    "Name": "SOFI TECHNOLOGIES INC",
    "Ticker": "SOFI",
    "Identifier": "83406F102",
-   "Weight": "-0.87",
-   "Market Value": "-241368.01",
+   "Weight": "-0.89",
+   "Market Value": "-251321.33",
    "Shares Held": "-19141",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1458,7 +1458,7 @@
    "Ticker": "PATH",
    "Identifier": "90364P105",
    "Weight": "-0.93",
-   "Market Value": "-259046.85",
+   "Market Value": "-262792.8",
    "Shares Held": "-28815",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1467,7 +1467,7 @@
    "Ticker": "COIN",
    "Identifier": "19260Q107",
    "Weight": "-0.95",
-   "Market Value": "-264122.28",
+   "Market Value": "-266397.48",
    "Shares Held": "-2844",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1476,7 +1476,7 @@
    "Ticker": "HOOD",
    "Identifier": "770700102",
    "Weight": "-0.95",
-   "Market Value": "-264224.64",
+   "Market Value": "-266814.72",
    "Shares Held": "-3648",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1485,7 +1485,7 @@
    "Ticker": "SPCX",
    "Identifier": "84615Q103",
    "Weight": "-0.95",
-   "Market Value": "-265040.99",
+   "Market Value": "-267806",
    "Shares Held": "-1739",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1493,8 +1493,8 @@
    "Name": "APOLLO GLOBAL MANAGEMENT",
    "Ticker": "APO",
    "Identifier": "03769M106",
-   "Weight": "-1",
-   "Market Value": "-277683",
+   "Weight": "-0.99",
+   "Market Value": "-279594",
    "Shares Held": "-2450",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1502,8 +1502,8 @@
    "Name": "HP INC COMMON STOCK USD",
    "Ticker": "HPQ",
    "Identifier": "40434L105",
-   "Weight": "-1.02",
-   "Market Value": "-283134.6",
+   "Weight": "-1.03",
+   "Market Value": "-291634.5",
    "Shares Held": "-9770",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1511,8 +1511,8 @@
    "Name": "FAIR ISAAC CORP COMMON",
    "Ticker": "FICO",
    "Identifier": "303250104",
-   "Weight": "-1.07",
-   "Market Value": "-297571.1",
+   "Weight": "-1.06",
+   "Market Value": "-297585.2",
    "Shares Held": "-470",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1520,18 +1520,9 @@
    "Name": "ON HOLDING AG COMMON",
    "Ticker": "ONON",
    "Identifier": "BPF0FP9",
-   "Weight": "-1.11",
-   "Market Value": "-309291.96",
+   "Weight": "-1.09",
+   "Market Value": "-307458",
    "Shares Held": "-10788",
-   "Asset Category": "DOMESTIC COMMON STOCK"
-  },
-  {
-   "Name": "CARMAX INC COMMON STOCK",
-   "Ticker": "KMX",
-   "Identifier": "143130102",
-   "Weight": "-1.33",
-   "Market Value": "-369600.14",
-   "Shares Held": "-6566",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
   {
@@ -1539,7 +1530,7 @@
    "Ticker": "MTN",
    "Identifier": "91879Q109",
    "Weight": "-1.37",
-   "Market Value": "-383185.38",
+   "Market Value": "-387002.88",
    "Shares Held": "-3054",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1547,8 +1538,8 @@
    "Name": "HARLEY-DAVIDSON INC",
    "Ticker": "HOG",
    "Identifier": "412822108",
-   "Weight": "-1.39",
-   "Market Value": "-387818.34",
+   "Weight": "-1.38",
+   "Market Value": "-388216.92",
    "Shares Held": "-13286",
    "Asset Category": "DOMESTIC COMMON STOCK"
   },
@@ -1556,8 +1547,8 @@
    "Name": "CARVANA CO COMMON STOCK",
    "Ticker": "CVNA",
    "Identifier": "146869102",
-   "Weight": "-1.92",
-   "Market Value": "-534007.74",
+   "Weight": "-1.95",
+   "Market Value": "-549813.32",
    "Shares Held": "-6902",
    "Asset Category": "DOMESTIC COMMON STOCK"
   }
