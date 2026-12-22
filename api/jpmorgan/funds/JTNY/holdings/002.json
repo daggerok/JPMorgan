@@ -2,7 +2,7 @@
  "ticker": "JTNY",
  "page": 2,
  "pageSize": 250,
- "totalRows": 256,
+ "totalRows": 259,
  "headers": [
   "Name",
   "Ticker",
@@ -15,17 +15,6 @@
   "Maturity"
  ],
  "rows": [
-  {
-   "Name": "WESTCHESTER CNTY 5% 01/32",
-   "Ticker": "-",
-   "Identifier": "95737TFB7",
-   "Weight": "0.05",
-   "Market Value": "248362.08",
-   "Shares Held": "240000",
-   "Asset Category": "MUNICIPAL BONDS",
-   "Coupon": "5",
-   "Maturity": "Jan 01 2032"
-  },
   {
    "Name": "FLORIDA DEV 5.5% 07/53",
    "Ticker": "-",
@@ -41,19 +30,52 @@
    "Name": "COLLATERAL USD",
    "Ticker": "-",
    "Identifier": "CCC",
-   "Weight": "0.02",
-   "Market Value": "114000",
-   "Shares Held": "114000",
+   "Weight": "0.03",
+   "Market Value": "147000",
+   "Shares Held": "147000",
    "Asset Category": "CURRENCIES",
    "Coupon": "",
    "Maturity": ""
   },
   {
+   "Name": "10 YEAR US 01/22/2027",
+   "Ticker": "-",
+   "Identifier": "AQ46507",
+   "Weight": "0.02",
+   "Market Value": "92187.5",
+   "Shares Held": "2950",
+   "Asset Category": "FUTURE INTEREST RATE CALL OPTION",
+   "Coupon": "",
+   "Maturity": "Jan 22 2027"
+  },
+  {
+   "Name": "US 2YR NOTE 03/31/2027",
+   "Ticker": "-",
+   "Identifier": "TUH7COS",
+   "Weight": "0",
+   "Market Value": "17814.03",
+   "Shares Held": "-116",
+   "Asset Category": "INTEREST RATE FUTURES",
+   "Coupon": "",
+   "Maturity": "Mar 31 2027"
+  },
+  {
+   "Name": "10 YEAR US 01/22/2027",
+   "Ticker": "-",
+   "Identifier": "AQ46783",
+   "Weight": "0",
+   "Market Value": "2950",
+   "Shares Held": "2950",
+   "Asset Category": "FUTURE INTEREST RATE CALL OPTION",
+   "Coupon": "",
+   "Maturity": "Jan 22 2027"
+  },
+  {
    "Name": "US 10YR ULTRA 03/19/2027",
    "Ticker": "-",
    "Identifier": "UXYH7CO",
-   "Weight": "0.02",
-   "Market Value": "72362.4",
+   "Weight": "0",
+   "Market Value": "-13387.6",
    "Shares Held": "56",
    "Asset Category": "INTEREST RATE FUTURES",
    "Coupon": "",
@@ -63,23 +85,34 @@
    "Name": "USD - FOR FUTURES",
    "Ticker": "-",
    "Identifier": "USQ",
-   "Weight": "0",
-   "Market Value": "-16792.56",
-   "Shares Held": "-16792",
+   "Weight": "-0.01",
+   "Market Value": "-47660.85",
+   "Shares Held": "-47660",
    "Asset Category": "CURRENCIES",
    "Coupon": "",
    "Maturity": ""
   },
   {
-   "Name": "US 2YR NOTE 03/31/2027",
+   "Name": "10 YEAR US 01/22/2027",
    "Ticker": "-",
-   "Identifier": "TUH7COS",
-   "Weight": "-0.01",
-   "Market Value": "-66467.4",
-   "Shares Held": "-116",
-   "Asset Category": "INTEREST RATE FUTURES",
+   "Identifier": "AQ46066",
+   "Weight": "-0.02",
+   "Market Value": "-92187.5",
+   "Shares Held": "-5900",
+   "Asset Category": "FUTURE INTEREST RATE CALL OPTION",
    "Coupon": "",
-   "Maturity": "Mar 31 2027"
+   "Maturity": "Jan 22 2027"
+  },
+  {
+   "Name": "CASH",
+   "Ticker": "-",
+   "Identifier": "CASH",
+   "Weight": "-2.57",
+   "Market Value": "-11493097.55",
+   "Shares Held": "-11493097",
+   "Asset Category": "CURRENCIES",
+   "Coupon": "",
+   "Maturity": ""
   }
  ]
 }

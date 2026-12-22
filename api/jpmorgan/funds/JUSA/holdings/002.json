@@ -2,7 +2,7 @@
  "ticker": "JUSA",
  "page": 2,
  "pageSize": 250,
- "totalRows": 264,
+ "totalRows": 260,
  "headers": [
   "Name",
   "Ticker",
@@ -16,34 +16,12 @@
  ],
  "rows": [
   {
-   "Name": "BEST BUY CO INC COMMON",
-   "Ticker": "BBY",
-   "Identifier": "086516101",
-   "Weight": "0.02",
-   "Market Value": "156849.52",
-   "Shares Held": "1724",
-   "Asset Category": "DOMESTIC COMMON STOCK",
-   "Coupon": "",
-   "Maturity": ""
-  },
-  {
    "Name": "INVESCO LTD COMMON STOCK",
    "Ticker": "IVZ",
    "Identifier": "G491BT108",
    "Weight": "0.02",
-   "Market Value": "137759.76",
-   "Shares Held": "5242",
-   "Asset Category": "DOMESTIC COMMON STOCK",
-   "Coupon": "",
-   "Maturity": ""
-  },
-  {
-   "Name": "ALBEMARLE CORP COMMON",
-   "Ticker": "ALB",
-   "Identifier": "012653101",
-   "Weight": "0.02",
-   "Market Value": "134270.73",
-   "Shares Held": "1749",
+   "Market Value": "148260.6",
+   "Shares Held": "5314",
    "Asset Category": "DOMESTIC COMMON STOCK",
    "Coupon": "",
    "Maturity": ""
@@ -53,20 +31,9 @@
    "Ticker": "SWK",
    "Identifier": "854502101",
    "Weight": "0.01",
-   "Market Value": "132359.68",
-   "Shares Held": "1388",
+   "Market Value": "140077.08",
+   "Shares Held": "1404",
    "Asset Category": "DOMESTIC COMMON STOCK",
-   "Coupon": "",
-   "Maturity": ""
-  },
-  {
-   "Name": "CASH",
-   "Ticker": "-",
-   "Identifier": "CASH",
-   "Weight": "0.01",
-   "Market Value": "111892.91",
-   "Shares Held": "111892",
-   "Asset Category": "CURRENCIES",
    "Coupon": "",
    "Maturity": ""
   },
@@ -75,19 +42,8 @@
    "Ticker": "GNRC",
    "Identifier": "368736104",
    "Weight": "0.01",
-   "Market Value": "100279.23",
-   "Shares Held": "489",
-   "Asset Category": "DOMESTIC COMMON STOCK",
-   "Coupon": "",
-   "Maturity": ""
-  },
-  {
-   "Name": "CORTEVA INC COMMON STOCK",
-   "Ticker": "CTVA",
-   "Identifier": "22052L104",
-   "Weight": "0.01",
-   "Market Value": "97705.8",
-   "Shares Held": "12772",
+   "Market Value": "113529.71",
+   "Shares Held": "497",
    "Asset Category": "DOMESTIC COMMON STOCK",
    "Coupon": "",
    "Maturity": ""
@@ -97,8 +53,30 @@
    "Ticker": "XYZ",
    "Identifier": "852234103",
    "Weight": "0.01",
-   "Market Value": "91885.14",
-   "Shares Held": "1273",
+   "Market Value": "94767.28",
+   "Shares Held": "1289",
+   "Asset Category": "DOMESTIC COMMON STOCK",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "CASH",
+   "Ticker": "-",
+   "Identifier": "CASH",
+   "Weight": "0.01",
+   "Market Value": "88131.59",
+   "Shares Held": "88131",
+   "Asset Category": "CURRENCIES",
+   "Coupon": "",
+   "Maturity": ""
+  },
+  {
+   "Name": "SYNCHRONY FINANCIAL",
+   "Ticker": "SYF",
+   "Identifier": "87165B103",
+   "Weight": "0.01",
+   "Market Value": "86045.91",
+   "Shares Held": "1373",
    "Asset Category": "DOMESTIC COMMON STOCK",
    "Coupon": "",
    "Maturity": ""
@@ -108,19 +86,8 @@
    "Ticker": "MGM",
    "Identifier": "552953101",
    "Weight": "0.01",
-   "Market Value": "82970.88",
-   "Shares Held": "2542",
-   "Asset Category": "DOMESTIC COMMON STOCK",
-   "Coupon": "",
-   "Maturity": ""
-  },
-  {
-   "Name": "SYNCHRONY FINANCIAL",
-   "Ticker": "SYF",
-   "Identifier": "87165B103",
-   "Weight": "0.01",
-   "Market Value": "80537.95",
-   "Shares Held": "1357",
+   "Market Value": "85276.62",
+   "Shares Held": "2574",
    "Asset Category": "DOMESTIC COMMON STOCK",
    "Coupon": "",
    "Maturity": ""
@@ -130,8 +97,8 @@
    "Ticker": "SOLV",
    "Identifier": "83444M101",
    "Weight": "0.01",
-   "Market Value": "53203.65",
-   "Shares Held": "615",
+   "Market Value": "54686.94",
+   "Shares Held": "623",
    "Asset Category": "DOMESTIC COMMON STOCK",
    "Coupon": "",
    "Maturity": ""
@@ -151,23 +118,12 @@
    "Name": "USD - FOR FUTURES",
    "Ticker": "-",
    "Identifier": "USQ",
-   "Weight": "-0.01",
-   "Market Value": "-69302.85",
-   "Shares Held": "-69302",
+   "Weight": "-0.02",
+   "Market Value": "-159426.25",
+   "Shares Held": "-159426",
    "Asset Category": "CURRENCIES",
    "Coupon": "",
    "Maturity": ""
-  },
-  {
-   "Name": "S&P500 EMINI 03/19/2027",
-   "Ticker": "-",
-   "Identifier": "ESH7IDX",
-   "Weight": "-0.02",
-   "Market Value": "-217136.25",
-   "Shares Held": "25",
-   "Asset Category": "EQUITY INDEX FUTURES",
-   "Coupon": "",
-   "Maturity": "Mar 19 2027"
   }
  ]
 }

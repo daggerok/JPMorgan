@@ -8,7 +8,7 @@
   "productData": "https://am.jpmorgan.com/FundsMarketingHandler/product-data?cusip=46641Q852&country=us&role=adv&language=en&userLoggedIn=false",
   "historicalData": "https://am.jpmorgan.com/FundsMarketingHandler/historicalData?cusip=46641Q852&country=us&role=adv&language=en&userLoggedIn=false",
   "holdingsDownload": "https://am.jpmorgan.com/FundsMarketingHandler/excel?type=dailyETFHoldings&cusip=46641Q852&country=us&role=adv&locale=en-US",
-  "pricesDownload": "https://am.jpmorgan.com/FundsMarketingHandler/excel?type=historicalNav&cusip=46641Q852&country=us&role=adv&locale=en-US&fromDate=2017-04-05&toDate=2026-12-15",
+  "pricesDownload": "https://am.jpmorgan.com/FundsMarketingHandler/excel?type=historicalNav&cusip=46641Q852&country=us&role=adv&locale=en-US&fromDate=2017-04-05&toDate=2026-12-21",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/JPIB",
   "holdingsSource": "am.jpmorgan.com product-data dailyHoldingsAll (the \"Download holdings\" workbook rows with CUSIP/SEDOL identifiers)",
   "historySource": "am.jpmorgan.com historicalData (daily NAV, market price and premium/discount since inception)",
@@ -31,45 +31,45 @@
   "net": 0.5
  },
  "nav": {
-  "display": "$47.00",
-  "value": 46.99983763,
-  "asOfDate": "Dec 15 2026"
+  "display": "$46.91",
+  "value": 46.91256618,
+  "asOfDate": "Dec 21 2026"
  },
  "marketPrice": {
-  "display": "$47.13",
-  "value": 47.13,
-  "asOfDate": "Dec 15 2026"
+  "display": "$47.08",
+  "value": 47.08,
+  "asOfDate": "Dec 21 2026"
  },
  "premiumDiscount": {
-  "display": "0.28%",
-  "value": 0.2769
+  "display": "0.36%",
+  "value": 0.3569
  },
  "aum": {
-  "display": "$2,227.79 M",
-  "value": 2227792303.73,
-  "asOfDate": "Dec 15 2026",
+  "display": "$2,223.66 M",
+  "value": 2223655637,
+  "asOfDate": "Dec 21 2026",
   "source": "am.jpmorgan.com product-data net assets"
  },
  "yields": {
-  "dividendYield": 3.17,
-  "dividendYieldText": "3.17%",
+  "dividendYield": 3.18,
+  "dividendYieldText": "3.18%",
   "dividendYieldBasis": "official-trailing-12m",
-  "dividendYieldKind": "12-month rolling dividend yield (daily, official JPMorgan product-data), as of Dec 15 2026",
+  "dividendYieldKind": "12-month rolling dividend yield (daily, official JPMorgan product-data), as of Dec 21 2026",
   "distributionRate": null,
   "secYield": 5.3,
   "secYieldText": "5.30%",
-  "secYieldKind": "30-day SEC yield (daily, official JPMorgan product-data), as of Dec 14 2026",
+  "secYieldKind": "30-day SEC yield (daily, official JPMorgan product-data), as of Dec 18 2026",
   "unsubsidizedSecYield": 5.3
  },
  "returns": {
   "derivedFrom": "official JPMorgan NAV total returns (fund explorer / product-data JSON); qtd derived from the daily NAV history with published distributions reinvested",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "priceReturnsAsOf": "Dec 15 2026",
+   "priceReturnsAsOf": "Dec 21 2026",
    "mo1": 0.53,
    "mo1Text": "0.53%",
-   "qtd": 1.9,
-   "qtdText": "1.90%",
+   "qtd": 1.71,
+   "qtdText": "1.71%",
    "ytd": -0.06,
    "ytdText": "-0.06%",
    "yr1": 0.29,
@@ -158,13 +158,12 @@
    "holdings/002.json",
    "holdings/003.json",
    "holdings/004.json",
-   "holdings/005.json",
-   "holdings/006.json"
+   "holdings/005.json"
   ],
   "pageSize": 250,
-  "totalRows": 1467,
-  "asOfDate": "2026-12-15",
-  "asOf": "Dec 15 2026",
+  "totalRows": 1231,
+  "asOfDate": "2026-12-21",
+  "asOf": "Dec 21 2026",
   "source": "am.jpmorgan.com product-data dailyHoldingsAll (the \"Download holdings\" workbook rows with CUSIP/SEDOL identifiers)"
  },
  "history": {
@@ -174,8 +173,8 @@
    "history/003.json"
   ],
   "pageSize": 1000,
-  "totalRows": 2438,
-  "asOf": "Dec 15 2026",
+  "totalRows": 2442,
+  "asOf": "Dec 21 2026",
   "source": "am.jpmorgan.com historicalData (daily NAV, market price and premium/discount since inception)"
  },
  "metrics": {
@@ -188,8 +187,8 @@
   "cagr5y": 2.87,
   "cagr10y": null,
   "siAnn": 3.39,
-  "dividendYield": 3.17,
-  "dividendYieldText": "3.17%",
+  "dividendYield": 3.18,
+  "dividendYieldText": "3.18%",
   "dividendYieldBasis": "official-trailing-12m",
   "secYield": 5.3,
   "secYieldText": "5.30%",

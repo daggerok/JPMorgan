@@ -1,0 +1,38 @@
+{
+ "ticker": "JUSE",
+ "page": 1,
+ "pageSize": 1000,
+ "totalRows": 4,
+ "headers": [
+  "Date",
+  "NAV",
+  "Market Price",
+  "Premium/Discount"
+ ],
+ "rows": [
+  {
+   "Date": "Dec 16 2026",
+   "NAV": "50",
+   "Market Price": "50",
+   "Premium/Discount": "0"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "NAV": "51.5789259",
+   "Market Price": "51.5",
+   "Premium/Discount": "-0.153"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "NAV": "52.24665588",
+   "Market Price": "52.22",
+   "Premium/Discount": "-0.051"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "NAV": "52.5996609",
+   "Market Price": "52.62",
+   "Premium/Discount": "0.0387"
+  }
+ ]
+}
