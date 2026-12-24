@@ -64,13 +64,13 @@ Each fund carries a derived `metrics` object that powers the catalog columns sha
 - `cagr3y` / `cagr5y` / `cagr10y` - published annualized 3Y/5Y/10Y figures -> *CAGR 3Y/5Y/10Y*
 - `tr3y` / `tr5y` / `tr10y` - cumulative 3Y/5Y/10Y figures `(1 + CAGR)^n - 1` -> *TR 3Y/5Y/10Y*
 - `siAnn` - since-inception annualized -> *SI Ann.*; only for funds at least one year old (calendar anniversary of the inception, inclusive), `null` otherwise. A derived `siAnn` (no official figure) needs a series that starts within 10 days of the fund's first trade date (Yahoo) or inception, so a `HISTORY_RANGE=Ny` window never fills it
-- `dividendYield` - 12-month rolling yield or indicated yield (regular distributions of a year / last close)
+- `dividendYield` - 12-month rolling yield or indicated yield (latest distribution x frequency / price)
 - `dividendYieldBasis` - code of the definition behind `dividendYield`, `null` exactly when `dividendYield` is `null`; it travels with the yield it describes, also when a yield is kept from a previous run:
 
   | Code | Meaning for JPMorgan |
   | --- | --- |
   | `official-trailing-12m` | the 12-month rolling dividend yield published in the am.jpmorgan.com product-data JSON (daily, else month-end) |
-  | `indicated` | updater estimate: regular distributions of a year / last close, used when JPMorgan publishes no yield |
+  | `indicated` | updater estimate: latest distribution x payments per year / market price, used when JPMorgan publishes no yield |
 
   JPMorgan has no source for `official-distribution-rate`, `official-other` or `computed-trailing-12m`
 - `secYield` - 30-day SEC yield when published; unavailable values stay empty and are never shown as 0
