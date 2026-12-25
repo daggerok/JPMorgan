@@ -36,9 +36,9 @@
   "asOfDate": "Dec 23 2026"
  },
  "marketPrice": {
-  "display": "$65.24",
-  "value": 65.24,
-  "asOfDate": "Dec 23 2026"
+  "display": "$65.64",
+  "value": 65.6429,
+  "asOfDate": "Dec 24 2026"
  },
  "premiumDiscount": {
   "display": "-0.05%",
@@ -179,6 +179,37 @@
   "secYield": 1.06,
   "secYieldText": "1.06%",
   "returnsBasis": "official JPMorgan NAV total returns (fund explorer / product-data JSON)",
-  "performanceAsOf": "2026-11-30"
+  "performanceAsOf": "2026-11-30",
+  "week52Low": 58.0172,
+  "week52High": 70.4247,
+  "range52w": 61.46,
+  "range52wClose": 65.6429,
+  "range52wAsOf": "2026-12-24",
+  "range52wSince": null,
+  "range52wBasis": "Close",
+  "pctFrom52wHigh": -6.79,
+  "athPrice": 70.4247,
+  "athDate": "2026-08-14",
+  "athBasis": "daily closes since 2024-12-18",
+  "pctFromAth": -6.79,
+  "volatility1y": 14.59,
+  "sigmaFromMean60d": -0.32,
+  "high60d": 68.0391,
+  "low60d": 62.6429,
+  "perf1y": 10.27,
+  "maxDrawdown1y": -10.69,
+  "vsSpy1y": 3.08,
+  "beta1ySpy": 0.78,
+  "corr1ySpy": 0.85,
+  "relStrength3mSpy": 3.65,
+  "stressReturnSpy": -5.65,
+  "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
+  "vsQqq1y": 1.81,
+  "beta1yQqq": 0.44,
+  "corr1yQqq": 0.74,
+  "relStrength3mQqq": 8.16,
+  "stressReturnQqq": -5.95,
+  "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
+  "benchmarkAsOf": "2026-12-24"
  }
 }

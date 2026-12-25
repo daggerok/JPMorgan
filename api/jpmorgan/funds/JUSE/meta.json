@@ -36,9 +36,9 @@
   "asOfDate": "Dec 23 2026"
  },
  "marketPrice": {
-  "display": "$52.77",
-  "value": 52.77,
-  "asOfDate": "Dec 23 2026"
+  "display": "$53.10",
+  "value": 53.1016,
+  "asOfDate": "Dec 24 2026"
  },
  "premiumDiscount": {
   "display": "-0.04%",
@@ -138,6 +138,19 @@
   "secYield": null,
   "secYieldText": "—",
   "returnsBasis": "derived from the daily NAV history with published distributions reinvested (or Yahoo adjusted closes), not official NAV returns",
-  "performanceAsOf": null
+  "performanceAsOf": null,
+  "week52Low": 51.4974,
+  "week52High": 53.1016,
+  "range52w": 100,
+  "range52wClose": 53.1016,
+  "range52wAsOf": "2026-12-24",
+  "range52wSince": "2026-12-17",
+  "range52wBasis": "Close",
+  "pctFrom52wHigh": 0,
+  "athPrice": 53.1016,
+  "athDate": "2026-12-24",
+  "athBasis": "daily closes since 2026-12-17",
+  "pctFromAth": 0,
+  "benchmarkAsOf": "2026-12-24"
  }
 }
