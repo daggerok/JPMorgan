@@ -8,7 +8,7 @@
   "productData": "https://am.jpmorgan.com/FundsMarketingHandler/product-data?cusip=46654Q526&country=us&role=adv&language=en&userLoggedIn=false",
   "historicalData": "https://am.jpmorgan.com/FundsMarketingHandler/historicalData?cusip=46654Q526&country=us&role=adv&language=en&userLoggedIn=false",
   "holdingsDownload": "https://am.jpmorgan.com/FundsMarketingHandler/excel?type=dailyETFHoldings&cusip=46654Q526&country=us&role=adv&locale=en-US",
-  "pricesDownload": "https://am.jpmorgan.com/FundsMarketingHandler/excel?type=historicalNav&cusip=46654Q526&country=us&role=adv&locale=en-US&fromDate=2026-05-27&toDate=2026-12-23",
+  "pricesDownload": "https://am.jpmorgan.com/FundsMarketingHandler/excel?type=historicalNav&cusip=46654Q526&country=us&role=adv&locale=en-US&fromDate=2026-05-27&toDate=2026-12-24",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/JPFP",
   "holdingsSource": "am.jpmorgan.com product-data dailyHoldingsAll (the \"Download holdings\" workbook rows with CUSIP/SEDOL identifiers)",
   "historySource": "am.jpmorgan.com historicalData (daily NAV, market price and premium/discount since inception)",
@@ -31,45 +31,45 @@
   "net": 0.59
  },
  "nav": {
-  "display": "$46.31",
-  "value": 46.30865494,
-  "asOfDate": "Dec 23 2026"
+  "display": "$46.75",
+  "value": 46.74640507,
+  "asOfDate": "Dec 24 2026"
  },
  "marketPrice": {
   "display": "$47.26",
-  "value": 47.2562,
+  "value": 47.26,
   "asOfDate": "Dec 24 2026"
  },
  "premiumDiscount": {
-  "display": "0.09%",
-  "value": 0.0893
+  "display": "1.10%",
+  "value": 1.0987
  },
  "aum": {
-  "display": "$141.24 M",
-  "value": 141241397.58,
-  "asOfDate": "Dec 23 2026",
+  "display": "$142.58 M",
+  "value": 142576535.45,
+  "asOfDate": "Dec 24 2026",
   "source": "am.jpmorgan.com product-data net assets"
  },
  "yields": {
   "dividendYield": 0.13,
   "dividendYieldText": "0.13%",
   "dividendYieldBasis": "official-trailing-12m",
-  "dividendYieldKind": "12-month rolling dividend yield (daily, official JPMorgan product-data), as of Dec 23 2026",
+  "dividendYieldKind": "12-month rolling dividend yield (daily, official JPMorgan product-data), as of Dec 24 2026",
   "distributionRate": null,
   "secYield": 0.49,
   "secYieldText": "0.49%",
-  "secYieldKind": "30-day SEC yield (daily, official JPMorgan product-data), as of Dec 22 2026",
-  "unsubsidizedSecYield": 0.36
+  "secYieldKind": "30-day SEC yield (daily, official JPMorgan product-data), as of Dec 23 2026",
+  "unsubsidizedSecYield": 0.37
  },
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "priceReturnsAsOf": "Dec 23 2026",
+   "priceReturnsAsOf": "Dec 24 2026",
    "mo1": -6.38,
    "mo1Text": "-6.38%",
-   "qtd": -11.18,
-   "qtdText": "-11.18%",
+   "qtd": -10.34,
+   "qtdText": "-10.34%",
    "ytd": null,
    "ytdText": "—",
    "yr1": null,
@@ -125,8 +125,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 147,
-  "asOf": "Dec 23 2026",
+  "totalRows": 148,
+  "asOf": "Dec 24 2026",
   "source": "am.jpmorgan.com historicalData (daily NAV, market price and premium/discount since inception)"
  },
  "metrics": {
@@ -145,28 +145,6 @@
   "secYield": 0.49,
   "secYieldText": "0.49%",
   "returnsBasis": "derived from the daily NAV history with published distributions reinvested (or Yahoo adjusted closes), not official NAV returns",
-  "performanceAsOf": null,
-  "week52Low": 43.0434,
-  "week52High": 53.76,
-  "range52w": 39.31,
-  "range52wClose": 47.2562,
-  "range52wAsOf": "2026-12-24",
-  "range52wSince": "2026-06-08",
-  "range52wBasis": "Close",
-  "pctFrom52wHigh": -12.1,
-  "athPrice": 53.76,
-  "athDate": "2026-10-06",
-  "athBasis": "daily closes since 2026-06-08",
-  "pctFromAth": -12.1,
-  "sigmaFromMean60d": -0.42,
-  "high60d": 53.76,
-  "low60d": 43.0434,
-  "relStrength3mSpy": -7.45,
-  "stressReturnSpy": -19.82,
-  "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
-  "relStrength3mQqq": -2.94,
-  "stressReturnQqq": -18.91,
-  "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
-  "benchmarkAsOf": "2026-12-24"
+  "performanceAsOf": null
  }
 }

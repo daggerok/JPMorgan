@@ -36,9 +36,9 @@
   "asOfDate": "Dec 23 2026"
  },
  "marketPrice": {
-  "display": "$64.65",
-  "value": 64.6487,
-  "asOfDate": "Dec 24 2026"
+  "display": "$64.25",
+  "value": 64.25,
+  "asOfDate": "Dec 23 2026"
  },
  "premiumDiscount": {
   "display": "-0.02%",
@@ -56,20 +56,20 @@
   "dividendYieldBasis": "official-trailing-12m",
   "dividendYieldKind": "12-month rolling dividend yield (daily, official JPMorgan product-data), as of Dec 23 2026",
   "distributionRate": null,
-  "secYield": 1.64,
-  "secYieldText": "1.64%",
-  "secYieldKind": "30-day SEC yield (daily, official JPMorgan product-data), as of Dec 22 2026",
-  "unsubsidizedSecYield": 1.64
+  "secYield": 1.63,
+  "secYieldText": "1.63%",
+  "secYieldKind": "30-day SEC yield (daily, official JPMorgan product-data), as of Dec 23 2026",
+  "unsubsidizedSecYield": 1.63
  },
  "returns": {
   "derivedFrom": "official JPMorgan NAV total returns (fund explorer / product-data JSON); qtd derived from the daily NAV history with published distributions reinvested",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "priceReturnsAsOf": "Dec 23 2026",
+   "priceReturnsAsOf": "Dec 24 2026",
    "mo1": -0.25,
    "mo1Text": "-0.25%",
-   "qtd": -1.19,
-   "qtdText": "-1.19%",
+   "qtd": -0.57,
+   "qtdText": "-0.57%",
    "ytd": 19.55,
    "ytdText": "19.55%",
    "yr1": 19.02,
@@ -135,8 +135,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 954,
-  "asOf": "Dec 23 2026",
+  "totalRows": 955,
+  "asOf": "Dec 24 2026",
   "source": "am.jpmorgan.com historicalData (daily NAV, market price and premium/discount since inception)"
  },
  "metrics": {
@@ -152,48 +152,9 @@
   "dividendYield": 5.09,
   "dividendYieldText": "5.09%",
   "dividendYieldBasis": "official-trailing-12m",
-  "secYield": 1.64,
-  "secYieldText": "1.64%",
+  "secYield": 1.63,
+  "secYieldText": "1.63%",
   "returnsBasis": "official JPMorgan NAV total returns (fund explorer / product-data JSON)",
-  "performanceAsOf": "2026-11-30",
-  "week52Low": 57.1894,
-  "week52High": 72.0275,
-  "range52w": 50.27,
-  "range52wClose": 64.6487,
-  "range52wAsOf": "2026-12-24",
-  "range52wSince": null,
-  "range52wBasis": "Close",
-  "pctFrom52wHigh": -10.24,
-  "athPrice": 72.0275,
-  "athDate": "2026-08-14",
-  "athBasis": "daily closes since 2023-03-08",
-  "pctFromAth": -10.24,
-  "volatility1y": 15.23,
-  "sigmaFromMean60d": -1.32,
-  "high60d": 71.677,
-  "low60d": 62.082,
-  "perf1y": 9.66,
-  "perf3y": 18.31,
-  "maxDrawdown1y": -12.71,
-  "maxDrawdown3y": -22.78,
-  "vsSpy1y": 2.64,
-  "vsSpy3y": -10.3,
-  "beta1ySpy": 0.55,
-  "corr1ySpy": 0.59,
-  "upCapture3ySpy": 75.51,
-  "downCapture3ySpy": 84.77,
-  "relStrength3mSpy": 0.89,
-  "stressReturnSpy": -5.17,
-  "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
-  "vsQqq1y": 1.37,
-  "vsQqq3y": -12.11,
-  "beta1yQqq": 0.25,
-  "corr1yQqq": 0.42,
-  "upCapture3yQqq": 24.91,
-  "downCapture3yQqq": -24.35,
-  "relStrength3mQqq": 5.41,
-  "stressReturnQqq": 1.36,
-  "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
-  "benchmarkAsOf": "2026-12-24"
+  "performanceAsOf": "2026-11-30"
  }
 }
