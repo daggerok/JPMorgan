@@ -1,5 +1,5 @@
-// Bun's test runner provides these globals at runtime.
-// @ts-ignore bun types are intentionally not required for this zero-dependency Bun script.
+/// <reference types="bun" />
+/// <reference lib="esnext" />
 import { afterEach, beforeEach, describe, expect, test } from 'bun:test';
 import { mkdtempSync, readFileSync, readdirSync, rmSync, statSync, utimesSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -117,7 +117,7 @@ afterEach(() => {
   process.exitCode = 0;
 });
 
-const config = JSON.parse(readFileSync(new URL('./update-data.config.json', import.meta.url), 'utf8')) as Record<string, string>;
+const config = JSON.parse(readFileSync(new URL('./update-data.config.json', pathToFileURL(__filename).href), 'utf8')) as Record<string, string>;
 // resolveControls(file, advanced, inputs, env)
 const resolve = (env: Record<string, string> = {}, file: Record<string, unknown> = {}, advanced: unknown = {}, inputs: Record<string, string> = {}) => resolveControls(file, advanced, inputs, env);
 

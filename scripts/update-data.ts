@@ -1,10 +1,11 @@
 #!/usr/bin/env bun
 // Bun provides Node-compatible fs/promises and process globals for this script.
 /// <reference types="bun" />
+/// <reference lib="esnext" />
 import { readFile as outputReadFile, readdir as outputReadDir } from 'node:fs/promises';
 import { createHash as outputCreateHash } from 'node:crypto';
 import { join as outputJoin } from 'node:path';
-import { fileURLToPath as outputFileURLToPath } from 'node:url';
+import { fileURLToPath as outputFileURLToPath, pathToFileURL } from 'node:url';
 
 // Console presentation; no changes to provider requests or persisted data.
 /** Presentation only: no requests, writes, filtering, or changes to updater state. */
@@ -96,11 +97,11 @@ function outputConfigEntries(config: Record<string, any>): [string, string][] {
     } else if (['AUM', 'TER', 'DIVIDEND_YIELD', 'SEC_YIELD'].includes(name)) {
       values.set(name, range(value));
     } else {
-      values.set(name, value instanceof Set ? [...value].join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
+      values.set(name, value instanceof Set ? Array.from(value).join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a), bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
   });
@@ -282,7 +283,7 @@ function outputCreateReporter(root: URL | string, total: number) {
     /** First [ done ] line: the statuses of every fund line this reporter printed. */
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
-      const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
+      const statuses = [...order, ...Array.from(tally.keys()).filter(status => !order.includes(status))];
       return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
@@ -399,7 +400,7 @@ const SEC_FUND_TICKERS_URL = 'https://www.sec.gov/files/company_tickers_mf.json'
 const SEC_COMPANY_TICKERS_URL = 'https://www.sec.gov/files/company_tickers.json';
 const SEC_UA_DEFAULT = '';
 
-let API_ROOT = new URL('../api/jpmorgan/', import.meta.url);
+let API_ROOT = new URL('../api/jpmorgan/', pathToFileURL(__filename).href);
 let INDEX_FILE = new URL('index.json', API_ROOT);
 let STATE_FILE = new URL('update-state.json', API_ROOT);
 
@@ -1208,7 +1209,7 @@ export function parseFundExplorer(payload: unknown): CatalogFund[] {
       source: 'jpmorgan',
     });
   }
-  return [...funds.values()].sort((a, b) => a.ticker.localeCompare(b.ticker));
+  return Array.from(funds.values()).sort((a, b) => a.ticker.localeCompare(b.ticker));
 }
 
 /**
@@ -1257,7 +1258,7 @@ export function parseEarlyNavCsv(text: string): CatalogFund[] {
     });
   }
   if (!funds.size) throw new Error('early-NAV report: no ETF rows');
-  return [...funds.values()].sort((a, b) => a.ticker.localeCompare(b.ticker));
+  return Array.from(funds.values()).sort((a, b) => a.ticker.localeCompare(b.ticker));
 }
 
 // ---------------------------------------------------------------------------
@@ -1627,7 +1628,7 @@ export function parseHistoricalData(payload: JsonRecord, ticker: string): Parsed
       });
     }
   }
-  const points = [...byDate.values()].filter((point) => point.nav !== null || point.marketPrice !== null).sort((a, b) => a.date.localeCompare(b.date));
+  const points = Array.from(byDate.values()).filter((point) => point.nav !== null || point.marketPrice !== null).sort((a, b) => a.date.localeCompare(b.date));
   const dividends: OfficialDividend[] = [];
   for (const raw of (Array.isArray(payload.dividendsDistributionHistoryList) ? payload.dividendsDistributionHistoryList : []) as JsonRecord[]) {
     const exDate = isoOrNull(raw?.exDate ?? raw?.exDividendDate);
@@ -2996,11 +2997,11 @@ export async function runUpdater(config: UpdaterConfig): Promise<void> {
   const live = catalog.size ? Array.from(catalog.keys()) : null;
   const previousRows = Array.from(previousIndex.values());
   if (!catalog.size) {
-    for (const [ticker, row] of previousIndex) catalog.set(ticker, catalogFundFromIndex(ticker, row));
+    for (const [ticker, row] of Array.from(previousIndex)) catalog.set(ticker, catalogFundFromIndex(ticker, row));
   } else {
     // Funds with published data that disappeared from the download keep their published row (the
     // updater never deletes on a suspiciously small catalog); a catalog-only row is not carried over.
-    for (const [ticker, row] of previousIndex) {
+    for (const [ticker, row] of Array.from(previousIndex)) {
       if (!catalog.has(ticker) && row.dataFile) catalog.set(ticker, catalogFundFromIndex(ticker, row));
     }
   }
@@ -3016,7 +3017,7 @@ export async function runUpdater(config: UpdaterConfig): Promise<void> {
       return new Map<string, NportSeriesRef>();
     });
     const registrantCiks = new Set<string>();
-    for (const ticker of catalog.keys()) {
+    for (const ticker of Array.from(catalog.keys())) {
       const ref = table.get(ticker);
       if (ref) registrantCiks.add(ref.cik);
     }
@@ -3034,7 +3035,7 @@ export async function runUpdater(config: UpdaterConfig): Promise<void> {
     }
   }
 
-  const universe = [...catalog.values()].sort((a, b) => (a.ticker < b.ticker ? -1 : a.ticker > b.ticker ? 1 : 0));
+  const universe = Array.from(catalog.values()).sort((a, b) => (a.ticker < b.ticker ? -1 : a.ticker > b.ticker ? 1 : 0));
   if (!universe.length) {
     console.log(
       '[ done      ] nothing to do: am.jpmorgan.com is unreachable and the published ' +
@@ -3349,7 +3350,7 @@ export const CONTROL_NAMES = [
   ...['PERFORMANCE', 'TOTAL_RETURN'].flatMap((prefix) => ['YTD', '1Y', '3Y', '5Y', '10Y'].map((period) => `${prefix}_${period}`)),
 ] as const;
 export type ControlName = (typeof CONTROL_NAMES)[number];
-export const CONFIG_FILE_URL = new URL('./update-data.config.json', import.meta.url);
+export const CONFIG_FILE_URL = new URL('./update-data.config.json', pathToFileURL(__filename).href);
 const LEGACY_ALIASES: Partial<Record<ControlName, string>> = { MAX_FETCHES: 'JPMORGAN_LIMIT', HISTORY_PAGE_SIZE: 'HISTORICAL_PAGE_SIZE' };
 
 export function resolveControls(
@@ -3428,8 +3429,8 @@ export async function main(argv: string[] = process.argv.slice(2), env: Record<s
 }
 
 // Entry point (kept at the end: runUpdater() relies on the let bindings above)
-if ((import.meta as { main?: boolean }).main) {
-  await main().catch((error) => {
+if (require.main === module) {
+  main().catch((error) => {
     console.error(error instanceof Error ? error.stack : String(error));
     process.exitCode = 1;
   });
