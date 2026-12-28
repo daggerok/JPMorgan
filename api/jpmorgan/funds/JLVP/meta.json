@@ -37,7 +37,7 @@
  },
  "marketPrice": {
   "display": "$52.24",
-  "value": 52.2351,
+  "value": 52.24,
   "asOfDate": "Dec 24 2026"
  },
  "premiumDiscount": {
@@ -56,10 +56,10 @@
   "dividendYieldBasis": "official-trailing-12m",
   "dividendYieldKind": "12-month rolling dividend yield (daily, official JPMorgan product-data), as of Dec 24 2026",
   "distributionRate": null,
-  "secYield": 1.06,
-  "secYieldText": "1.06%",
-  "secYieldKind": "30-day SEC yield (daily, official JPMorgan product-data), as of Dec 23 2026",
-  "unsubsidizedSecYield": 0.89
+  "secYield": 1.03,
+  "secYieldText": "1.03%",
+  "secYieldKind": "30-day SEC yield (daily, official JPMorgan product-data), as of Dec 24 2026",
+  "unsubsidizedSecYield": 0.86
  },
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
@@ -140,31 +140,9 @@
   "dividendYield": 0.41,
   "dividendYieldText": "0.41%",
   "dividendYieldBasis": "official-trailing-12m",
-  "secYield": 1.06,
-  "secYieldText": "1.06%",
+  "secYield": 1.03,
+  "secYieldText": "1.03%",
   "returnsBasis": "derived from the daily NAV history with published distributions reinvested (or Yahoo adjusted closes), not official NAV returns",
-  "performanceAsOf": null,
-  "week52Low": 49.5618,
-  "week52High": 53.4569,
-  "range52w": 68.63,
-  "range52wClose": 52.2351,
-  "range52wAsOf": "2026-12-24",
-  "range52wSince": "2026-08-03",
-  "range52wBasis": "Close",
-  "pctFrom52wHigh": -2.29,
-  "athPrice": 53.4569,
-  "athDate": "2026-11-13",
-  "athBasis": "daily closes since 2026-08-03",
-  "pctFromAth": -2.29,
-  "sigmaFromMean60d": 0.36,
-  "high60d": 53.4569,
-  "low60d": 49.6125,
-  "relStrength3mSpy": 8.41,
-  "stressReturnSpy": -0.68,
-  "stressBasisSpy": "SPY -12% 2026-10-06 to 2026-12-15",
-  "relStrength3mQqq": 12.93,
-  "stressReturnQqq": 1.11,
-  "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
-  "benchmarkAsOf": "2026-12-24"
+  "performanceAsOf": null
  }
 }

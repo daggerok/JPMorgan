@@ -37,7 +37,7 @@
  },
  "marketPrice": {
   "display": "$53.10",
-  "value": 53.1016,
+  "value": 53.1,
   "asOfDate": "Dec 24 2026"
  },
  "premiumDiscount": {
@@ -64,8 +64,8 @@
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
   "monthEnd": {
-   "asOfDate": "Dec 24 2026",
-   "priceReturnsAsOf": "Dec 24 2026",
+   "asOfDate": "Dec 28 2026",
+   "priceReturnsAsOf": "Dec 28 2026",
    "mo1": null,
    "mo1Text": "—",
    "qtd": null,
@@ -118,8 +118,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 7,
-  "asOf": "Dec 24 2026",
+  "totalRows": 8,
+  "asOf": "Dec 28 2026",
   "source": "am.jpmorgan.com historicalData (daily NAV, market price and premium/discount since inception)"
  },
  "metrics": {
@@ -138,19 +138,6 @@
   "secYield": null,
   "secYieldText": "—",
   "returnsBasis": "derived from the daily NAV history with published distributions reinvested (or Yahoo adjusted closes), not official NAV returns",
-  "performanceAsOf": null,
-  "week52Low": 51.4974,
-  "week52High": 53.1016,
-  "range52w": 100,
-  "range52wClose": 53.1016,
-  "range52wAsOf": "2026-12-24",
-  "range52wSince": "2026-12-17",
-  "range52wBasis": "Close",
-  "pctFrom52wHigh": 0,
-  "athPrice": 53.1016,
-  "athDate": "2026-12-24",
-  "athBasis": "daily closes since 2026-12-17",
-  "pctFromAth": 0,
-  "benchmarkAsOf": "2026-12-24"
+  "performanceAsOf": null
  }
 }
