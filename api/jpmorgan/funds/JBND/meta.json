@@ -8,7 +8,7 @@
   "productData": "https://am.jpmorgan.com/FundsMarketingHandler/product-data?cusip=46654Q716&country=us&role=adv&language=en&userLoggedIn=false",
   "historicalData": "https://am.jpmorgan.com/FundsMarketingHandler/historicalData?cusip=46654Q716&country=us&role=adv&language=en&userLoggedIn=false",
   "holdingsDownload": "https://am.jpmorgan.com/FundsMarketingHandler/excel?type=dailyETFHoldings&cusip=46654Q716&country=us&role=adv&locale=en-US",
-  "pricesDownload": "https://am.jpmorgan.com/FundsMarketingHandler/excel?type=historicalNav&cusip=46654Q716&country=us&role=adv&locale=en-US&fromDate=2023-10-11&toDate=2026-12-24",
+  "pricesDownload": "https://am.jpmorgan.com/FundsMarketingHandler/excel?type=historicalNav&cusip=46654Q716&country=us&role=adv&locale=en-US&fromDate=2023-10-11&toDate=2026-12-28",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/JBND",
   "holdingsSource": "am.jpmorgan.com product-data dailyHoldingsAll (the \"Download holdings\" workbook rows with CUSIP/SEDOL identifiers)",
   "historySource": "am.jpmorgan.com historicalData (daily NAV, market price and premium/discount since inception)",
@@ -31,30 +31,30 @@
   "net": 0.25
  },
  "nav": {
-  "display": "$51.43",
-  "value": 51.43134567,
-  "asOfDate": "Dec 24 2026"
+  "display": "$51.45",
+  "value": 51.45469594,
+  "asOfDate": "Dec 28 2026"
  },
  "marketPrice": {
   "display": "$51.58",
   "value": 51.58,
-  "asOfDate": "Dec 24 2026"
+  "asOfDate": "Dec 28 2026"
  },
  "premiumDiscount": {
-  "display": "0.29%",
-  "value": 0.289
+  "display": "0.24%",
+  "value": 0.2435
  },
  "aum": {
-  "display": "$10,661.72 M",
-  "value": 10661717957.5,
-  "asOfDate": "Dec 24 2026",
+  "display": "$10,733.45 M",
+  "value": 10733449573.65,
+  "asOfDate": "Dec 28 2026",
   "source": "am.jpmorgan.com product-data net assets"
  },
  "yields": {
   "dividendYield": 4.5,
   "dividendYieldText": "4.50%",
   "dividendYieldBasis": "official-trailing-12m",
-  "dividendYieldKind": "12-month rolling dividend yield (daily, official JPMorgan product-data), as of Dec 24 2026",
+  "dividendYieldKind": "12-month rolling dividend yield (daily, official JPMorgan product-data), as of Dec 28 2026",
   "distributionRate": null,
   "secYield": 5.04,
   "secYieldText": "5.04%",
@@ -164,9 +164,9 @@
    "holdings/008.json"
   ],
   "pageSize": 250,
-  "totalRows": 1811,
-  "asOfDate": "2026-12-24",
-  "asOf": "Dec 24 2026",
+  "totalRows": 1813,
+  "asOfDate": "2026-12-28",
+  "asOf": "Dec 28 2026",
   "source": "am.jpmorgan.com product-data dailyHoldingsAll (the \"Download holdings\" workbook rows with CUSIP/SEDOL identifiers)"
  },
  "history": {
