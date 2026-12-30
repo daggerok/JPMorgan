@@ -56,10 +56,10 @@
   "dividendYieldBasis": "indicated",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "distributionRate": null,
-  "secYield": 0.29,
-  "secYieldText": "0.29%",
-  "secYieldKind": "30-day SEC yield (daily, official JPMorgan product-data), as of Dec 28 2026",
-  "unsubsidizedSecYield": 0.22
+  "secYield": 0.3,
+  "secYieldText": "0.30%",
+  "secYieldKind": "30-day SEC yield (daily, official JPMorgan product-data), as of Dec 29 2026",
+  "unsubsidizedSecYield": 0.23
  },
  "returns": {
   "derivedFrom": "derived from the official daily NAV history with published distributions reinvested (NAV total return), not official published returns",
@@ -172,8 +172,8 @@
   "dividendYield": 9.79,
   "dividendYieldText": "9.79%",
   "dividendYieldBasis": "indicated",
-  "secYield": 0.29,
-  "secYieldText": "0.29%",
+  "secYield": 0.3,
+  "secYieldText": "0.30%",
   "returnsBasis": "derived from the daily NAV history with published distributions reinvested (or Yahoo adjusted closes), not official NAV returns",
   "performanceAsOf": null
  }
