@@ -2,7 +2,7 @@
  "ticker": "JTNY",
  "page": 2,
  "pageSize": 250,
- "totalRows": 252,
+ "totalRows": 254,
  "headers": [
   "Name",
   "Ticker",
@@ -15,6 +15,17 @@
   "Maturity"
  ],
  "rows": [
+  {
+   "Name": "10 YEAR US 01/22/2027",
+   "Ticker": "-",
+   "Identifier": "AQ46783",
+   "Weight": "0",
+   "Market Value": "2950",
+   "Shares Held": "2950",
+   "Asset Category": "FUTURE INTEREST RATE CALL OPTION",
+   "Coupon": "",
+   "Maturity": "Jan 22 2027"
+  },
   {
    "Name": "10 YEAR US 01/22/2027",
    "Ticker": "-",
@@ -36,6 +47,17 @@
    "Asset Category": "INTEREST RATE FUTURES",
    "Coupon": "",
    "Maturity": "Mar 19 2027"
+  },
+  {
+   "Name": "CASH",
+   "Ticker": "-",
+   "Identifier": "CASH",
+   "Weight": "-0.53",
+   "Market Value": "-2397178.98",
+   "Shares Held": "-2397178",
+   "Asset Category": "CURRENCIES",
+   "Coupon": "",
+   "Maturity": ""
   }
  ]
 }
